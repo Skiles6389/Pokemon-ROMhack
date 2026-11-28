@@ -1,5 +1,5 @@
-# OreburghCity — Platinum-exact layout (Platinum building footprints -> Emerald Rustboro facades)
-# Shapes derived from the Platinum layout; tiles are Emerald General + secondary metatiles.
+# OreburghCity — Platinum-exact layout (footprints, doors, warps and events unchanged)
+# Mining-town restyle: Emerald General + Fallarbor (packed dirt, brown cliffs, wooden houses).
 # Legend: T tree . grass , tall grass = path/road ~ water L ledge F fence f flowers : sand P pave
 #         S sign K shrub l lamp W walk-in exit; letters = building doors (@stamp); @bldg = stretched facade
 @compiler platinum
@@ -7,25 +7,26 @@
 @layout LAYOUT_OREBURGH_CITY
 @width 64
 @height 64
-@style rustboro
+@style fallarbor
 @primary gTileset_General
+@secondary gTileset_Fallarbor
 @allow_singles 1
 @connection up MAP_ROUTE207 32
-@stamp C MART_RUSTBORO MAP_OREBURGH_CITY_MART 0
-@stamp B PC_RUSTBORO MAP_OREBURGH_CITY_POKEMON_CENTER_1F 0
-@bldg 13 7 17 10 gray 15 10 MAP_OREBURGH_CITY_HOUSE1 0
-@bldg 20 7 24 10 gray 22 10 MAP_OREBURGH_CITY_NORTH_HOUSE 0
-@bldg 32 7 39 10 gray 
-@bldg 36 11 39 16 gray 37 16 MAP_OREBURGH_CITY_MIDDLE_HOUSE 0
-@bldg 23 16 29 20 civic 26 20 MAP_OREBURGH_CITY_GYM 0
-@bldg 16 17 19 20 gray 17 20 MAP_OREBURGH_CITY_HOUSE2 0
-@bldg 45 6 57 11 civic 49 11 MAP_OREBURGH_CITY_MINING_MUSEUM 0
-@bldg 54 25 58 28 gray 56 28 MAP_OREBURGH_CITY_EAST_HOUSE 0
-@bldg 50 34 54 36 gray 51 36 MAP_OREBURGH_CITY_SOUTH_HOUSE 0
-@bldg 55 34 60 36 gray 
-@bldg 16 26 23 29 gray 
-@bldg 36 34 42 36 gray 
-@bldg 50 50 54 53 gray 
+@stamp C MART_FALLARBOR MAP_OREBURGH_CITY_MART 0
+@stamp B PC_FALLARBOR MAP_OREBURGH_CITY_POKEMON_CENTER_1F 0
+@bldg 13 7 17 10 wood 15 10 MAP_OREBURGH_CITY_HOUSE1 0
+@bldg 20 7 24 10 wood 22 10 MAP_OREBURGH_CITY_NORTH_HOUSE 0
+@bldg 32 7 39 10 wood 
+@bldg 36 11 39 16 wood 37 16 MAP_OREBURGH_CITY_MIDDLE_HOUSE 0
+@bldg 23 16 29 20 wood_civic 26 20 MAP_OREBURGH_CITY_GYM 0
+@bldg 16 17 19 20 wood 17 20 MAP_OREBURGH_CITY_HOUSE2 0
+@bldg 45 6 57 11 wood_civic 49 11 MAP_OREBURGH_CITY_MINING_MUSEUM 0
+@bldg 54 25 58 28 wood 56 28 MAP_OREBURGH_CITY_EAST_HOUSE 0
+@bldg 50 34 54 36 wood 51 36 MAP_OREBURGH_CITY_SOUTH_HOUSE 0
+@bldg 55 34 60 36 wood 
+@bldg 16 26 23 29 wood 
+@bldg 36 34 42 36 wood 
+@bldg 50 50 54 53 wood 
 @warp MAP_OREBURGH_GATE_1F 1
 @warp MAP_OREBURGH_MINE_B1F 2
 @warp MAP_OREBURGH_MINE_B1F 0
