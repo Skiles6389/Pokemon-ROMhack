@@ -34,7 +34,7 @@ MAPS = REPO / "data/maps"
 
 DOOR_MTS = {s["door_mt"] for s in ALL_STAMPS if s.get("door_mt")}
 # Sibling double-door tiles
-DOOR_MTS |= {0x062, 0x042}
+DOOR_MTS |= {0x062, 0x042, 0x2A5}  # Fallarbor Door_LightRoof (MB_ANIMATED_DOOR)
 
 
 def load_grid(name: str):
@@ -56,6 +56,8 @@ FACADE_DOORS = {
     # door: (door_top, base_left, base_mid, base_right, left_col, right_col)
     0x22F: (0x227, 0x240, 0x241, 0x243, {0x238, 0x230, 0x228, 0x220}, {0x23B, 0x233, 0x22B, 0x223, 0x222, 0x22A}),
     0x21F: (0x217, 0x21C, 0x21D, 0x21E, {0x214, 0x22C, 0x236, 0x224}, {0x216, 0x22E, 0x237, 0x226}),
+    # Fallarbor wooden house (platinum_compiler @bldg wood / wood_civic)
+    0x2A5: (0x29D, 0x295, 0x2A6, 0x297, {0x28D, 0x285, 0x322}, {0x28F, 0x287, 0x324}),
 }
 
 
@@ -88,7 +90,7 @@ def match_stretched_facade(grid, w, h, door_x, door_y) -> list[str] | None:
         if n < 2:
             issues.append(f"facade edge column x={cx} above ({door_x},{door_y}) incomplete")
     above = grid[door_y - 1][door_x] if door_y > 0 else -1
-    if n >= 3 and above != door_top and above not in (0x231, 0x22D):
+    if n >= 3 and above != door_top and above not in (0x231, 0x22D, 0x29D, 0x29E, 0x286, 0x28D):
         issues.append(f"facade door ({door_x},{door_y}) missing door-top tile (got 0x{above:03X})")
     return issues
 

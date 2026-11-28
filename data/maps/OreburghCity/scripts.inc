@@ -209,67 +209,83 @@ OreburghCity_Text_MineSign:
 OreburghCity_Text_Route207Sign:
 	.string "North: ROUTE 207$"
 
-OreburghCity_EventScript_PlatNpc4::
-	msgbox OreburghCity_EventScript_PlatNpc4_Text, MSGBOX_NPC
+@ Platinum's youngster at (10,16) calls the player over as they walk in from the gate.
+OreburghCity_EventScript_YoungsterTrigger::
+	lockall
+	setvar VAR_TEMP_2, 1
+	applymovement LOCALID_OREBURGH_YOUNGSTER, Common_Movement_ExclamationMark
+	waitmovement 0
+	msgbox OreburghCity_Text_YoungsterCall, MSGBOX_DEFAULT
+	closemessage
+	releaseall
 	end
 
-OreburghCity_EventScript_PlatNpc4_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-OreburghCity_EventScript_PlatNpc5::
-	msgbox OreburghCity_EventScript_PlatNpc5_Text, MSGBOX_NPC
+OreburghCity_EventScript_Youngster::
+	msgbox OreburghCity_Text_Youngster, MSGBOX_NPC
 	end
 
-OreburghCity_EventScript_PlatNpc5_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-OreburghCity_EventScript_PlatNpc6::
-	msgbox OreburghCity_EventScript_PlatNpc6_Text, MSGBOX_NPC
+OreburghCity_EventScript_Vent::
+	msgbox OreburghCity_Text_Vent, MSGBOX_SIGN
 	end
 
-OreburghCity_EventScript_PlatNpc6_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-OreburghCity_EventScript_PlatNpc7::
-	msgbox OreburghCity_EventScript_PlatNpc7_Text, MSGBOX_NPC
+OreburghCity_EventScript_Worker1::
+	msgbox OreburghCity_Text_Worker1, MSGBOX_NPC
 	end
 
-OreburghCity_EventScript_PlatNpc7_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-OreburghCity_EventScript_PlatNpc8::
-	msgbox OreburghCity_EventScript_PlatNpc8_Text, MSGBOX_NPC
+OreburghCity_EventScript_WorkerSouth::
+	msgbox OreburghCity_Text_WorkerSouth, MSGBOX_NPC
 	end
 
-OreburghCity_EventScript_PlatNpc8_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-OreburghCity_EventScript_PlatNpc9::
-	msgbox OreburghCity_EventScript_PlatNpc9_Text, MSGBOX_NPC
+OreburghCity_EventScript_Guitarist::
+	msgbox OreburghCity_Text_Guitarist, MSGBOX_NPC
 	end
 
-OreburghCity_EventScript_PlatNpc9_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-OreburghCity_EventScript_PlatNpc10::
-	msgbox OreburghCity_EventScript_PlatNpc10_Text, MSGBOX_NPC
+OreburghCity_EventScript_BattleGirl2::
+	msgbox OreburghCity_Text_BattleGirl2, MSGBOX_NPC
 	end
 
-OreburghCity_EventScript_PlatNpc10_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-OreburghCity_EventScript_PlatNpc13::
-	msgbox OreburghCity_EventScript_PlatNpc13_Text, MSGBOX_NPC
+OreburghCity_EventScript_Machop::
+	lock
+	faceplayer
+	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
+	msgbox OreburghCity_Text_Machop, MSGBOX_DEFAULT
+	waitmoncry
+	release
 	end
 
-OreburghCity_EventScript_PlatNpc13_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
+OreburghCity_Text_YoungsterCall:
+	.string "Hey, over here! Welcome to\n"
+	.string "OREBURGH! The GYM is straight down\l"
+	.string "the main road, and the POKéMON\l"
+	.string "CENTER's red roof is just past it!$"
 
+OreburghCity_Text_Youngster:
+	.string "I'm waiting for my friend to get\n"
+	.string "off work at the mine.\p"
+	.string "Everyone around here smells faintly\n"
+	.string "of coal dust. You get used to it!$"
+
+OreburghCity_Text_Vent:
+	.string "A ventilation shaft. Warm air from\n"
+	.string "deep in the mine rushes up.$"
+
+OreburghCity_Text_Worker1:
+	.string "I'm checking the air shafts. If\n"
+	.string "they clog, the whole mine suffers.$"
+
+OreburghCity_Text_WorkerSouth:
+	.string "My MACHOP hauls more ore than I do.\n"
+	.string "I mostly supervise. Mostly.$"
+
+OreburghCity_Text_Guitarist:
+	.string "Strumming here keeps the miners'\n"
+	.string "spirits up between shifts.\p"
+	.string "The echoes off the rock walls make\n"
+	.string "every chord sound huge.$"
+
+OreburghCity_Text_BattleGirl2:
+	.string "Lifting rock is the best strength\n"
+	.string "training there is. I'm all muscle!$"
+
+OreburghCity_Text_Machop:
+	.string "MACHOP: Mach!$"

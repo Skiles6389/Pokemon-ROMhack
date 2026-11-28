@@ -16,8 +16,10 @@ Characters
   P paved ground (city styles)  K shrub (solid)  l lamp post (solid; head drawn above)
 
 Styles (``@style``): ``mauville`` (default; General + Mauville), ``petalburg``
-(General + Petalburg: white rail fences) and ``rustboro`` (General + Rustboro:
-paved city, diagonal-brick roads, iron fences, lamps).  ``@bldg x0 y0 x1 y1 KIND
+(General + Petalburg: white rail fences), ``route_rustboro`` (petalburg terrain, Rustboro
+secondary for routes next to a Rustboro-style city) and ``rustboro`` (General + Rustboro:
+paved city, diagonal-brick roads, iron fences, lamps) and ``fallarbor`` (General + Fallarbor:
+packed dusty ground, tan dirt roads, brown cliff walls, wooden houses).  ``@bldg x0 y0 x1 y1 KIND
 [door_x door_y DEST WARPID ...]`` places a stretchable Emerald facade (Rustboro
 ``civic`` / ``gray``) over a rectangle, with zero or more doors on its bottom row.
 
@@ -56,12 +58,24 @@ STYLES = {
     "petalburg": dict(path=[[0x118, 0x119, 0x11A], [0x120, 0x121, 0x122], [0x128, 0x129, 0x12A]],
                       fence_h=0x03E, fence_l=0x045, fence_r=0x047, exit=None, pave=GRASS,
                       secondary="gTileset_Petalburg"),
+    # Routes beside a Rustboro-style city (Route 203): General-only terrain and fences,
+    # Rustboro dark doorway for walk-in exits, so the seam to the city is drawable.
+    "route_rustboro": dict(path=[[0x118, 0x119, 0x11A], [0x120, 0x121, 0x122], [0x128, 0x129, 0x12A]],
+                           fence_h=0x03E, fence_l=0x045, fence_r=0x047, exit=0x282, pave=GRASS,
+                           secondary="gTileset_Rustboro"),
     # Rustboro secondary: pave 0x2BB, diagonal-brick road 0x2C3, iron fence, lamp post.
     # (The pale-blue 0x2F8-0x30A set is a 2-wide lane frame in vanilla Rustboro; its
     # centre 0x301 is never used there and wide fills of it read as static/snow.)
     "rustboro": dict(path=[[0x2C3, 0x2C3, 0x2C3], [0x2C3, 0x2C3, 0x2C3], [0x2C3, 0x2C3, 0x2C3]],
                      fence_h=0x2FC, fence_l=0x319, fence_r=0x319, exit=0x282, pave=0x2BB,
                      lamp=(0x212, 0x21A), secondary="gTileset_Rustboro"),
+    # Fallarbor secondary: packed dirt 0x279, tan 3x3 roads, brown cliff walls in place
+    # of tree masses, General wooden fences, cave-mouth walk-in exits.
+    "fallarbor": dict(path=[[0x2E8, 0x2E9, 0x2EA], [0x2F0, 0x2F1, 0x2F2], [0x2F8, 0x2F9, 0x2FA]],
+                      fence_h=0x291, fence_l=0x288, fence_r=0x28A, exit=0x0A7, pave=0x279,
+                      ground=0x279, rocks=True, shrub=0x223, lamp=(None, 0x223),
+                      exit_frame=0x269, border=(0x269, 0x269, 0x269, 0x269),
+                      secondary="gTileset_Fallarbor"),
 }
 
 SHRUB = 0x016          # solid round shrub (beside buildings)
@@ -98,6 +112,17 @@ STAMPS = {
     "MART_RUSTBORO": _from_catalog(_ebs.MART_RUSTBORO),
     "HOUSE_RUSTBORO": _from_catalog(_ebs.HOUSE_RUSTBORO),
     "CIVIC_RUSTBORO": _from_catalog(_ebs.CIVIC_RUSTBORO),
+    # Fallarbor secondary (dusty mining town): same 4x4 door anchors as the Rustboro stamps.
+    "PC_FALLARBOR": dict(dx=1, dy=3, door=0x061, t=[
+        [0x2A0, 0x2A1, 0x2A2, 0x2A3],
+        [0x050, 0x051, 0x052, 0x053],
+        [0x058, 0x059, 0x05A, 0x05B],
+        [0x2A9, 0x061, 0x062, 0x2AA]]),
+    "MART_FALLARBOR": dict(dx=1, dy=3, door=0x041, t=[
+        [0x2BB, 0x2A8, 0x2A8, 0x2BC],
+        [0x030, 0x031, 0x032, 0x033],
+        [0x038, 0x039, 0x03A, 0x03B],
+        [0x2A9, 0x041, 0x042, 0x2AB]]),
     # Rock mound with a cave mouth (door 0x0A7, MB_NON_ANIMATED_DOOR), General primary
     "CAVE_MOUND": dict(dx=3, dy=4, door=0x0A7, t=[
         [0x068, 0x069, 0x069, 0x069, 0x069, 0x069, 0x06A],
@@ -126,6 +151,15 @@ def stretch_facade(kind: str, w: int, h: int, doors: list[int]) -> list[list[int
         wall = [0x214] + [(0x242 if i % 2 == 0 else 0x215) for i in range(w - 2)] + [0x216]
         base = [0x21C] + [0x21D] * (w - 2) + [0x21E]
         door_top, door = 0x217, 0x21F
+    elif kind in ("wood", "wood_civic"):
+        # Fallarbor two-storey wooden house, stretched. Door is 0x2A5 (light-roof);
+        # 0x2A6 is the vanilla window-on-foundation tile used beside that door.
+        tops = [[0x322] + [0x323] * (w - 2) + [0x324],
+                [0x285] + [0x286] * (w - 2) + [0x287],
+                [0x28D] + [(0x29D if i % 2 == 0 else 0x29E) for i in range(w - 2)] + [0x28F]]
+        wall = [0x28D] + [(0x29D if i % 2 == 0 else 0x29E) for i in range(w - 2)] + [0x28F]
+        base = [0x295] + [0x2A6] * (w - 2) + [0x297]
+        door_top, door = 0x29D, 0x2A5
     else:
         raise SystemExit(f"unknown facade {kind}")
     assert w >= 4 and h >= 3, (kind, w, h)
@@ -316,6 +350,16 @@ def compile_grid(path: Path):
                     ch[y][x] = "K"
                 else:
                     ch[y][x] = "T"
+    # Decorative T trees become boulders in a rocky style; R/# masses stay
+    # as T for the cliff autotiler. Use the pre-remap copy on `rows`.
+    if sty.get("rocks"):
+        for y in range(H):
+            for x in range(W):
+                if rows[y][x] == "T" and not done[y][x]:
+                    M[y][x] = 0x223
+                    C[y][x] = 1
+                    done[y][x] = True
+                    ch[y][x] = "K"
     # 2) trees
     tree = tile_trees(ch, W, H)
 
@@ -325,7 +369,36 @@ def compile_grid(path: Path):
         return tree[y][x]
 
     singles = 0
-    for y in range(H):
+    if sty.get("rocks"):
+        # Brown Fallarbor cliff walls. Off-map counts as rock so the mass
+        # continues into the border; open edges get left/right/south caps.
+        def is_rock(x, y):
+            if not inb(x, y):
+                return True
+            return tree[y][x] is not None
+        for y in range(H):
+            for x in range(W):
+                if tree[y][x] is None:
+                    continue
+                if tree[y][x] == "S":
+                    singles += 1
+                C[y][x] = 1
+                done[y][x] = True
+                n, s_, w, e = is_rock(x, y - 1), is_rock(x, y + 1), is_rock(x - 1, y), is_rock(x + 1, y)
+                if not s_ and not w:
+                    M[y][x] = 0x26B  # south-west, bushes on dirt
+                elif not s_ and not e:
+                    M[y][x] = 0x26C  # south-east
+                elif not s_:
+                    M[y][x] = 0x273 if ((x + y) & 1) else 0x278
+                elif not w:
+                    M[y][x] = 0x268
+                elif not e:
+                    M[y][x] = 0x26A
+                else:
+                    M[y][x] = 0x269
+    else:
+      for y in range(H):
         for x in range(W):
             k = tree[y][x]
             if k is None:
@@ -360,7 +433,7 @@ def compile_grid(path: Path):
                 continue
             c = ch[y][x]
             if c in ". ":
-                M[y][x] = GRASS
+                M[y][x] = sty.get("ground", GRASS)
             elif c == "P":
                 M[y][x] = sty["pave"]
             elif c == "l":
@@ -374,10 +447,10 @@ def compile_grid(path: Path):
                 assert sty["exit"], f"{path}: W exits need the mauville style"
                 M[y][x] = sty["exit"]
             elif c == "X":
-                M[y][x] = EXIT_DARK
+                M[y][x] = sty.get("exit_frame", EXIT_DARK)
                 C[y][x] = 1
             elif c == "K":
-                M[y][x] = SHRUB
+                M[y][x] = sty.get("shrub", SHRUB)
                 C[y][x] = 1
             elif c == ",":
                 M[y][x] = TALL
@@ -440,6 +513,13 @@ def compile_grid(path: Path):
             else:
                 raise SystemExit(f"{path}: unknown char {c!r} at {x},{y}")
             done[y][x] = True
+
+    # 3b) sparse Fallarbor grass tufts on packed dirt (walkable, vanilla 0x206/0x207)
+    if sty.get("ground") == 0x279:
+        for y in range(H):
+            for x in range(W):
+                if ch[y][x] in ". " and M[y][x] == 0x279 and ((x * 19 + y * 37) % 11 == 0):
+                    M[y][x] = 0x206 if ((x + y) & 1) else 0x207
 
     # 4) tree caps on grass above canopies, water-over-tree shores, grass shore below water
     caps = 0
@@ -554,7 +634,8 @@ def write(res) -> None:
     out = REPO / "data/layouts" / name
     out.mkdir(parents=True, exist_ok=True)
     (out / "map.bin").write_bytes(b"".join(struct.pack("<H", v) for r in grid for v in r))
-    (out / "border.bin").write_bytes(b"".join(struct.pack("<H", cell(m, 1)) for m in TREE_BORDER))
+    border = STYLES.get(hdr.get("style", "mauville"), {}).get("border", TREE_BORDER)
+    (out / "border.bin").write_bytes(b"".join(struct.pack("<H", cell(m, 1)) for m in border))
     lj = REPO / "data/layouts/layouts.json"
     J = json.loads(lj.read_text())
     ent = next((L for L in J["layouts"] if L.get("id") == hdr["layout"]), None)

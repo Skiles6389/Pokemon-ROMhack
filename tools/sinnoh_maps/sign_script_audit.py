@@ -35,7 +35,8 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
 DEFAULT_MAPS = ["TwinleafTown", "Route201", "VerityLakefront", "LakeVerity",
-                "SandgemTown", "Route202", "JubilifeCity"]
+                "SandgemTown", "Route202", "JubilifeCity",
+                "Route203", "OreburghGate_1F", "OreburghGate_B1F", "OreburghCity"]
 TERMINAL = {"end", "return", "goto", "releaseall_end", "step_end", "goto_if_set_end"}
 ENDS = re.compile(r"^(end|return|goto|step_end|special\s+\w+\s*;\s*end)\b")
 LOCKS = re.compile(r"^(lock|lockall)\b")
@@ -146,7 +147,7 @@ def walk(lbl: str, local_ids: set[str], seen: set[str], locked: bool, issues: li
                 issues.append(f"lock_no_release: {lbl} ends while still locked")
             terminated = True
             break
-    if not terminated:
+    if not terminated and L[0].name != "field_move_scripts.inc":  # vanilla field-move chains fall through on purpose
         issues.append(f"fallthrough: {lbl} has no end/return/goto before the next label ({L[0].relative_to(REPO)})")
 
 
