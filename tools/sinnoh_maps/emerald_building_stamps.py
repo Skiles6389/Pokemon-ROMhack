@@ -297,6 +297,34 @@ BIRCH_LAB_W8 = {
     ],
 }
 
+# --- Fallarbor secondary (dusty mining town) ---
+PC_FALLARBOR = {
+    "name": "fallarbor_pc",
+    "source": "FallarborTown",
+    "door_mt": 0x061,
+    "door_dx": 1,
+    "door_dy": 3,
+    "tiles": [
+        [0x2A0, 0x2A1, 0x2A2, 0x2A3],
+        [0x050, 0x051, 0x052, 0x053],
+        [0x058, 0x059, 0x05A, 0x05B],
+        [0x2A9, 0x061, 0x062, 0x2AA],
+    ],
+}
+MART_FALLARBOR = {
+    "name": "fallarbor_mart",
+    "source": "FallarborTown",
+    "door_mt": 0x041,
+    "door_dx": 1,
+    "door_dy": 3,
+    "tiles": [
+        [0x2BB, 0x2A8, 0x2A8, 0x2BC],
+        [0x030, 0x031, 0x032, 0x033],
+        [0x038, 0x039, 0x03A, 0x03B],
+        [0x2A9, 0x041, 0x042, 0x2AB],
+    ],
+}
+
 DOOR_MAT = 0x201
 MAILBOX = 0x003
 
@@ -319,6 +347,7 @@ STAMPS_BY_KIND = {
 ALL_STAMPS = [
     HOUSE_PETALBURG_A, HOUSE_PETALBURG_B, HOUSE_PETALBURG_WIDE, HOUSE_OLDALE,
     PC_OLDALE, MART_OLDALE, PC_RUSTBORO, MART_RUSTBORO,
+    PC_FALLARBOR, MART_FALLARBOR,
     HOUSE_RUSTBORO, CIVIC_RUSTBORO, CIVIC_RUSTBORO_WIDE, GYM_MAUVILLE, GARDEN_FENCED,
     GENERAL_HOUSE_4, GENERAL_HOUSE_5T, MAUVILLE_HOUSE_4, MAUVILLE_HOUSE_5T, VERDANTURF_HOUSE_4,
     BIRCH_LAB_W8,
