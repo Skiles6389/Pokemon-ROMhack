@@ -50,7 +50,8 @@ MAP_OFFSET = 7
 VIEW_X, VIEW_Y = 7, 5   # metatiles visible beside / above-below the player
 
 DEFAULT_MAPS = ["TwinleafTown", "Route201", "VerityLakefront", "LakeVerity",
-                "SandgemTown", "Route202", "JubilifeCity"]
+                "SandgemTown", "Route202", "JubilifeCity", "Route203", "OreburghCity",
+                "Route207"]
 
 # Vanilla Hoenn layouts (left untouched by the Sinnoh port) - reference usage per secondary.
 HOENN = re.compile(

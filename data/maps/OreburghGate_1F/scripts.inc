@@ -60,3 +60,24 @@ OreburghGate_1F_Text_CurtisAfter:
 	.string "OREBURGH is right through there.\n"
 	.string "Mind the soot on your shoes!$"
 
+
+@ Platinum: stepping onto this cell makes the hiker walk over and hand out the HM.
+OreburghGate_1F_EventScript_HikerTrigger::
+	lockall
+	goto_if_set FLAG_RECEIVED_HM_ROCK_SMASH, OreburghGate_1F_EventScript_HikerTriggerDone
+	applymovement LOCALID_OREBURGH_GATE_HIKER, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_OREBURGH_GATE_HIKER, Common_Movement_WalkDown
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceUp
+	waitmovement 0
+	msgbox OreburghGate_1F_Text_HikerGive, MSGBOX_DEFAULT
+	giveitem ITEM_HM_ROCK_SMASH
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_HM_ROCK_SMASH
+	msgbox OreburghGate_1F_Text_HikerExplain, MSGBOX_DEFAULT
+	releaseall
+	end
+
+OreburghGate_1F_EventScript_HikerTriggerDone::
+	releaseall
+	end

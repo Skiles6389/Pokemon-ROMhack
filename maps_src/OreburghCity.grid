@@ -1,0 +1,104 @@
+# OreburghCity — Platinum-exact layout (Platinum building footprints -> Emerald Rustboro facades)
+# Shapes derived from the Platinum layout; tiles are Emerald General + secondary metatiles.
+# Legend: T tree . grass , tall grass = path/road ~ water L ledge F fence f flowers : sand P pave
+#         S sign K shrub l lamp W walk-in exit; letters = building doors (@stamp); @bldg = stretched facade
+@compiler platinum
+@name OreburghCity
+@layout LAYOUT_OREBURGH_CITY
+@width 64
+@height 64
+@style rustboro
+@primary gTileset_General
+@allow_singles 1
+@connection up MAP_ROUTE207 32
+@stamp C MART_RUSTBORO MAP_OREBURGH_CITY_MART 0
+@stamp B PC_RUSTBORO MAP_OREBURGH_CITY_POKEMON_CENTER_1F 0
+@bldg 13 7 17 10 gray 15 10 MAP_OREBURGH_CITY_HOUSE1 0
+@bldg 20 7 24 10 gray 22 10 MAP_OREBURGH_CITY_NORTH_HOUSE 0
+@bldg 32 7 39 10 gray 
+@bldg 36 11 39 16 gray 37 16 MAP_OREBURGH_CITY_MIDDLE_HOUSE 0
+@bldg 23 16 29 20 civic 26 20 MAP_OREBURGH_CITY_GYM 0
+@bldg 16 17 19 20 gray 17 20 MAP_OREBURGH_CITY_HOUSE2 0
+@bldg 45 6 57 11 civic 49 11 MAP_OREBURGH_CITY_MINING_MUSEUM 0
+@bldg 54 25 58 28 gray 56 28 MAP_OREBURGH_CITY_EAST_HOUSE 0
+@bldg 50 34 54 36 gray 51 36 MAP_OREBURGH_CITY_SOUTH_HOUSE 0
+@bldg 55 34 60 36 gray 
+@bldg 16 26 23 29 gray 
+@bldg 36 34 42 36 gray 
+@bldg 50 50 54 53 gray 
+@warp MAP_OREBURGH_GATE_1F 1
+@warp MAP_OREBURGH_MINE_B1F 2
+@warp MAP_OREBURGH_MINE_B1F 0
+@warp MAP_OREBURGH_MINE_B1F 0
+@warp MAP_OREBURGH_MINE_B1F 3
+@warp MAP_OREBURGH_MINE_B1F 3
+@sign OreburghCity_EventScript_Route207Sign
+@sign OreburghCity_EventScript_CitySign
+@sign OreburghCity_EventScript_MuseumSign
+@sign OreburghCity_EventScript_GymSign
+@sign OreburghCity_EventScript_MineSign
+@grid
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR......RRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR...S..RRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR......RRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR......RRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR##...################RRRR
+RRRRRRR#RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR...RRRRRRRRRRRRRRRRRRRR
+RRRRRRR##RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR....#############RRRRRR
+RRRRRRR##FFFT#####TF#####TFT############.....#############RRRRRR
+RRRRRRR##FFTT#####TT#####TTT############..=..#############RRRRRR
+RRRRRRR##TTTT#####TT#####TTT############..=..#############RRRRRR
+RR.....##FFFF#####FF#####FFF#C##########..=..#############RRRRRR
+RR..S..###..........................####..=..#############RRRRRR
+R#..................................####..=..S........####RRRRRR
+R#W........=======================..####..=...........####RRRRRR
+R#.........=======================..####..==========..####TRRRRR
+RR.........===......................####..=...........####TRRRRR
+RR.....###.===.........#######......####..=...........####TRRRRR
+RR.....##..===..####...#######............=.#######...####TRRRRR
+RRRRRRR##..===..####.F.#######............=.#######.....FTFRRRRR
+RRRRRRR##..===..####...#######............=.#######....RRRRRRRRR
+RRRRRRR##..===..####FFS#######............=.###B###....RRRRRRRRR
+RRRRRRR##..===............................=......F.....RRRRRRRRR
+RRRRRRR##..===............................=......F.....RRRRRRRRR
+RRRRRRR##..=====================================.F....#RRRRRRRRR
+RRRRRRR##..=====================================.F....#RRRRRRRRR
+RRRRRRR##....................................===.F....#####RRRRR
+RRRRRRR##.......########.....................===.F....#####RRRRR
+RRRRRRR##RRRRRRF########.RRRRRR.RRRFFFFFFFFF.===.F....#####RRRRR
+RRRRRRR#RRRRRRRF########.RRRRRR.RRRTTTTTTTTF.===.F....#####RRRRR
+RRRRRRR#RRRRRRRF########.RRRRRR.RRRTFTTFTTTF.===.F.........RRRRR
+RRRRRRR#RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF.===.FRRRRRRRRRRRRRR
+RRRRRRR#RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF.....FRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRF.....FRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR.....RRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR########F.....F###########RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR########F.....F###########RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR########F.....F###########RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR.#######F.....F...........RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR.....###F.....F...........RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR.....###F.....F...........RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR....FFFFF.....F...........RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR##..F.........F...........RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR##..F.....................RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR##..F..l.l....l....l.l....RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR....F.....................RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR....F.....................RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR....F.....................RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR....F.....................RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR....F.....................RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR..##F.....................RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR..##F..l.l.....#########..RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR..##F........l.#########.lRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR....F..........#####......RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR...............#####......RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR##.............##.........RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR##..####.......###.....###RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR##..####.lS....###.....###RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR.......RRRR.......RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR#.....#RRRR.......RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR#WWWWW#RRRR.....FFRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR#######RRRR..F..FFRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR

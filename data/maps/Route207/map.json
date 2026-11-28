@@ -17,7 +17,7 @@
   "connections": [
     {
       "map": "MAP_OREBURGH_CITY",
-      "offset": 0,
+      "offset": -32,
       "direction": "down"
     }
   ],

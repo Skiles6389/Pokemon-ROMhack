@@ -49,14 +49,14 @@
       "y": 7,
       "elevation": 0,
       "dest_map": "MAP_OREBURGH_CITY",
-      "dest_warp_id": "5"
+      "dest_warp_id": "6"
     },
     {
       "x": 6,
       "y": 7,
       "elevation": 0,
       "dest_map": "MAP_OREBURGH_CITY",
-      "dest_warp_id": "5"
+      "dest_warp_id": "6"
     }
   ],
   "coord_events": [],

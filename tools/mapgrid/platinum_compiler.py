@@ -16,7 +16,8 @@ Characters
   P paved ground (city styles)  K shrub (solid)  l lamp post (solid; head drawn above)
 
 Styles (``@style``): ``mauville`` (default; General + Mauville), ``petalburg``
-(General + Petalburg: white rail fences) and ``rustboro`` (General + Rustboro:
+(General + Petalburg: white rail fences), ``route_rustboro`` (petalburg terrain, Rustboro
+secondary for routes next to a Rustboro-style city) and ``rustboro`` (General + Rustboro:
 paved city, diagonal-brick roads, iron fences, lamps).  ``@bldg x0 y0 x1 y1 KIND
 [door_x door_y DEST WARPID ...]`` places a stretchable Emerald facade (Rustboro
 ``civic`` / ``gray``) over a rectangle, with zero or more doors on its bottom row.
@@ -56,6 +57,11 @@ STYLES = {
     "petalburg": dict(path=[[0x118, 0x119, 0x11A], [0x120, 0x121, 0x122], [0x128, 0x129, 0x12A]],
                       fence_h=0x03E, fence_l=0x045, fence_r=0x047, exit=None, pave=GRASS,
                       secondary="gTileset_Petalburg"),
+    # Routes beside a Rustboro-style city (Route 203): General-only terrain and fences,
+    # Rustboro dark doorway for walk-in exits, so the seam to the city is drawable.
+    "route_rustboro": dict(path=[[0x118, 0x119, 0x11A], [0x120, 0x121, 0x122], [0x128, 0x129, 0x12A]],
+                           fence_h=0x03E, fence_l=0x045, fence_r=0x047, exit=0x282, pave=GRASS,
+                           secondary="gTileset_Rustboro"),
     # Rustboro secondary: pave 0x2BB, diagonal-brick road 0x2C3, iron fence, lamp post.
     # (The pale-blue 0x2F8-0x30A set is a 2-wide lane frame in vanilla Rustboro; its
     # centre 0x301 is never used there and wide fills of it read as static/snow.)
