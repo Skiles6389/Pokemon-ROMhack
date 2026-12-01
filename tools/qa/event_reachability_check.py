@@ -1,0 +1,367 @@
+#!/usr/bin/env python3
+"""BFS reachability of warps, items and trainers from each warp landing.
+
+Default maps: Route 204 South/North, Ravaged Path, Floaroma Town and its
+interiors.  Walkability matches the engine (map.bin collision, door/cave
+behaviours).  Breakable rocks block the default (no-field-move) pass;
+`--smash` also reports a Rock-Smash pass.  Surf-only water is never
+walkable on the default pass (items behind water are noted, not a FAIL
+for the main path).
+
+FAIL when:
+  * a warp landing is not standable
+  * two warps on the same map cannot reach each other without Rock Smash
+    or Surf (a softlock if the player is missing those field moves)
+  * an item ball or trainer is on a non-standable tile
+  * an item or trainer is unreachable even with Rock Smash (and is not
+    behind Surf water, which is reported as surf_gated)
+
+Also reports the max number of object events inside the engine spawn
+window (~20x17 tiles) so maps stay under the 16-slot object cap.
+
+  python3 tools/qa/event_reachability_check.py [Map ...]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from collections import deque
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO))
+from tools.qa.warp_landing_check import (  # noqa: E402
+    TILESET_ATTR_PATHS,
+    is_walkable,
+    load_cells,
+    load_map,
+)
+
+DEFAULT_MAPS = [
+    "Route204_South",
+    "Route204_North",
+    "RavagedPath",
+    "FloaromaTown",
+    "FloaromaTown_FlowerShop",
+    "FloaromaTown_House1",
+    "FloaromaTown_House2",
+    "FloaromaTown_Mart",
+    "FloaromaTown_PokemonCenter_1F",
+]
+
+# Behaviours that require Surf (not puddles / shallow water).
+SURF_BEHAVIORS = {
+    0x10,  # MB_POND_WATER
+    0x11,  # MB_INTERIOR_DEEP_WATER
+    0x12,  # MB_DEEP_WATER
+    0x13,  # MB_WATERFALL
+    0x14,  # MB_SOOTOPOLIS_DEEP_WATER
+    0x15,  # MB_OCEAN_WATER
+}
+
+
+def behavior_for(layout: dict, mt: int) -> int:
+    """2-byte Emerald metatile attributes (behaviour in the low byte)."""
+    import struct
+    if mt < 0x200:
+        primary = layout.get("primary_tileset", "gTileset_General")
+        rel = TILESET_ATTR_PATHS.get(primary, TILESET_ATTR_PATHS["gTileset_General"])
+        idx = mt
+    else:
+        rel = TILESET_ATTR_PATHS.get(layout.get("secondary_tileset", ""))
+        if not rel:
+            return -1
+        idx = mt - 0x200
+    path = REPO / rel
+    if not path.exists():
+        return -1
+    data = path.read_bytes()
+    if idx * 2 + 2 > len(data):
+        return -1
+    return struct.unpack_from("<H", data, idx * 2)[0] & 0xFF
+
+
+# Engine spawn window in TrySpawnObjectEvents (map coordinates):
+#   x in [px-9, px+10], y in [py-7, py+9]
+SPAWN_X_LO, SPAWN_X_HI = 9, 10
+SPAWN_Y_LO, SPAWN_Y_HI = 7, 9
+OBJECT_EVENTS_COUNT = 16
+# Leave a little room for the player (and a follower).
+SPAWN_OBJECT_BUDGET = 14
+
+
+def standable(layout, mt, coll) -> bool:
+    return is_walkable(layout, mt, coll)
+
+
+def is_surf(layout, mt) -> bool:
+    return behavior_for(layout, mt) in SURF_BEHAVIORS
+
+
+def foot_walkable(layout, mt, coll) -> bool:
+    if is_surf(layout, mt):
+        return False
+    return standable(layout, mt, coll)
+
+
+def cells_of(name: str):
+    packed = load_cells(name)
+    if packed is None:
+        return None
+    cells, w, h, meta, layout = packed
+    return cells, w, h, meta, layout
+
+
+def neighbors(x, y):
+    for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+        yield x + dx, y + dy
+
+
+def flood(seeds, walk: set[tuple[int, int]]) -> set[tuple[int, int]]:
+    seen: set[tuple[int, int]] = set()
+    q = deque()
+    for s in seeds:
+        if s in walk and s not in seen:
+            seen.add(s)
+            q.append(s)
+    while q:
+        x, y = q.popleft()
+        for n in neighbors(x, y):
+            if n in walk and n not in seen:
+                seen.add(n)
+                q.append(n)
+    return seen
+
+
+def classify_objects(meta: dict):
+    rocks, items, trainers, others = [], [], [], []
+    for i, o in enumerate(meta.get("object_events") or []):
+        gfx = o.get("graphics_id", "")
+        scr = o.get("script", "")
+        tt = o.get("trainer_type", "TRAINER_TYPE_NONE")
+        pos = (int(o["x"]), int(o["y"]))
+        rec = {"i": i, "pos": pos, "gfx": gfx, "script": scr, "flag": o.get("flag", "0")}
+        if "BREAKABLE_ROCK" in gfx or "ROCK_SMASH" in gfx:
+            rocks.append(rec)
+        elif "ITEM_BALL" in gfx or "FindItem" in scr or "VisibleItems" in scr:
+            items.append(rec)
+        elif tt and tt != "TRAINER_TYPE_NONE":
+            rec["trainer_type"] = tt
+            trainers.append(rec)
+        else:
+            others.append(rec)
+    hidden = []
+    for i, b in enumerate(meta.get("bg_events") or []):
+        typ = (b.get("type") or "").lower()
+        if typ in ("hidden_item", "secret_base_item") or "hidden" in typ:
+            hidden.append({"i": i, "pos": (int(b["x"]), int(b["y"])), "script": b.get("script", ""), "kind": typ})
+    warps = [{"i": i, "pos": (int(w["x"]), int(w["y"])), "dest": w.get("dest_map"), "dest_id": w.get("dest_warp_id")}
+             for i, w in enumerate(meta.get("warp_events") or [])]
+    return warps, rocks, items, trainers, hidden, others
+
+
+def spawn_window_max(objects: list[tuple[int, int]], w: int, h: int) -> tuple[int, tuple[int, int] | None]:
+    mx = 0
+    worst = None
+    for py in range(h):
+        for px in range(w):
+            n = sum(1 for x, y in objects if px - SPAWN_X_LO <= x <= px + SPAWN_X_HI and py - SPAWN_Y_LO <= y <= py + SPAWN_Y_HI)
+            if n > mx:
+                mx = n
+                worst = (px, py)
+    return mx, worst
+
+
+def check_map(name: str) -> dict:
+    loaded = cells_of(name)
+    if loaded is None:
+        return {"map": name, "status": "SKIP", "issues": [f"{name}: missing map or layout"]}
+    cells, w, h, meta, layout = loaded
+    warps, rocks, items, trainers, hidden, others = classify_objects(meta)
+    rock_pos = {r["pos"] for r in rocks}
+    issues: list[str] = []
+    notes: list[str] = []
+
+    def mt_coll(x, y):
+        if not (0 <= x < w and 0 <= y < h):
+            return None, None
+        return cells[y][x][0], cells[y][x][1]
+
+    foot: set[tuple[int, int]] = set()
+    surf: set[tuple[int, int]] = set()
+    for y in range(h):
+        for x in range(w):
+            mt, coll = cells[y][x][0], cells[y][x][1]
+            if is_surf(layout, mt) and (coll == 0 or standable(layout, mt, coll)):
+                surf.add((x, y))
+            if foot_walkable(layout, mt, coll):
+                foot.add((x, y))
+
+    # --- warp landings must be standable ---
+    for wr in warps:
+        x, y = wr["pos"]
+        mt, coll = mt_coll(x, y)
+        if mt is None or not standable(layout, mt, coll):
+            issues.append(f"warp#{wr['i']} {wr['pos']} not standable mt={mt} coll={coll}")
+
+    # Default pass: no smash, no surf. Rocks are blocked.
+    no_smash = foot - rock_pos
+    # Smash pass: rocks become walkable (the floor under them is already in foot).
+    with_smash = set(foot)
+
+    def connection_seeds(walk):
+        seeds = []
+        for conn in meta.get("connections") or []:
+            d = conn.get("direction")
+            if d == "left":
+                seeds += [(0, y) for y in range(h) if (0, y) in walk]
+            elif d == "right":
+                seeds += [(w - 1, y) for y in range(h) if (w - 1, y) in walk]
+            elif d == "up":
+                seeds += [(x, 0) for x in range(w) if (x, 0) in walk]
+            elif d == "down":
+                seeds += [(x, h - 1) for x in range(w) if (x, h - 1) in walk]
+        return seeds
+
+    # Reachability seeds: every warp landing plus any connection-edge cell
+    # (routes can have disjoint walkable parts that each touch a seam).
+    ns_seeds = [wr["pos"] for wr in warps if wr["pos"] in no_smash] + connection_seeds(no_smash)
+    sm_seeds = [wr["pos"] for wr in warps if wr["pos"] in with_smash] + connection_seeds(with_smash)
+    reach_ns = flood(ns_seeds, no_smash)
+    reach_sm = flood(sm_seeds, with_smash)
+    # Per-landing: every pair of warps must share a no-smash component.
+    warp_components = []
+    assigned: set[tuple[int, int]] = set()
+    for wr in warps:
+        p = wr["pos"]
+        if p in assigned:
+            continue
+        if p not in no_smash:
+            # try with-smash only
+            comp = flood([p], with_smash)
+            warp_components.append(("smash_only", comp))
+            assigned |= {q for q in (ww["pos"] for ww in warps) if q in comp}
+            continue
+        comp = flood([p], no_smash)
+        warp_components.append(("no_smash", comp))
+        assigned |= {q for q in (ww["pos"] for ww in warps) if q in comp}
+
+    if len(warps) >= 2:
+        # On a cave / interior (no connections) every warp must share a
+        # no-smash foot component so the player cannot get stuck mid-map.
+        # On a connected outdoor map, each warp only needs to be reachable
+        # from a connection edge or another warp (disjoint seams are OK).
+        has_conn = bool(meta.get("connections"))
+        ns_ok = all(wr["pos"] in reach_ns for wr in warps)
+        if not ns_ok:
+            missing = [f"#{wr['i']}{wr['pos']}" for wr in warps if wr["pos"] not in reach_ns]
+            issues.append(f"warps not reachable without Rock Smash/Surf: {', '.join(missing)}")
+        elif not has_conn:
+            # Still require all warps to share one component (Ravaged Path).
+            comps = []
+            seen = set()
+            for wr in warps:
+                p = wr["pos"]
+                if p in seen or p not in no_smash:
+                    continue
+                comp = flood([p], no_smash)
+                comps.append(comp)
+                seen |= {ww["pos"] for ww in warps if ww["pos"] in comp}
+            if len(comps) > 1:
+                issues.append(f"warps sit in {len(comps)} disconnected no-smash components")
+
+    def reach_status(pos, kind: str):
+        if pos not in foot and pos not in surf:
+            return "off_floor"
+        if pos in reach_ns:
+            return "ok"
+        if pos in reach_sm:
+            return "smash_gated"
+        # reachable from a warp if we also allow surf
+        both = flood([wr["pos"] for wr in warps if wr["pos"] in foot | surf], foot | surf)
+        both_sm = flood([wr["pos"] for wr in warps if wr["pos"] in foot | surf], (foot - rock_pos) | surf | rock_pos)
+        if pos in both or pos in both_sm:
+            return "surf_gated"
+        return "unreachable"
+
+    results_items = []
+    for it in items + hidden:
+        st = reach_status(it["pos"], "item")
+        label = it.get("script") or it.get("flag") or "item"
+        results_items.append({**it, "status": st})
+        if st == "off_floor":
+            issues.append(f"item {label} {it['pos']} not on standable floor")
+        elif st == "unreachable":
+            issues.append(f"item {label} {it['pos']} unreachable even with Rock Smash")
+        elif st == "smash_gated":
+            notes.append(f"item {label} {it['pos']} requires Rock Smash")
+        elif st == "surf_gated":
+            notes.append(f"item {label} {it['pos']} requires Surf (and maybe Rock Smash)")
+
+    results_trainers = []
+    for tr in trainers:
+        st = reach_status(tr["pos"], "trainer")
+        results_trainers.append({**tr, "status": st})
+        if st == "off_floor":
+            issues.append(f"trainer {tr['script']} {tr['pos']} not on standable floor")
+        elif st in ("unreachable", "surf_gated"):
+            issues.append(f"trainer {tr['script']} {tr['pos']} not reachable on foot ({st})")
+        elif st == "smash_gated":
+            notes.append(f"trainer {tr['script']} {tr['pos']} requires Rock Smash")
+
+    # Rocks themselves should sit on floor tiles
+    for r in rocks:
+        if r["pos"] not in foot and r["pos"] not in surf:
+            issues.append(f"rock {r['flag'] or r['i']} {r['pos']} not on standable floor")
+
+    obj_pts = [(int(o["x"]), int(o["y"])) for o in (meta.get("object_events") or [])]
+    mx, worst = spawn_window_max(obj_pts, w, h)
+    if mx > SPAWN_OBJECT_BUDGET:
+        issues.append(
+            f"spawn window has {mx} objects at player {worst} "
+            f"(budget {SPAWN_OBJECT_BUDGET}, hard cap {OBJECT_EVENTS_COUNT} incl. player)"
+        )
+    elif mx:
+        notes.append(f"max objects in spawn window: {mx} at player {worst}")
+
+    status = "FAIL" if issues else "PASS"
+    return {
+        "map": name,
+        "status": status,
+        "issues": issues,
+        "notes": notes,
+        "warps": len(warps),
+        "items": len(items) + len(hidden),
+        "trainers": len(trainers),
+        "rocks": len(rocks),
+        "foot_tiles": len(foot),
+        "spawn_max": mx,
+        "item_detail": results_items,
+        "trainer_detail": results_trainers,
+    }
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("maps", nargs="*", default=DEFAULT_MAPS)
+    ap.add_argument("--json", type=Path)
+    a = ap.parse_args()
+    results = [check_map(m) for m in a.maps]
+    fails = [r for r in results if r["status"] == "FAIL"]
+    for r in results:
+        print(f"{r['status']:4}  {r['map']}")
+        for issue in r.get("issues") or []:
+            print(f"       FAIL {issue}")
+        for note in r.get("notes") or []:
+            print(f"       note {note}")
+    print(f"=== event_reachability_check: {len(results) - len(fails)}/{len(results)} PASS ===")
+    if a.json:
+        # drop bulky detail if writing a short report? keep it.
+        a.json.parent.mkdir(parents=True, exist_ok=True)
+        a.json.write_text(json.dumps(results, indent=2) + "\n")
+    return 1 if fails else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
