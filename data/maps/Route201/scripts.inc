@@ -399,22 +399,24 @@ Route201_Text_BarryMeet:
 
 Route201_Text_RowanConnectionDawn:
 	.string "ROWAN: Ah, {PLAYER}.\p"
-	.string "Dawn told me what happened at the\n"
-	.string "lake--and about the POKéMON you chose.\p"
-	.string "That POKéMON already has a strong\n"
-	.string "connection with you.\p"
-	.string "Come see me at my lab in Sandgem Town.\n"
-	.string "There is more I would like to ask.$"
-
+	.string "Dawn filled me in on the lake,\n"
+	.string "and on the POKéMON you decided\n"
+	.string "to take with you.\p"
+	.string "The two of you already trust each\n"
+	.string "other more than I expected.\p"
+	.string "Stop by the laboratory in Sandgem\n"
+	.string "Town when you can.\n"
+	.string "I have a few more questions.$"
 Route201_Text_RowanConnectionLucas:
 	.string "ROWAN: Ah, {PLAYER}.\p"
-	.string "Lucas told me what happened at the\n"
-	.string "lake--and about the POKéMON you chose.\p"
-	.string "That POKéMON already has a strong\n"
-	.string "connection with you.\p"
-	.string "Come see me at my lab in Sandgem Town.\n"
-	.string "There is more I would like to ask.$"
-
+	.string "Lucas filled me in on the lake,\n"
+	.string "and on the POKéMON you decided\n"
+	.string "to take with you.\p"
+	.string "The two of you already trust each\n"
+	.string "other more than I expected.\p"
+	.string "Stop by the laboratory in Sandgem\n"
+	.string "Town when you can.\n"
+	.string "I have a few more questions.$"
 Route201_Text_BarryAdvantage:
 	.string "BARRY: Alright--no more waiting!\p"
 	.string "My POKéMON has the advantage.\n"

@@ -31,18 +31,17 @@ Route204_South_EventScript_JubilifeSign::
 @ Official Platinum route / NPC text (pret/pokeplatinum res/text/route_204_south.json).
 @ Trainer battle lines: see note at bottom of Route204_North/scripts.inc.
 Route204_South_Text_Youngster:
-	.string "There are boulders blocking the way\n"
-	.string "inside the cavern…\p"
-	.string "I think a POKéMON's hidden move will be\n"
-	.string "able to smash those boulders, though.$"
-
+	.string "The cave up ahead is jammed with rocks.\n"
+	.string "A few gaps are wide enough to slip\n"
+	.string "through, but the rest look like they\n"
+	.string "would yield to a hidden move that\n"
+	.string "smashes stone.$"
 Route204_South_Text_JubilifeSign:
-	.string "Rt. 204\n"
-	.string "Jubilife City$"
-
+	.string "ROUTE 204\n"
+	.string "South: Jubilife City$"
 Route204_South_Text_RavagedPathSign:
+	.string "Cave ahead:\n"
 	.string "Ravaged Path$"
-
 Route204_South_Text_SarahIntro:
 	.string "You look new around here.\n"
 	.string "Let's see what you've got!$"

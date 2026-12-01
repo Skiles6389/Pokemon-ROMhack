@@ -33,33 +33,29 @@ FloaromaTown_House2_EventScript_Clefairy::
 	end
 
 FloaromaTown_House2_Text_FloaromaTownWasBarren:
-	.string "Floaroma Town was a barren, desolate\n"
-	.string "hill long ago, avoided even by POKéMON.\p"
-	.string "People started planting flowers on it\n"
-	.string "because it was such a sad place.\p"
-	.string "But nothing would grow…\n"
-	.string "People didn't know what to do…\p"
-	.string "And then one day, someone expressed\n"
-	.string "thanks for the blessings of nature.\p"
-	.string "Then, the whole hill burst into bloom.$"
-
+	.string "This used to be a bare hill.\n"
+	.string "Even POKéMON stayed away.\p"
+	.string "People tried to cover it in flowers\n"
+	.string "because the place felt so empty.\p"
+	.string "Nothing took root, no matter how\n"
+	.string "hard they worked.\p"
+	.string "Then a visitor said a plain thank-you\n"
+	.string "for what the land still offered.\p"
+	.string "After that, the whole slope burst\n"
+	.string "into color.$"
 FloaromaTown_House2_Text_CuteHowPokemonPluckBerries:
-	.string "Do you think it's cute how\n"
-	.string "POKéMON pluck Berries?$"
-
+	.string "Quick question.\n"
+	.string "Do you also melt a little when a\n"
+	.string "POKéMON snatches a Berry to eat?$"
 FloaromaTown_House2_Text_HeresTMForPluck:
-	.string "Yes! You agreed!\n"
-	.string "Here's the TM for the move Pluck!$"
-
+	.string "I knew it! Then this is yours--\n"
+	.string "the TM for Pluck.$"
 FloaromaTown_House2_Text_IJustLikeWeirdThings:
-	.string "Oh…\n"
-	.string "I guess I just like weird things…$"
-
+	.string "Ah. Maybe that taste is just mine.$"
 FloaromaTown_House2_Text_UsingPluckEatsBerry:
-	.string "When a POKéMON uses Pluck, it eats\n"
-	.string "a Berry held by its foe in battle.\p"
-	.string "I like how it steals a Berry.\n"
-	.string "It's so cute!$"
-
+	.string "Pluck lets a POKéMON eat the Berry\n"
+	.string "its opponent is holding mid-battle.\p"
+	.string "It's sneaky, and I can't get enough\n"
+	.string "of that little swipe.$"
 FloaromaTown_House2_Text_ClefairyCry:
-	.string "CLEFAIRY: Rii?$"
+	.string "CLEFAIRY: Pii-pii!$"

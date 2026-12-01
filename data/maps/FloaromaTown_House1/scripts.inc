@@ -11,12 +11,10 @@ FloaromaTown_House1_EventScript_PokefanM::
 	end
 
 FloaromaTown_House1_Text_PokefanF:
-	.string "Some kinds of POKéMON appear only\n"
-	.string "if they're attracted by the sweet\l"
-	.string "scent of Honey.$"
-
+	.string "A few species won't show themselves\n"
+	.string "unless the smell of Honey lures\n"
+	.string "them in.$"
 FloaromaTown_House1_Text_PokefanM:
-	.string "POKéMON must have an acute sense\n"
-	.string "of smell.\p"
-	.string "They can sense the aroma of Honey\n"
-	.string "from very far away.$"
+	.string "Their noses put ours to shame.\n"
+	.string "A hint of Honey can pull them in\n"
+	.string "from way down the road.$"

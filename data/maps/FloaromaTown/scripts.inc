@@ -87,91 +87,72 @@ FloaromaTown_EventScript_MeadowSign::
 
 @ Official Platinum text (pret/pokeplatinum res/text/floaroma_town.json).
 FloaromaTown_Text_ThisDoesntSeemCool:
-	.string "Aren't we Team Galactic?\n"
-	.string "And we're assigned here?\p"
-	.string "Standing around among flowers…\n"
-	.string "This doesn't seem all that cool.$"
-
+	.string "We're Team Galactic.\n"
+	.string "This is the job they handed us?\p"
+	.string "Standing guard in a flower bed...\n"
+	.string "I signed up for something louder.$"
 FloaromaTown_Text_DontComplain:
-	.string "Hey now! Don't complain.\n"
-	.string "This is a pretty decent assignment.\p"
-	.string "But Bug- and Grass-type POKéMON so\n"
-	.string "creep me out…\p"
-	.string "I don't like being here either.$"
-
+	.string "Quit moaning.\n"
+	.string "A quiet post is a lucky post.\p"
+	.string "I still hate being around Bug-type\n"
+	.string "and Grass-type POKéMON, though.\p"
+	.string "So, yeah, I'm not thrilled either.$"
 FloaromaTown_Text_IWantedToGetFlowers:
-	.string "I wanted to get some flowers from\n"
-	.string "the Floaroma Meadow…\p"
-	.string "But some Team Galactic guys in snazzy\n"
-	.string "outfits came along…$"
-
+	.string "I was heading to Floaroma Meadow\n"
+	.string "for a handful of blooms.\p"
+	.string "Then a pair of Team Galactic members\n"
+	.string "in those flashy uniforms cut me off.$"
 FloaromaTown_Text_GalacticGuysWentToMeadow:
-	.string "Those Galactic guys went to the\n"
-	.string "meadow past these flowers here…$"
-
+	.string "They slipped through the flowers\n"
+	.string "and went straight into the meadow.$"
 FloaromaTown_Text_OddlyPleasantMood:
-	.string "Being surrounded by flowers puts me\n"
-	.string "in an oddly pleasant mood.$"
-
+	.string "All these petals have me grinning\n"
+	.string "for no good reason.$"
 FloaromaTown_Text_ISimplyLoveItHere:
-	.string "I simply love it here…\n"
-	.string "The atmosphere is so uplifting.\p"
-	.string "You came to get emotionally healed\n"
-	.string "too, didn't you?$"
-
+	.string "This town settles me down.\n"
+	.string "The air even feels kinder here.\p"
+	.string "You walked in looking worn out.\n"
+	.string "Taking a break, right?$"
 FloaromaTown_Text_WelcomeToFloaroma:
-	.string "Welcome to Floaroma, the town of\n"
-	.string "flowers, flowers, and more flowers!\p"
-	.string "You should plant some flowers of\n"
-	.string "your own, too. Yay for flowers!$"
-
+	.string "This is Floaroma--blooms as far\n"
+	.string "as you can see, then a few more.\p"
+	.string "If you have a spare patch of dirt,\n"
+	.string "try growing some yourself!$"
 FloaromaTown_Text_BerriesCanBeFoodForPokemon:
-	.string "The Berries you pick can be used as\n"
-	.string "food for POKéMON.\p"
-	.string "You can also trade them in at the\n"
-	.string "florist's.\p"
-	.string "They'll exchange Berries for\n"
-	.string "Accessories to dress up your POKéMON.$"
-
+	.string "Ripe Berries make a fine snack\n"
+	.string "for a hungry POKéMON.\p"
+	.string "The florist in town will also trade\n"
+	.string "them for Accessories, if you want\n"
+	.string "your partner dressed up.$"
 FloaromaTown_Text_DrawnHereByHoney:
-	.string "I got drawn here by the sweet scent\n"
-	.string "of Honey…\p"
-	.string "Seriously, what's that? What am I?\n"
-	.string "A POKéMON or something? Mmm… Honey.$"
-
+	.string "I followed a trail of Honey\n"
+	.string "and ended up here.\p"
+	.string "Listen to me. I sound like a POKéMON\n"
+	.string "chasing a snack. ...Still smells good.$"
 FloaromaTown_Text_HaveGracideaFlowers:
-	.string "Oh, a SHAYMIN?\p"
-	.string "If you have that POKéMON, then you\n"
-	.string "also should have some Gracidea flowers.\p"
-	.string "I've got a whole bunch, so you can have\n"
-	.string "some.$"
-
+	.string "A SHAYMIN? Then you ought to be\n"
+	.string "carrying Gracidea flowers already.\p"
+	.string "I've got extras at home.\n"
+	.string "Please, take a few.$"
 FloaromaTown_Text_GracideaFlowersBeenAroundLongTime:
-	.string "Gracidea flowers have been around a\n"
-	.string "long time in this region.\p"
-	.string "They're given as bouquets to express\n"
-	.string "feelings of gratitude.\p"
-	.string "Isn't that charming?\p"
-	.string "With these Gracidea flowers you don't\n"
-	.string "need to say thanks with words.\p"
-	.string "You can, instead, demonstrate your\n"
-	.string "gratitude with a bouquet. How nice!$"
-
+	.string "Folks around Sinnoh have grown\n"
+	.string "Gracidea for ages.\p"
+	.string "A bouquet of them is how we say\n"
+	.string "thank you without making a speech.\p"
+	.string "I like that better than a long\n"
+	.string "string of words, don't you?$"
 FloaromaTown_Text_DoYouKnowGracideaFlowers:
-	.string "Do you know about Gracidea flowers?\p"
-	.string "They're given as bouquets to express\n"
-	.string "feelings of gratitude.\p"
-	.string "It's an enduring tradition around these\n"
-	.string "parts.$"
-
+	.string "Ever heard of Gracidea?\p"
+	.string "Around here we hand them over as a\n"
+	.string "bouquet when we want to say thanks.\p"
+	.string "It's been the custom for as long\n"
+	.string "as anyone can remember.$"
 FloaromaTown_Text_TownSign:
-	.string "Floaroma Town\n"
-	.string "Vivid & Scented$"
-
+	.string "FLOAROMA TOWN\n"
+	.string "Petals on every breeze$"
 FloaromaTown_Text_FlowerShopSign:
-	.string "Pick a Peck of Colors Flower Shop\n"
-	.string "Free Berries Available$"
-
+	.string "Pick a Peck of Colors\n"
+	.string "Flower Shop$"
 FloaromaTown_Text_MeadowSign:
-	.string "Floaroma Meadow Ahead\n"
-	.string "Honey Available$"
+	.string "Floaroma Meadow this way\n"
+	.string "Honey is gathered ahead$"

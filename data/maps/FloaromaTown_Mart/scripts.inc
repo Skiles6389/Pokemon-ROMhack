@@ -35,14 +35,13 @@ FloaromaTown_Mart_EventScript_SchoolKid::
 
 @ Official Platinum text (floaroma_town_mart.json).
 FloaromaTown_Mart_Text_Beauty:
-	.string "I'm going to dress up my POKéMON with\n"
-	.string "cute Accessories and take it to the\l"
-	.string "TV station in Jubilife City.\p"
-	.string "That way, everyone in the region\n"
-	.string "will be able to see my POKéMON!$"
-
+	.string "I'm hunting for Accessories that\n"
+	.string "will photograph well.\p"
+	.string "Next stop is Jubilife's TV studio.\n"
+	.string "If we get on the air, people all\n"
+	.string "over Sinnoh might notice us!$"
 FloaromaTown_Mart_Text_SchoolKid:
-	.string "You can't buy Berries or Accessories\n"
-	.string "at POKé Marts.\p"
-	.string "It's better for me that way.\n"
-	.string "I won't waste money impulse shopping.$"
+	.string "POKé Marts don't stock Berries\n"
+	.string "or Accessories, you know.\p"
+	.string "Saves me from emptying my wallet\n"
+	.string "on a whim.$"

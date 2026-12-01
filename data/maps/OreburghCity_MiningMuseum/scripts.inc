@@ -31,9 +31,8 @@ OreburghCity_MiningMuseum_EventScript_ExhibitHistory::
 	end
 
 OreburghCity_MiningMuseum_Text_Receptionist:
-	.string "Welcome to the OREBURGH MINING\n"
-	.string "MUSEUM! Entry is free.$"
-
+	.string "This is the Oreburgh Mining Museum.\n"
+	.string "Come in--there's no admission fee.$"
 OreburghCity_MiningMuseum_Text_OldMan:
 	.string "I swung a pickaxe in that mine\n"
 	.string "for forty years.$"

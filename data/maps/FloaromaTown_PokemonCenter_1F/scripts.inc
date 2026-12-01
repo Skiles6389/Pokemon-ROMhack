@@ -30,19 +30,17 @@ FloaromaTown_PokemonCenter_1F_EventScript_Pokefan::
 @ Official Platinum text (floaroma_town_pokecenter_1f.json).
 @ The two “daily trainer” NPCs (and the unused Ariel lines) are not ported.
 FloaromaTown_PokemonCenter_1F_Text_Ace:
-	.string "If you've got POKéMON with you,\n"
-	.string "it's safe for even a kid like you\l"
-	.string "to go off traveling alone.$"
-
+	.string "Bring a POKéMON along and even a\n"
+	.string "kid can walk the roads without\n"
+	.string "getting in over their head.$"
 FloaromaTown_PokemonCenter_1F_Text_BattleGirl:
-	.string "I had a battle the other day, and my\n"
-	.string "POKéMON's HP got low.\p"
-	.string "I thought we were done for.\p"
-	.string "And then, all of a sudden, my POKéMON\n"
-	.string "ate the Berry it was holding! Whew!$"
-
+	.string "I nearly dropped a battle last week.\n"
+	.string "My partner's HP was almost gone.\p"
+	.string "Then it swallowed the Berry I had\n"
+	.string "given it to hold, all on its own.\p"
+	.string "I still get shaky thinking about it.$"
 FloaromaTown_PokemonCenter_1F_Text_Pokefan:
-	.string "There've been problems with the\n"
-	.string "electric power lately.\p"
-	.string "Is there some trouble at the Valley\n"
-	.string "Windworks?$"
+	.string "The lights have been flickering\n"
+	.string "around town.\p"
+	.string "You don't suppose the Valley\n"
+	.string "Windworks is acting up?$"

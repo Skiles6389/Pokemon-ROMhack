@@ -30,25 +30,23 @@ FloaromaTown_FlowerShop_EventScript_HaveSprayduck::
 	end
 
 FloaromaTown_FlowerShop_Text_BerryWillGrow:
-	.string "A single Berry will grow into a plant\n"
-	.string "that makes several Berries.\p"
-	.string "By planting one, there will be more\n"
-	.string "and more Berries in the world.\p"
-	.string "I hope you will help us spread more\n"
-	.string "Berries everywhere!$"
-
+	.string "Plant one Berry and you'll get a\n"
+	.string "bush that bears a whole handful.\p"
+	.string "That's how they multiply--one gift\n"
+	.string "turns into a garden if people bother\n"
+	.string "to tuck them in the dirt.\p"
+	.string "I'd love it if you helped them\n"
+	.string "spread a little farther.$"
 FloaromaTown_FlowerShop_Text_PlantBerryInSoil:
-	.string "Please plant that Berry in soft,\n"
-	.string "earthy soil.\p"
-	.string "If you come by again tomorrow,\n"
-	.string "I'll have a different Berry for you.$"
-
+	.string "Tuck that Berry into a patch of\n"
+	.string "soft soil when you get the chance.\p"
+	.string "Stop by tomorrow and I'll have a\n"
+	.string "different kind ready for you.$"
 FloaromaTown_FlowerShop_Text_OfferSprayduck:
-	.string "Trainer, please water Berries using\n"
-	.string "this Sprayduck watering can.$"
-
+	.string "Here--use this Sprayduck to give\n"
+	.string "those Berries a drink.$"
 FloaromaTown_FlowerShop_Text_ExplainSprayduck:
-	.string "Use that Sprayduck to water the soil\n"
-	.string "where you've planted Berries.\p"
-	.string "You should also water Berry plants\n"
-	.string "while they are growing.$"
+	.string "The Sprayduck is for the soil after\n"
+	.string "you plant, and for the bush while\n"
+	.string "it's still growing.\p"
+	.string "Don't let them dry out.$"

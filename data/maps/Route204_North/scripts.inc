@@ -45,38 +45,31 @@ Route204_North_EventScript_FloaromaSign::
 
 @ Official Platinum text (pret/pokeplatinum res/text/route_204_north.json).
 Route204_North_Text_Youngster:
-	.string "Are you raising different kinds of\n"
-	.string "POKéMON?\p"
-	.string "If you only have the same type of\n"
-	.string "POKéMON, you'll have a hard time\l"
-	.string "against types it's weak to.$"
-
+	.string "Build a team with more than one type.\n"
+	.string "\n"
+	.string "If every partner shares the same\n"
+	.string "weakness, one bad matchup stalls\n"
+	.string "the whole group.$"
 Route204_North_Text_HaveThisTM:
-	.string "Hi, are you the flirty type?\n"
-	.string "I'm asking you this to make a point.\p"
-	.string "I teach at the Trainers' School,\n"
-	.string "and I'd like to give you a lesson.\p"
-	.string "But before I do, I'd like you to\n"
-	.string "have this TM.$"
-
+	.string "Hold still a second.\n"
+	.string "I lecture at the Trainers' School,\n"
+	.string "and I've been looking for someone\n"
+	.string "to try this lesson on.\p"
+	.string "Take this TM first.\n"
+	.string "Then I'll explain why it matters.$"
 Route204_North_Text_Captivate:
-	.string "You know how POKéMON have genders?\n"
-	.string "Like, there are males and females?\p"
-	.string "Well, the move Captivate only works\n"
-	.string "against the opposite gender.\p"
-	.string "For example, it only works when used\n"
-	.string "by a male POKéMON on a female.\p"
-	.string "The move sharply lowers the target's\n"
-	.string "Special Attack, or Sp. Atk for short.\p"
-	.string "You also probably know this, but a\n"
-	.string "TM is good for only one use.\p"
-	.string "Choose the POKéMON wisely if you\n"
-	.string "do decide to use it.$"
-
+	.string "Captivate only lands if the user and\n"
+	.string "the target are different genders.\p"
+	.string "A male using it on a female, or the\n"
+	.string "other way around--that's the rule.\p"
+	.string "It cuts the foe's Special Attack,\n"
+	.string "also called Sp. Atk, by a lot.\p"
+	.string "Think before you teach it.\n"
+	.string "Not every POKéMON will get much use\n"
+	.string "out of a move like that.$"
 Route204_North_Text_FloaromaSign:
-	.string "Rt. 204\n"
-	.string "Floaroma Town$"
-
+	.string "ROUTE 204\n"
+	.string "North: Floaroma Town$"
 Route204_North_Text_BrandonIntro:
 	.string "Hey! Let me show you my bug POKéMON!$"
 
