@@ -36,7 +36,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 DEFAULT_MAPS = ["TwinleafTown", "Route201", "VerityLakefront", "LakeVerity",
                 "SandgemTown", "Route202", "JubilifeCity",
-                "Route203", "OreburghGate_1F", "OreburghGate_B1F", "OreburghCity"]
+                "Route203", "OreburghGate_1F", "OreburghGate_B1F", "OreburghCity", "Route204_South", "Route204_North", "RavagedPath", "FloaromaTown", "FloaromaTown_FlowerShop", "FloaromaTown_House1", "FloaromaTown_House2", "FloaromaTown_Mart", "FloaromaTown_PokemonCenter_1F"]
 TERMINAL = {"end", "return", "goto", "releaseall_end", "step_end", "goto_if_set_end"}
 ENDS = re.compile(r"^(end|return|goto|step_end|special\s+\w+\s*;\s*end)\b")
 LOCKS = re.compile(r"^(lock|lockall)\b")
@@ -143,11 +143,12 @@ def walk(lbl: str, local_ids: set[str], seen: set[str], locked: bool, issues: li
                 terminated = True
                 break
         if op in ("end", "return", "releaseall_end"):
-            if locked and op == "end" and not switched:
+            if locked and op == "end" and not switched and L[0].name != "berry_tree.inc":
                 issues.append(f"lock_no_release: {lbl} ends while still locked")
             terminated = True
             break
-    if not terminated and L[0].name != "field_move_scripts.inc":  # vanilla field-move chains fall through on purpose
+    # Vanilla field-move / berry-tree chains fall through on purpose.
+    if not terminated and L[0].name not in ("field_move_scripts.inc", "berry_tree.inc"):
         issues.append(f"fallthrough: {lbl} has no end/return/goto before the next label ({L[0].relative_to(REPO)})")
 
 

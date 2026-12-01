@@ -1290,33 +1290,38 @@
 #define FLAG_VERITY_LAKEFRONT_BARRY_MET                             0x4D2 // Sinnoh m51: lake-entrance meetup done (was FLAG_UNUSED_0x4D2)
 #define FLAG_HIDDEN_ITEM_OREBURGH_CITY_PEARL                        0x4D3 // Sinnoh m53: Platinum hidden item (was FLAG_UNUSED_0x4D3)
 #define FLAG_HIDDEN_ITEM_OREBURGH_CITY_HEART_SCALE                  0x4D4 // Sinnoh m53: Platinum hidden item (was FLAG_UNUSED_0x4D4)
-#define FLAG_UNUSED_0x4D5                                           0x4D5 // Unused Flag
-#define FLAG_UNUSED_0x4D6                                           0x4D6 // Unused Flag
-#define FLAG_UNUSED_0x4D7                                           0x4D7 // Unused Flag
-#define FLAG_UNUSED_0x4D8                                           0x4D8 // Unused Flag
-#define FLAG_UNUSED_0x4D9                                           0x4D9 // Unused Flag
-#define FLAG_UNUSED_0x4DA                                           0x4DA // Unused Flag
-#define FLAG_UNUSED_0x4DB                                           0x4DB // Unused Flag
-#define FLAG_UNUSED_0x4DC                                           0x4DC // Unused Flag
-#define FLAG_UNUSED_0x4DD                                           0x4DD // Unused Flag
-#define FLAG_UNUSED_0x4DE                                           0x4DE // Unused Flag
-#define FLAG_UNUSED_0x4DF                                           0x4DF // Unused Flag
-#define FLAG_UNUSED_0x4E0                                           0x4E0 // Unused Flag
-#define FLAG_UNUSED_0x4E1                                           0x4E1 // Unused Flag
-#define FLAG_UNUSED_0x4E2                                           0x4E2 // Unused Flag
-#define FLAG_UNUSED_0x4E3                                           0x4E3 // Unused Flag
-#define FLAG_UNUSED_0x4E4                                           0x4E4 // Unused Flag
-#define FLAG_UNUSED_0x4E5                                           0x4E5 // Unused Flag
-#define FLAG_UNUSED_0x4E6                                           0x4E6 // Unused Flag
-#define FLAG_UNUSED_0x4E7                                           0x4E7 // Unused Flag
-#define FLAG_UNUSED_0x4E8                                           0x4E8 // Unused Flag
-#define FLAG_UNUSED_0x4E9                                           0x4E9 // Unused Flag
-#define FLAG_UNUSED_0x4EA                                           0x4EA // Unused Flag
-#define FLAG_UNUSED_0x4EB                                           0x4EB // Unused Flag
-#define FLAG_UNUSED_0x4EC                                           0x4EC // Unused Flag
-#define FLAG_UNUSED_0x4ED                                           0x4ED // Unused Flag
-#define FLAG_UNUSED_0x4EE                                           0x4EE // Unused Flag
-#define FLAG_UNUSED_0x4EF                                           0x4EF // Unused Flag
+#define FLAG_ITEM_RAVAGED_PATH_TM03 FLAG_ITEM_RAVAGEDPATH_V06_2
+
+#define FLAG_RECEIVED_ROUTE_204_TM78                                0x4D5 // m54: Ace Trainer TM78 Captivate
+#define FLAG_RECEIVED_FLOAROMA_TM88                                 0x4D6 // m54: middle-house TM88 Pluck
+#define FLAG_HIDE_FLOAROMA_TOWN_GRUNTS                              0x4D7 // m54: Galactic grunts at west meadow entrance
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_01                             0x04D8 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_02                             0x04D9 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_03                             0x04DA // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_04                             0x04DB // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_05                             0x04DC // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_06                             0x04DD // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_07                             0x04DE // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_08                             0x04DF // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_09                             0x04E0 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_10                             0x04E1 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_11                             0x04E2 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_12                             0x04E3 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_13                             0x04E4 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_14                             0x04E5 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_15                             0x04E6 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_16                             0x04E7 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_17                             0x04E8 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_18                             0x04E9 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_19                             0x04EA // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_20                             0x04EB // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_21                             0x04EC // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_22                             0x04ED // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_23                             0x04EE // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_24                             0x04EF // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_25                             0x4F9 // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_26                             0x4FA // m54
+#define FLAG_HIDE_RAVAGED_PATH_ROCK_27                             0x4FF // m54
 
 #define FLAG_DEFEATED_RUSTBORO_GYM                                  0x4F0
 #define FLAG_DEFEATED_DEWFORD_GYM                                   0x4F1
@@ -1328,15 +1333,12 @@
 #define FLAG_DEFEATED_SOOTOPOLIS_GYM                                0x4F7
 #define FLAG_DEFEATED_METEOR_FALLS_STEVEN                           0x4F8
 
-#define FLAG_UNUSED_0x4F9                                           0x4F9 // Unused Flag
-#define FLAG_UNUSED_0x4FA                                           0x4FA // Unused Flag
 
 #define FLAG_DEFEATED_ELITE_4_SIDNEY                                0x4FB
 #define FLAG_DEFEATED_ELITE_4_PHOEBE                                0x4FC
 #define FLAG_DEFEATED_ELITE_4_GLACIA                                0x4FD
 #define FLAG_DEFEATED_ELITE_4_DRAKE                                 0x4FE
 
-#define FLAG_UNUSED_0x4FF                                           0x4FF // Unused Flag
 
 // Trainer Flags
 // Trainer flags occupy TRAINER_FLAGS_START .. TRAINER_FLAGS_END.

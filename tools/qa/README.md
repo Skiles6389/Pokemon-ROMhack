@@ -45,6 +45,7 @@ Outputs (not committed when large):
    terminate, release locks, have `$`-terminated text and step_end movements; no
    object uses an FRLG-only `OBJ_EVENT_GFX_*` (NULL graphics info -> crash).
    Runtime counterpart: `tools/qa/sign_freeze_probe.py` (headless mGBA, QA ROM).
+4d. **Event reachability** (`event_reachability_check.py`): BFS from every warp landing (and connection edge) to every warp, item ball and trainer. Breakable rocks gate a Rock-Smash pass; Surf-only water is noted, not a main-path failure. Also flags object-event spawn-window overflow (budget 14).
 5. **mGBA smoke**: boots `pokeemerald.gba` with HLE BIOS (no Nintendo BIOS)
    under `xvfb-run` / timeout; runs `make check TESTS=…` for catch-tutorial.
 6. **Story battle audit** (`story_battle_audit.py`): Barry 1 must continue on

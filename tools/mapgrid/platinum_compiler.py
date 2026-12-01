@@ -56,7 +56,7 @@ STYLES = {
                      secondary="gTileset_Mauville"),
     # Route 110 white rail (General primary 0x03E/0x045/0x047)
     "petalburg": dict(path=[[0x118, 0x119, 0x11A], [0x120, 0x121, 0x122], [0x128, 0x129, 0x12A]],
-                      fence_h=0x03E, fence_l=0x045, fence_r=0x047, exit=None, pave=GRASS,
+                      fence_h=0x03E, fence_l=0x045, fence_r=0x047, exit=0x0A7, exit_frame=0x079, pave=GRASS,
                       secondary="gTileset_Petalburg"),
     # Routes beside a Rustboro-style city (Route 203): General-only terrain and fences,
     # Rustboro dark doorway for walk-in exits, so the seam to the city is drawable.

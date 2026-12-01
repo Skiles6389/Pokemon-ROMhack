@@ -1,0 +1,52 @@
+
+# Route204_South — Platinum-exact layout (Jubilife north seam).
+# Shapes from the Platinum layout; Emerald General terrain + Rustboro secondary
+# so the Jubilife connection band is drawable. Dirt paths are General 0x118-0x12A.
+# Legend: T tree . grass , tall grass = path ~ water L ledge F fence f flowers W cave exit S sign
+@compiler platinum
+@name Route204_South
+@layout LAYOUT_ROUTE204_SOUTH
+@width 32
+@height 32
+@style route_rustboro
+@allow_singles 1
+@primary gTileset_General
+@secondary gTileset_Rustboro
+@connection down MAP_JUBILIFE_CITY -32
+@connection up MAP_ROUTE204_NORTH 0
+@warp MAP_RAVAGED_PATH 0
+@sign Route204_South_EventScript_RavagedPathSign
+@sign Route204_South_EventScript_JubilifeSign
+@grid
+TTRRRRRRR#####RRRRRRRRRRRRR#TTTT
+TTTTTTTTRR#W#RRfTTTTTTTTRRR#####
+TTTTTTTTffS....fTTTTTTTTTTRRRRRR
+TTTTTTTTff.....fTTTTTTTTTTRRRRRR
+TTTTTTTT........TTTTTTTTTTTTTTTT
+TTTTTTTTTT...,TTTTTTTTTTTTTTTTTT
+TTTTTTTTTT...,TTTTTTTTTTTTTTTTTT
+TTTTTTTTTT..,,FFFFFFFFFFTTTTTTTT
+TTTTTTTTTT..,,FTT~~~~~~~~~TTTTTT
+TTTT,,,,,,,,,,FTT~~~~~~~~~TTTTTT
+TTTT,,,,,,,,,,FTT~~~~~~~~~TTTTTT
+TTTT,,,,,,,,,,FTT~~~~~~~~~TTTTTT
+TTTT,,,,,,,,,,FTT~~~~~~~~~....TT
+TTTT,,,,,,,,,,FTT~~~~~~~~~....TT
+TTTT,,,,,,,,,,F..~~~~~TTTTTTTTTT
+TT,,,,,,,,,,,,F..~~~~~TTTTTTTTTT
+TT,,,,,,,,,,,,F..~~~~~TTTTTTTTTT
+TT,,,,,,,,,,,,S.FFFFFFTTTTTTTTTT
+TT,,,,,.........F.TTTTTTTTTTTTTT
+TT,,,,,.........F.TTTTTTTTTTTTTT
+TT,,,,,.........F.TTTTTTTTTTTTTT
+TT.FFFFFFFFF....F.TTTTTTTTTTTTTT
+TT~~~~~~~~~F....F......,TTTTTTTT
+TT~~~~~~~~~F....F~~~~~,,TTTTTTTT
+TT~~~~~~~~~F....F~~~~~,,TTTTTTTT
+TT~~~~~~~~~F....F~~~~~,,TTTTTTTT
+TT~~~~~~~~~F....F~~~~~,,TTTTTTTT
+TT~~~~~~~~~F....F~~~~~,,TTTTTTTT
+TT..TTTTTT.F....F..,,,,,TTTTTTTT
+TT..TTTTTT.F....F...,,,,TTTTTTTT
+TTTTTTTTTT.F....F.......TTTTTTTT
+TTTTTTTTTTFF....FFFFFF..TTTTTTTT
