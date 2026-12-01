@@ -1,11 +1,10 @@
 OldChateau_Stub_MapScripts::
 	.byte 0
 
-OldChateau_Stub_EventScript_Attendant::
-	msgbox OldChateau_Stub_Text_Attendant, MSGBOX_NPC
+OldChateau_Stub_EventScript_Statue::
+	msgbox OldChateau_Stub_Text_Statue, MSGBOX_SIGN
 	end
 
-OldChateau_Stub_Text_Attendant:
-	.string "Nothing more is open here yet.\n"
-	.string "Head back through the door when\l"
-	.string "you are ready.$"
+OldChateau_Stub_Text_Statue:
+	.string "A stone statue stands watch over the\n"
+	.string "hall. Its eyes seem to follow you.$"

@@ -36,7 +36,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 DEFAULT_MAPS = ["TwinleafTown", "Route201", "VerityLakefront", "LakeVerity",
                 "SandgemTown", "Route202", "JubilifeCity",
-                "Route203", "OreburghGate_1F", "OreburghGate_B1F", "OreburghCity", "Route204_South", "Route204_North", "RavagedPath", "FloaromaTown", "FloaromaTown_FlowerShop", "FloaromaTown_House1", "FloaromaTown_House2", "FloaromaTown_Mart", "FloaromaTown_PokemonCenter_1F"]
+                "Route203", "OreburghGate_1F", "OreburghGate_B1F", "OreburghCity", "Route204_South", "Route204_North", "RavagedPath", "FloaromaTown", "FloaromaTown_FlowerShop", "FloaromaTown_House1", "FloaromaTown_House2", "FloaromaTown_Mart", "FloaromaTown_PokemonCenter_1F", "Route205_South", "Route205_North", "ValleyWindworks_Exterior", "ValleyWindworks_Interior", "EternaForest", "OldChateau_Stub", "Route205_South_House"]
 TERMINAL = {"end", "return", "goto", "releaseall_end", "step_end", "goto_if_set_end"}
 ENDS = re.compile(r"^(end|return|goto|step_end|special\s+\w+\s*;\s*end)\b")
 LOCKS = re.compile(r"^(lock|lockall)\b")

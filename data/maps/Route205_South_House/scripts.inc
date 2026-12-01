@@ -15,12 +15,21 @@ Route205_South_House_EventScript_Healer::
 	release
 	end
 
+Route205_South_House_EventScript_BugCatcher::
+	msgbox Route205_South_House_Text_Repel, MSGBOX_NPC
+	end
+
 Route205_South_House_Text_Rest:
 	.string "You look worn out from the hills.\n"
-	.string "Rest here a while.$"
+	.string "Sit down and rest a while.$"
 
 Route205_South_House_Text_Refreshed:
-	.string "There. You and your POKéMON look\n"
+	.string "All done. Your team and you seem\n"
 	.string "ready for the road again.\p"
-	.string "Being young is no excuse to push\n"
-	.string "yourself past your limits.$"
+	.string "Youth is no excuse to push yourself\n"
+	.string "past your limits, dear.$"
+
+Route205_South_House_Text_Repel:
+	.string "A Repel keeps weak wild Pokémon at bay.\p"
+	.string "Of course, it also means nothing new\n"
+	.string "to catch while it lasts.$"

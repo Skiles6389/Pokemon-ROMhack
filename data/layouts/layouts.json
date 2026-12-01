@@ -9594,7 +9594,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/ValleyWindworks_Exterior/border.bin",
       "blockdata_filepath": "data/layouts/ValleyWindworks_Exterior/map.bin",
       "layout_version": "emerald"
@@ -9616,7 +9616,7 @@
       "width": 96,
       "height": 96,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_Fortree",
       "border_filepath": "data/layouts/EternaForest/border.bin",
       "blockdata_filepath": "data/layouts/EternaForest/map.bin",
       "layout_version": "emerald"
@@ -9627,7 +9627,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/Route205_North/border.bin",
       "blockdata_filepath": "data/layouts/Route205_North/map.bin",
       "layout_version": "emerald"
@@ -11589,6 +11589,17 @@
       "border_filepath": "data/layouts/BattleFrontier_Gate_Sinnoh/border.bin",
       "blockdata_filepath": "data/layouts/BattleFrontier_Gate_Sinnoh/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_OLD_CHATEAU_ENTRANCE",
+      "name": "OldChateau_Entrance_Layout",
+      "layout_version": "emerald",
+      "width": 19,
+      "height": 17,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/OldChateau_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/OldChateau_Entrance/map.bin"
     }
   ]
 }

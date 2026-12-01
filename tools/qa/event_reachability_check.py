@@ -48,7 +48,20 @@ DEFAULT_MAPS = [
     "FloaromaTown_House2",
     "FloaromaTown_Mart",
     "FloaromaTown_PokemonCenter_1F",
+    "Route205_South",
+    "Route205_North",
+    "ValleyWindworks_Exterior",
+    "ValleyWindworks_Interior",
+    "EternaForest",
+    "OldChateau_Stub",
+    "Route205_South_House",
 ]
+
+# Warps that sit behind an HM gate on purpose (optional side branch whose only
+# way in is through the gate itself, so the player is never stranded by it).
+HM_GATED_WARPS = {
+    "EternaForest": {(74, 15)},
+}
 
 # Behaviours that require Surf (not puddles / shallow water).
 SURF_BEHAVIORS = {
@@ -142,7 +155,7 @@ def classify_objects(meta: dict):
         tt = o.get("trainer_type", "TRAINER_TYPE_NONE")
         pos = (int(o["x"]), int(o["y"]))
         rec = {"i": i, "pos": pos, "gfx": gfx, "script": scr, "flag": o.get("flag", "0")}
-        if "BREAKABLE_ROCK" in gfx or "ROCK_SMASH" in gfx:
+        if "BREAKABLE_ROCK" in gfx or "ROCK_SMASH" in gfx or "CUTTABLE_TREE" in gfx:
             rocks.append(rec)
         elif "ITEM_BALL" in gfx or "FindItem" in scr or "VisibleItems" in scr:
             items.append(rec)
@@ -182,6 +195,9 @@ def check_map(name: str) -> dict:
     rock_pos = {r["pos"] for r in rocks}
     issues: list[str] = []
     notes: list[str] = []
+    gated_pos = HM_GATED_WARPS.get(name, set())
+    gated_warps = [wr for wr in warps if wr["pos"] in gated_pos]
+    warps = [wr for wr in warps if wr["pos"] not in gated_pos]
 
     def mt_coll(x, y):
         if not (0 <= x < w and 0 <= y < h):
@@ -197,6 +213,9 @@ def check_map(name: str) -> dict:
                 surf.add((x, y))
             if foot_walkable(layout, mt, coll):
                 foot.add((x, y))
+
+    for wr in gated_warps:
+        notes.append(f"warp#{wr['i']} {wr['pos']} is an HM-gated optional branch (Cut)")
 
     # --- warp landings must be standable ---
     for wr in warps:
@@ -295,7 +314,7 @@ def check_map(name: str) -> dict:
         elif st == "unreachable":
             issues.append(f"item {label} {it['pos']} unreachable even with Rock Smash")
         elif st == "smash_gated":
-            notes.append(f"item {label} {it['pos']} requires Rock Smash")
+            notes.append(f"item {label} {it['pos']} requires an HM (Rock Smash/Cut)")
         elif st == "surf_gated":
             notes.append(f"item {label} {it['pos']} requires Surf (and maybe Rock Smash)")
 
