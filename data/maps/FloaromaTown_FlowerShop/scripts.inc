@@ -1,12 +1,15 @@
 FloaromaTown_FlowerShop_MapScripts::
 	.byte 0
 
+@ Official Platinum flower-shop lines (pret/pokeplatinum res/text/flower_shop.json).
+@ The Berry-for-Accessory counter is not ported; the florist still uses the
+@ original Berry / Sprayduck dialogue.
 FloaromaTown_FlowerShop_EventScript_Owner::
-	msgbox FloaromaTown_FlowerShop_Text_Owner, MSGBOX_NPC
+	msgbox FloaromaTown_FlowerShop_Text_BerryWillGrow, MSGBOX_NPC
 	end
 
 FloaromaTown_FlowerShop_EventScript_BerryGirl::
-	msgbox FloaromaTown_FlowerShop_Text_BerryGirl, MSGBOX_NPC
+	msgbox FloaromaTown_FlowerShop_Text_PlantBerryInSoil, MSGBOX_NPC
 	end
 
 FloaromaTown_FlowerShop_EventScript_Sprayduck::
@@ -22,25 +25,30 @@ FloaromaTown_FlowerShop_EventScript_Sprayduck::
 	end
 
 FloaromaTown_FlowerShop_EventScript_HaveSprayduck::
-	msgbox FloaromaTown_FlowerShop_Text_HaveSprayduck, MSGBOX_DEFAULT
+	msgbox FloaromaTown_FlowerShop_Text_ExplainSprayduck, MSGBOX_DEFAULT
 	release
 	end
 
-FloaromaTown_FlowerShop_Text_Owner:
-	.string "Welcome to Pick a Peck of Colors!\n"
-	.string "Our blooms are Sinnoh-grown.$"
+FloaromaTown_FlowerShop_Text_BerryWillGrow:
+	.string "A single Berry will grow into a plant\n"
+	.string "that makes several Berries.\p"
+	.string "By planting one, there will be more\n"
+	.string "and more Berries in the world.\p"
+	.string "I hope you will help us spread more\n"
+	.string "Berries everywhere!$"
 
-FloaromaTown_FlowerShop_Text_BerryGirl:
-	.string "Berries love a drink after planting.\n"
-	.string "Don't forget to water them!$"
+FloaromaTown_FlowerShop_Text_PlantBerryInSoil:
+	.string "Please plant that Berry in soft,\n"
+	.string "earthy soil.\p"
+	.string "If you come by again tomorrow,\n"
+	.string "I'll have a different Berry for you.$"
 
 FloaromaTown_FlowerShop_Text_OfferSprayduck:
-	.string "You look like a Trainer who plants\n"
-	.string "Berries. Take this SPRAYDUCK!$"
+	.string "Trainer, please water Berries using\n"
+	.string "this Sprayduck watering can.$"
 
 FloaromaTown_FlowerShop_Text_ExplainSprayduck:
-	.string "Use it on soft soil to keep your\n"
-	.string "Berry trees happy.$"
-
-FloaromaTown_FlowerShop_Text_HaveSprayduck:
-	.string "How are the Berries growing?$"
+	.string "Use that Sprayduck to water the soil\n"
+	.string "where you've planted Berries.\p"
+	.string "You should also water Berry plants\n"
+	.string "while they are growing.$"

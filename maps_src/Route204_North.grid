@@ -1,0 +1,49 @@
+
+# Route204_North — Platinum-exact layout (Floaroma south seam).
+# Petalburg secondary so the Floaroma connection band is drawable. General dirt paths.
+@compiler platinum
+@name Route204_North
+@layout LAYOUT_ROUTE204_NORTH
+@width 32
+@height 32
+@style petalburg
+@allow_singles 1
+@primary gTileset_General
+@secondary gTileset_Petalburg
+@connection up MAP_FLOAROMA_TOWN 0
+@connection down MAP_ROUTE204_SOUTH 0
+@warp MAP_RAVAGED_PATH 1
+@sign Route204_North_EventScript_FloaromaSign
+@grid
+TTTTTTTT.F...FTTTTTTTTTTTTTTTTTT
+TTTTTTTT.F===FTTTTTTTTTTTTTTTTTT
+TTTT.....F===FFFFFFFFfTTTTTTTTTT
+TTTTFFFFFF===FTTTTTTFfTTTTTTTTTT
+TTTTFTTTTF===FTTTTTTFff.........
+TTTTFTTTTF,,,FTTTTTTF...TTTTTT..
+TTTTFTTTTF,,,FFFFFFFF.TTTTTTTTTT
+TTTTFFFFFF,,,.........TTTTTTTTTT
+TTf.......,,,,,.......TTTTTTTTTT
+TTf.FFFFFF.,,,,..S....TTTTTTTTTT
+TT..FTTTTF.,,,=====.ffTTTTTTTTTT
+TTf.FTTTTF.,,.=======fTTTTTTTTTT
+TTTTFFFFFF.......====...TTTTTTTT
+TTTTTTTTTT.........==...TTTTTTTT
+TTTTTTTTTT...TTTT,,,,,,,TTTTTTTT
+TTTTTTTTTTLLLTTTT,,,,,,,TTTTTTTT
+TTTTTTTTTT...TTTTTT,,,,,TTTTTTTT
+TTTTTTTTTT...TTTTTT,,,,,TTTTTTTT
+TTTTTTTTTT===TTTTTT,,,,,TTTTTTTT
+TTTTTTTTTT===TTTTTT,.,,,TTTTTTTT
+####TTTTTT======...==.,,TTTTTT##
+RRR#######===========.#########R
+RRRRRRRRR#===========.#RRRRRRRRR
+TTTTTTTTR#...##......f#RTTTTTTTT
+TTTTTTTTRR...R#.f...ff#RTTTTTTTT
+TTTTTTTTTT===R#########RTTTTTTTT
+TTTTTTTTTT===RRRRRR#W#RRTTTTTTTT
+####TTTTTT===========.TTTTTTTTTT
+RRR#TTTTTT.=========..TTTTTTTTTT
+RRR#TTTTTT............TTTTTTTTTT
+TTR#TTTTTT...f...f.f..TTTTTTTTTT
+TTR#######ff.###################

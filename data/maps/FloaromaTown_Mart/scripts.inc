@@ -25,10 +25,24 @@ FloaromaTown_Mart_Pokemart:
 	release
 	end
 
-FloaromaTown_Mart_EventScript_Woman::
-	msgbox FloaromaTown_Mart_Text_Woman, MSGBOX_NPC
+FloaromaTown_Mart_EventScript_Beauty::
+	msgbox FloaromaTown_Mart_Text_Beauty, MSGBOX_NPC
 	end
 
-FloaromaTown_Mart_Text_Woman:
-	.string "I always stock up on REPELs before\n"
-	.string "walking the meadow trails.$"
+FloaromaTown_Mart_EventScript_SchoolKid::
+	msgbox FloaromaTown_Mart_Text_SchoolKid, MSGBOX_NPC
+	end
+
+@ Official Platinum text (floaroma_town_mart.json).
+FloaromaTown_Mart_Text_Beauty:
+	.string "I'm going to dress up my POKéMON with\n"
+	.string "cute Accessories and take it to the\l"
+	.string "TV station in Jubilife City.\p"
+	.string "That way, everyone in the region\n"
+	.string "will be able to see my POKéMON!$"
+
+FloaromaTown_Mart_Text_SchoolKid:
+	.string "You can't buy Berries or Accessories\n"
+	.string "at POKé Marts.\p"
+	.string "It's better for me that way.\n"
+	.string "I won't waste money impulse shopping.$"
