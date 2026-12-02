@@ -1,0 +1,49 @@
+
+# ValleyWindworks_Exterior — Platinum-exact layout (Route 205 South west seam).
+# Rustboro secondary for the gray works building; the seam band x0-6 is General-only so it
+# draws correctly from Route 205 South (Petalburg).
+@compiler platinum
+@name ValleyWindworks_Exterior
+@layout LAYOUT_VALLEY_WINDWORKS_EXTERIOR
+@width 32
+@height 32
+@style route_rustboro
+@allow_singles 1
+@primary gTileset_General
+@secondary gTileset_Rustboro
+@connection left MAP_ROUTE205_SOUTH -64
+@bldg 16 8 22 14 gray 19 14 MAP_VALLEY_WINDWORKS_INTERIOR 0
+@sign ValleyWindworks_Exterior_EventScript_Sign
+@grid
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RR~~~~~~~~~~~~~~....~~~##~~~~~~~
+RR~~~~~~~~~~~~~~....~~~##~~~~~~~
+RR~~~~~~~~~~~~~~~~~~~~~##~~~~~~~
+RR~~~~~~~~~~~~~~~~~~~~~##~~~~~~~
+RR~~~.........TTT######RRRRRRRRR
+RR~~~....###..TTT######RRRRRRRRR
+RR~~~...f###.fTTT######RRRRRRRRR
+RR~~~..ff###..TTT######RRRRRRRRR
+R~~~~FFFFFFFFFFF#######RRRRRRRRR
+R~~~~,,,,,,,,,,,#######RRRRRRRRR
+~~~~~,,,,,,,,,,,###S###RRRRRRRRR
+~~~~###,,,,,,,,,,......RRRRRRRRR
+~~~~###,,,,,,,,,,====##RRRRRRRRR
+~~~~###,,,,,,,,,,====##RRRRRRRRR
+TTTT,,,,,,,,,,,,,====..RRRRRRRRR
+TTTT,,,,,,,,,,,,S......RRRRRRRRR
+====,,,,,,,,,,,,...###.RRRRRRRRR
+====...,,,,,,,,,===###fRRRRRRRRR
+===================###.RRRRRRRRR
+===================.ff.RRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR

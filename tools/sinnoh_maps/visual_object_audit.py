@@ -127,6 +127,17 @@ def building_stamp_cells(cells) -> set[tuple[int, int]]:
                     continue
                 if all(cells[y + a][x + b][0] == t[a][b] for a in range(th) for b in range(tw)):
                     covered.update((x + b, y + a) for a in range(th) for b in range(tw))
+    # Stretched General house facades ("manor" kind of tools/mapgrid): 0x008 0x009.. 0x00A roof run
+    # with the three wall rows below it.
+    for y in range(h - 3):
+        for x in range(w):
+            if cells[y][x][0] != 0x008:
+                continue
+            x2 = x + 1
+            while x2 < w and cells[y][x2][0] == 0x009:
+                x2 += 1
+            if x2 < w and x2 - x >= 3 and cells[y][x2][0] == 0x00A:
+                covered.update((xx, yy) for xx in range(x, x2 + 1) for yy in range(y, y + 4))
     return covered
 
 

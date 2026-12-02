@@ -1514,22 +1514,22 @@
 
 #define FLAG_RECEIVED_POKEDEX_FROM_BIRCH            (SYSTEM_FLAGS + 0x84)
 
-#define FLAG_UNUSED_0x8E5                           (SYSTEM_FLAGS + 0x85) // Unused Flag
-#define FLAG_UNUSED_0x8E6                           (SYSTEM_FLAGS + 0x86) // Unused Flag
-#define FLAG_UNUSED_0x8E7                           (SYSTEM_FLAGS + 0x87) // Unused Flag
-#define FLAG_UNUSED_0x8E8                           (SYSTEM_FLAGS + 0x88) // Unused Flag
-#define FLAG_UNUSED_0x8E9                           (SYSTEM_FLAGS + 0x89) // Unused Flag
-#define FLAG_UNUSED_0x8EA                           (SYSTEM_FLAGS + 0x8A) // Unused Flag
-#define FLAG_UNUSED_0x8EB                           (SYSTEM_FLAGS + 0x8B) // Unused Flag
-#define FLAG_UNUSED_0x8EC                           (SYSTEM_FLAGS + 0x8C) // Unused Flag
-#define FLAG_UNUSED_0x8ED                           (SYSTEM_FLAGS + 0x8D) // Unused Flag
-#define FLAG_UNUSED_0x8EE                           (SYSTEM_FLAGS + 0x8E) // Unused Flag
-#define FLAG_UNUSED_0x8EF                           (SYSTEM_FLAGS + 0x8F) // Unused Flag
-#define FLAG_UNUSED_0x8F0                           (SYSTEM_FLAGS + 0x90) // Unused Flag
-#define FLAG_UNUSED_0x8F1                           (SYSTEM_FLAGS + 0x91) // Unused Flag
-#define FLAG_UNUSED_0x8F2                           (SYSTEM_FLAGS + 0x92) // Unused Flag
-#define FLAG_UNUSED_0x8F3                           (SYSTEM_FLAGS + 0x93) // Unused Flag
-#define FLAG_UNUSED_0x8F4                           (SYSTEM_FLAGS + 0x94) // Unused Flag
+#define FLAG_HIDDEN_ITEM_ROUTE205_SOUTH_STARDUST                           (SYSTEM_FLAGS + 0x85) // m55: Sinnoh map flag
+#define FLAG_HIDE_ROUTE205_SOUTH_YOUNGSTER                           (SYSTEM_FLAGS + 0x86) // m55: Sinnoh map flag
+#define FLAG_ITEM_ROUTE205_NORTH_GUARD_SPEC                           (SYSTEM_FLAGS + 0x87) // m55: Sinnoh map flag
+#define FLAG_HIDDEN_ITEM_ROUTE205_NORTH_SUPER_POTION                           (SYSTEM_FLAGS + 0x88) // m55: Sinnoh map flag
+#define FLAG_HIDDEN_ITEM_WINDWORKS_MAX_ELIXIR                           (SYSTEM_FLAGS + 0x89) // m55: Sinnoh map flag
+#define FLAG_HIDE_WINDWORKS_DRIFLOON                           (SYSTEM_FLAGS + 0x8A) // m55: Sinnoh map flag
+#define FLAG_HIDE_WINDWORKS_LOOKER                           (SYSTEM_FLAGS + 0x8B) // m55: Sinnoh map flag
+#define FLAG_WINDWORKS_LOOKER_DONE                           (SYSTEM_FLAGS + 0x8C) // m55: Sinnoh map flag
+#define FLAG_HIDDEN_ITEM_ETERNA_FOREST_INSECT_PLATE                           (SYSTEM_FLAGS + 0x8D) // m55: Sinnoh map flag
+#define FLAG_HIDE_ETERNA_FOREST_GARDENIA                           (SYSTEM_FLAGS + 0x8E) // m55: Sinnoh map flag
+#define FLAG_ETERNA_FOREST_CHERYL_MET                           (SYSTEM_FLAGS + 0x8F) // m55: Sinnoh map flag
+#define FLAG_HIDE_ETERNA_FOREST_CUT_3                           (SYSTEM_FLAGS + 0x90) // m55: Sinnoh map flag
+#define FLAG_HIDE_ETERNA_FOREST_CUT_4                           (SYSTEM_FLAGS + 0x91) // m55: Sinnoh map flag
+#define FLAG_HIDE_ETERNA_FOREST_CUT_5                           (SYSTEM_FLAGS + 0x92) // m55: Sinnoh map flag
+#define FLAG_HIDE_WINDWORKS_CHARON                           (SYSTEM_FLAGS + 0x93) // m55: Sinnoh map flag
+#define FLAG_HIDE_WINDWORKS_ENTRY_GRUNT                           (SYSTEM_FLAGS + 0x94) // m55: Sinnoh map flag
 #define FLAG_UNUSED_0x8F5                           (SYSTEM_FLAGS + 0x95) // Unused Flag
 #define FLAG_UNUSED_0x8F6                           (SYSTEM_FLAGS + 0x96) // Unused Flag
 #define FLAG_UNUSED_0x8F7                           (SYSTEM_FLAGS + 0x97) // Unused Flag
@@ -1581,7 +1581,7 @@
 #define FLAG_UNUSED_0x920                           (DAILY_FLAGS_START + 0x0)  // Unused Flag
 #define FLAG_DAILY_CONTEST_LOBBY_RECEIVED_BERRY     (DAILY_FLAGS_START + 0x1)
 #define FLAG_DAILY_SECRET_BASE                      (DAILY_FLAGS_START + 0x2)
-#define FLAG_UNUSED_0x923                           (DAILY_FLAGS_START + 0x3)  // Unused Flag
+#define FLAG_DAILY_WINDWORKS_DRIFLOON                           (DAILY_FLAGS_START + 0x3)  // m55: Sinnoh map flag
 #define FLAG_UNUSED_0x924                           (DAILY_FLAGS_START + 0x4)  // Unused Flag
 #define FLAG_UNUSED_0x925                           (DAILY_FLAGS_START + 0x5)  // Unused Flag
 #define FLAG_UNUSED_0x926                           (DAILY_FLAGS_START + 0x6)  // Unused Flag

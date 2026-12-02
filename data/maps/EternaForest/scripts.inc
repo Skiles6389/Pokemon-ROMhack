@@ -3,6 +3,7 @@ EternaForest_MapScripts::
 	.byte 0
 
 EternaForest_OnTransition:
+	call_if_eq VAR_ETERNA_FOREST_CHERYL_STATE, 1, EternaForest_EventScript_ResyncCheryl
 	call_if_eq VAR_ETERNA_FOREST_CHERYL_STATE, 2, EternaForest_EventScript_HideCheryl
 	end
 
@@ -10,20 +11,55 @@ EternaForest_EventScript_HideCheryl::
 	setflag FLAG_HIDE_ETERNA_FOREST_CHERYL
 	return
 
-EternaForest_EventScript_Cheryl::
-	lock
-	faceplayer
-	goto_if_ge VAR_ETERNA_FOREST_CHERYL_STATE, 2, EternaForest_EventScript_CherylDone
-	goto_if_eq VAR_ETERNA_FOREST_CHERYL_STATE, 1, EternaForest_EventScript_CherylFollowing
-	msgbox EternaForest_Text_CherylGreeting, MSGBOX_DEFAULT
-	release
-	end
+@ If Cheryl is no longer walking with the player (e.g. after a white-out), she goes back to her post.
+EternaForest_EventScript_ResyncCheryl::
+	checkfollowernpc
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_NopReturn
+	setvar VAR_ETERNA_FOREST_CHERYL_STATE, 0
+	clearflag FLAG_HIDE_ETERNA_FOREST_CHERYL
+	return
 
 EternaForest_EventScript_CherylJoinTrigger::
 	lockall
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_eq VAR_0x8004, 29, EternaForest_EventScript_CherylWalkToEast
+	applymovement LOCALID_ETERNA_FOREST_CHERYL, EternaForest_Movement_CherylApproach
+	waitmovement 0
+	goto EternaForest_EventScript_CherylJoinCommon
+
+EternaForest_EventScript_CherylWalkToEast::
+	applymovement LOCALID_ETERNA_FOREST_CHERYL, EternaForest_Movement_CherylApproachEast
+	waitmovement 0
+	goto EternaForest_EventScript_CherylJoinCommon
+
+EternaForest_Movement_CherylApproach:
+	walk_down
+	step_end
+
+EternaForest_Movement_CherylApproachEast:
+	walk_down
+	walk_right
+	step_end
+
+EternaForest_EventScript_Cheryl::
+	lockall
 	applymovement LOCALID_ETERNA_FOREST_CHERYL, Common_Movement_FacePlayer
 	waitmovement 0
-	msgbox EternaForest_Text_CherylJoinOffer, MSGBOX_DEFAULT
+	goto EternaForest_EventScript_CherylJoinCommon
+
+EternaForest_EventScript_CherylJoinCommon::
+	applymovement LOCALID_ETERNA_FOREST_CHERYL, Common_Movement_FacePlayer
+	waitmovement 0
+	goto_if_set FLAG_ETERNA_FOREST_CHERYL_MET, EternaForest_EventScript_CherylAgain
+	msgbox EternaForest_Text_CherylFirstMeeting, MSGBOX_DEFAULT
+	setflag FLAG_ETERNA_FOREST_CHERYL_MET
+	goto EternaForest_EventScript_CherylSetOff
+
+EternaForest_EventScript_CherylAgain::
+	msgbox EternaForest_Text_CherylAgain, MSGBOX_DEFAULT
+	goto EternaForest_EventScript_CherylSetOff
+
+EternaForest_EventScript_CherylSetOff::
 	closemessage
 	setvar VAR_ETERNA_FOREST_CHERYL_STATE, 1
 	setfollowernpc LOCALID_ETERNA_FOREST_CHERYL, FNPC_WHITE_OUT, EternaForest_EventScript_CherylTalk, PARTNER_CHERYL
@@ -32,44 +68,66 @@ EternaForest_EventScript_CherylJoinTrigger::
 	end
 
 EternaForest_EventScript_CherylTalk::
-	msgbox EternaForest_Text_CherylFollowChat, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox EternaForest_Text_CherylHeal, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	playfanfare MUS_PL_HEAL
+	waitfanfare
+	special HealPlayerParty
+	fadescreen FADE_FROM_BLACK
+	msgbox EternaForest_Text_CherylChateau, MSGBOX_DEFAULT
+	release
+	end
+
+EternaForest_EventScript_CherylWaitTrigger::
+	lockall
+	msgbox EternaForest_Text_CherylWaitHere, MSGBOX_DEFAULT
+	closemessage
+	destroyfollowernpc
+	setvar VAR_ETERNA_FOREST_CHERYL_STATE, 0
+	clearflag FLAG_HIDE_ETERNA_FOREST_CHERYL
+	addobject LOCALID_ETERNA_FOREST_CHERYL
+	releaseall
 	end
 
 EternaForest_EventScript_CherylLeaveTrigger::
 	lockall
-	destroyfollowernpc
-	msgbox EternaForest_Text_CherylParting, MSGBOX_DEFAULT
+	msgbox EternaForest_Text_CherylThanks, MSGBOX_DEFAULT
+	giveitem ITEM_SOOTHE_BELL
+	msgbox EternaForest_Text_CherylFarewell, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_ETERNA_FOREST_CHERYL, EternaForest_Movement_CherylLeave
-	waitmovement 0
+	destroyfollowernpc
 	removeobject LOCALID_ETERNA_FOREST_CHERYL
+	playse SE_EXIT
+	waitse
 	setvar VAR_ETERNA_FOREST_CHERYL_STATE, 2
 	setflag FLAG_HIDE_ETERNA_FOREST_CHERYL
 	releaseall
 	end
 
-EternaForest_Movement_CherylLeave:
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	step_end
-
-EternaForest_EventScript_CherylFollowing::
-	msgbox EternaForest_Text_CherylFollowChat, MSGBOX_NPC
+EternaForest_EventScript_Gardenia::
+	lockall
+	faceplayer
+	msgbox EternaForest_Text_GardeniaHello, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_ETERNA_FOREST_GARDENIA, Common_Movement_FaceUp
+	waitmovement 0
+	msgbox EternaForest_Text_GardeniaGhosts, MSGBOX_DEFAULT
+	closemessage
+	playse SE_EXIT
+	removeobject LOCALID_ETERNA_FOREST_GARDENIA
+	setflag FLAG_HIDE_ETERNA_FOREST_GARDENIA
+	releaseall
 	end
 
-EternaForest_EventScript_CherylDone::
-	msgbox EternaForest_Text_CherylAfter, MSGBOX_NPC
+EternaForest_EventScript_BugCatcher::
+	msgbox EternaForest_Text_BugCatcher, MSGBOX_NPC
 	end
 
 EternaForest_EventScript_MossRock::
-	lock
-	faceplayer
-	msgbox EternaForest_Text_MossRock, MSGBOX_DEFAULT
-	release
+	msgbox EternaForest_Text_MossRock, MSGBOX_NPC
 	end
 
 EternaForest_EventScript_Jack::
@@ -112,196 +170,180 @@ EternaForest_EventScript_Briana::
 	msgbox EternaForest_Text_BrianaAfter, MSGBOX_AUTOCLOSE
 	end
 
-EternaForest_EventScript_Caroline::
-	trainerbattle_single TRAINER_LASS_CAROLINE_FOREST, EternaForest_Text_CarolineIntro, EternaForest_Text_CarolineDefeat
-	msgbox EternaForest_Text_CarolineAfter, MSGBOX_AUTOCLOSE
+EternaForest_EventScript_ForestSign::
+	msgbox EternaForest_Text_ForestSign, MSGBOX_SIGN
 	end
 
-EternaForest_EventScript_Potion::
-	finditem ITEM_POTION
+EternaForest_EventScript_TipsSign::
+	msgbox EternaForest_Text_TipsSign, MSGBOX_SIGN
 	end
 
-EternaForest_EventScript_Ether::
-	finditem ITEM_ETHER
+EternaForest_EventScript_ChateauSign::
+	msgbox EternaForest_Text_ChateauSign, MSGBOX_SIGN
 	end
 
-EternaForest_EventScript_Antidote::
-	finditem ITEM_ANTIDOTE
-	end
+EternaForest_Text_CherylFirstMeeting:
+	.string "Oh! Another traveler, at last!\n"
+	.string "I'm CHERYL. And you are...?\p"
+	.string "{PLAYER}! What a lovely name.\p"
+	.string "{PLAYER}, could I ask you something?\p"
+	.string "This forest is dim and tangled, and\n"
+	.string "I'm too nervous to cross it alone.\p"
+	.string "People in odd space suits have been\n"
+	.string "spotted around here, too.\p"
+	.string "Would you let me walk with you?\n"
+	.string "I'll keep your team in good shape!$"
 
-EternaForest_EventScript_SignSouth::
-	msgbox EternaForest_Text_SignSouth, MSGBOX_SIGN
-	end
-
-EternaForest_EventScript_OldChateau::
-	msgbox EternaForest_Text_OldChateauLocked, MSGBOX_SIGN
-	end
-
-EternaForest_Text_CherylGreeting:
-	.string "Hello, my name's CHERYL.\n"
-	.string "And you are...?$"
-
-EternaForest_Text_CherylJoinOffer:
-	.string "OK, so your name is {PLAYER}.\n"
-	.string "I'm sincerely glad to meet you.\p"
-	.string "{PLAYER}, may I ask a big favor\n"
-	.string "of you?\p"
-	.string "I want to get through this forest,\n"
-	.string "but I'm afraid of doing it alone.\p"
-	.string "I've heard that there is a sinister\n"
-	.string "group of people called Team Galactic\l"
-	.string "about.\p"
-	.string "I think there'd be safety in numbers.\n"
-	.string "Please, may I go through with you?$"
+EternaForest_Text_CherylAgain:
+	.string "CHERYL: {PLAYER}! You're back!\n"
+	.string "I waited right here, like I said.\p"
+	.string "Shall we try the forest again?$"
 
 EternaForest_Text_CherylJoined:
-	.string "{PLAYER} decided to go with CHERYL!$"
+	.string "{PLAYER} agreed to travel with CHERYL!$"
 
-EternaForest_Text_CherylFollowChat:
-	.string "CHERYL: Let's stick together.\n"
-	.string "My CHANSEY will help if we battle.$"
+EternaForest_Text_CherylHeal:
+	.string "CHERYL: Hold still. Let me patch up\n"
+	.string "your Pokémon.$"
 
-EternaForest_Text_CherylParting:
-	.string "CHERYL: Oh! There's the exit!\n"
-	.string "I'm so relieved... We finally got here.\p"
-	.string "I would've never been able to get\n"
-	.string "through this by myself.\p"
-	.string "Thank you so much, {PLAYER}!$"
+EternaForest_Text_CherylChateau:
+	.string "CHERYL: All better!\p"
+	.string "I heard there's an old mansion deep in\n"
+	.string "these woods. Folks say it's haunted.\p"
+	.string "Let's not wander in, all right?$"
 
-EternaForest_Text_CherylAfter:
-	.string "CHERYL: Take care on the road\n"
-	.string "to Eterna City!$"
+EternaForest_Text_CherylWaitHere:
+	.string "CHERYL: Leaving the forest already?\n"
+	.string "Okay. I'll wait here until you return.$"
+
+EternaForest_Text_CherylThanks:
+	.string "CHERYL: Look, sunlight through the\n"
+	.string "leaves! We're almost out!\p"
+	.string "I could never have made it alone.\n"
+	.string "Thank you so much, {PLAYER}!\p"
+	.string "Please take this. It's a little\n"
+	.string "something to show my thanks.$"
+
+EternaForest_Text_CherylFarewell:
+	.string "CHERYL: I'm sure we'll cross paths\n"
+	.string "again. Take care, {PLAYER}!$"
+
+EternaForest_Text_GardeniaHello:
+	.string "GARDENIA: Oh, hey there!\n"
+	.string "Did the ghost stories lure you here\l"
+	.string "too?$"
+
+EternaForest_Text_GardeniaGhosts:
+	.string "GARDENIA: Folks swear a phantom\n"
+	.string "prowls the old mansion up north.\p"
+	.string "I'd investigate myself, but a Gym\n"
+	.string "Leader's schedule is packed. That's\l"
+	.string "the only reason I'm not going in!\p"
+	.string "It's definitely not nerves. Anyway,\n"
+	.string "good luck out there!$"
+
+EternaForest_Text_BugCatcher:
+	.string "The Eterna Gym favors Bug types, so\n"
+	.string "I'm collecting a few.\p"
+	.string "They level up quickly, which suits me\n"
+	.string "just fine.$"
 
 EternaForest_Text_MossRock:
-	.string "The rock is covered in moss.\n"
-	.string "It feels pleasantly cool.$"
+	.string "Green moss blankets this boulder.\n"
+	.string "It's damp and chilly to the touch.$"
 
 EternaForest_Text_JackIntro:
-	.string "Bug types love these trees!$"
+	.string "Shh! You'll scare off the beetles!\n"
+	.string "...Fine, battle me instead!$"
 
 EternaForest_Text_JackDefeat:
-	.string "Swatted down...$"
+	.string "They flew off anyway...$"
 
 EternaForest_Text_JackAfter:
-	.string "Eterna Forest hides rare bugs.$"
+	.string "Rare bugs hide where the light barely\n"
+	.string "reaches.$"
 
 EternaForest_Text_PhillipIntro:
-	.string "My net's ready--catch this battle!$"
+	.string "My net is itching for a catch.\n"
+	.string "You'll do!$"
 
 EternaForest_Text_PhillipDefeat:
-	.string "They flew away...$"
+	.string "My net's empty...$"
 
 EternaForest_Text_PhillipAfter:
-	.string "Try a Repel if you're scared of bugs.$"
+	.string "Some bugs only crawl out after the rain.$"
 
 EternaForest_Text_DonaldIntro:
-	.string "Listen to the rustling leaves!\n"
-	.string "Time to battle!$"
+	.string "I've listened to these leaves for\n"
+	.string "hours. Now I want a battle!$"
 
 EternaForest_Text_DonaldDefeat:
-	.string "Oops, too loud...$"
+	.string "The leaves went quiet...$"
 
 EternaForest_Text_DonaldAfter:
-	.string "The Old Chateau past here is spooky.$"
+	.string "That mansion to the north gives\n"
+	.string "me the chills.$"
 
 EternaForest_Text_KodyIntro:
-	.string "I sense a Trainer approaching...$"
+	.string "My mind caught your scent a mile away.\n"
+	.string "Prepare yourself.$"
 
 EternaForest_Text_KodyDefeat:
-	.string "My mind went blank!$"
+	.string "I did not foresee that.$"
 
 EternaForest_Text_KodyAfter:
-	.string "Psychics train best in quiet woods.$"
+	.string "Quiet places sharpen the senses.$"
 
 EternaForest_Text_LindseyIntro:
-	.string "The spirits whisper of a battle!$"
+	.string "I felt you coming from far off!\n"
+	.string "A battle was meant to be.$"
 
 EternaForest_Text_LindseyDefeat:
-	.string "Silence falls...$"
+	.string "My premonition missed the ending...$"
 
 EternaForest_Text_LindseyAfter:
-	.string "Don't linger by the Old Chateau.$"
+	.string "Stay clear of the mansion after dark.$"
 
 EternaForest_Text_ElijahIntro:
-	.string "Focus your aura--or lose!$"
+	.string "Breathe... focus... and battle!$"
 
 EternaForest_Text_ElijahDefeat:
-	.string "Unbalanced...$"
+	.string "My concentration broke.$"
 
 EternaForest_Text_ElijahAfter:
-	.string "Cheryl's been kind to travelers here.$"
+	.string "Calm your mind and the trail will\n"
+	.string "clear itself.$"
 
 EternaForest_Text_RachaelIntro:
-	.string "Can you read the forest's mood?$"
+	.string "These roots hide secrets. Care to see\n"
+	.string "how my team fights?$"
 
 EternaForest_Text_RachaelDefeat:
-	.string "I misread you completely!$"
+	.string "I yield.$"
 
 EternaForest_Text_RachaelAfter:
-	.string "Eterna City is east of the far side.$"
+	.string "The trees speak, if you listen closely.$"
 
 EternaForest_Text_BrianaIntro:
-	.string "Don't get lost--let's fight instead!$"
+	.string "Lost? Not me! I'd rather show off my\n"
+	.string "Pokémon, anyway.$"
 
 EternaForest_Text_BrianaDefeat:
-	.string "Now I'm dizzy too...$"
+	.string "Oh no...$"
 
 EternaForest_Text_BrianaAfter:
-	.string "Follow the path, not the mushrooms.$"
+	.string "The path twists a lot in here.\n"
+	.string "Watch your step.$"
 
-EternaForest_Text_CarolineIntro:
-	.string "This LASS isn't afraid of the dark!$"
-
-EternaForest_Text_CarolineDefeat:
-	.string "See? Even I can lose here.$"
-
-EternaForest_Text_CarolineAfter:
-	.string "Team Galactic caused trouble past here.$"
-
-EternaForest_Text_SignSouth:
+EternaForest_Text_ForestSign:
 	.string "ETERNA FOREST\n"
-	.string "Route 205$"
+	.string "A woodland where daylight rarely lands$"
 
-EternaForest_Text_OldChateauLocked:
-	.string "The Old Chateau's doors are sealed.\n"
-	.string "This path isn't open yet.$"
-EternaForest_EventScript_PlatNpc1::
-	msgbox EternaForest_EventScript_PlatNpc1_Text, MSGBOX_NPC
-	end
+EternaForest_Text_TipsSign:
+	.string "TRAINER TIPS\p"
+	.string "The forest floor hides many things in\n"
+	.string "the gloom. Search carefully!$"
 
-EternaForest_EventScript_PlatNpc1_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-EternaForest_EventScript_PlatNpc3::
-	msgbox EternaForest_EventScript_PlatNpc3_Text, MSGBOX_NPC
-	end
-
-EternaForest_EventScript_PlatNpc3_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-EternaForest_EventScript_PlatNpc5::
-	msgbox EternaForest_EventScript_PlatNpc5_Text, MSGBOX_NPC
-	end
-
-EternaForest_EventScript_PlatNpc5_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-EternaForest_EventScript_PlatNpc7::
-	msgbox EternaForest_EventScript_PlatNpc7_Text, MSGBOX_NPC
-	end
-
-EternaForest_EventScript_PlatNpc7_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-EternaForest_EventScript_PlatNpc8::
-	msgbox EternaForest_EventScript_PlatNpc8_Text, MSGBOX_NPC
-	end
-
-EternaForest_EventScript_PlatNpc8_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
+EternaForest_Text_ChateauSign:
+	.string "OLD CHATEAU\n"
+	.string "Abandoned. Enter at your own risk.$"

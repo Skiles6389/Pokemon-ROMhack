@@ -63,6 +63,12 @@ STYLES = {
     "route_rustboro": dict(path=[[0x118, 0x119, 0x11A], [0x120, 0x121, 0x122], [0x128, 0x129, 0x12A]],
                            fence_h=0x03E, fence_l=0x045, fence_r=0x047, exit=0x282, pave=GRASS,
                            secondary="gTileset_Rustboro"),
+    # Eterna Forest: General terrain, Fortree dark leaf canopy (0x250/0x252) for the deep mass.
+    # 'C' = canopy (solid), 'E' = grass-like south-arrow exit (0x024, MB_SOUTH_ARROW_WARP).
+    "forest": dict(path=[[0x118, 0x119, 0x11A], [0x120, 0x121, 0x122], [0x128, 0x129, 0x12A]],
+                   fence_h=0x03E, fence_l=0x045, fence_r=0x047, exit=0x0A7, exit_frame=0x079, pave=GRASS,
+                   canopy=(0x250, 0x252), border=(0x250, 0x252, 0x252, 0x250),
+                   secondary="gTileset_Fortree"),
     # Rustboro secondary: pave 0x2BB, diagonal-brick road 0x2C3, iron fence, lamp post.
     # (The pale-blue 0x2F8-0x30A set is a 2-wide lane frame in vanilla Rustboro; its
     # centre 0x301 is never used there and wide fills of it read as static/snow.)
@@ -132,7 +138,7 @@ STAMPS = {
         [0x078, 0x079, 0x079, 0x0A7, 0x079, 0x079, 0x07A]]),
 }
 
-WALKABLE = set(".,=f:WP")
+WALKABLE = set(".,=f:WPE")
 
 
 def stretch_facade(kind: str, w: int, h: int, doors: list[int]) -> list[list[int]]:
@@ -151,6 +157,12 @@ def stretch_facade(kind: str, w: int, h: int, doors: list[int]) -> list[list[int
         wall = [0x214] + [(0x242 if i % 2 == 0 else 0x215) for i in range(w - 2)] + [0x216]
         base = [0x21C] + [0x21D] * (w - 2) + [0x21E]
         door_top, door = 0x217, 0x21F
+    elif kind == "manor":  # General-only house tiles stretched wide (Old Chateau front)
+        tops = [[0x008] + [0x009] * (w - 2) + [0x00A],
+                [0x010] + [0x011] * (w - 2) + [0x012]]
+        wall = [0x018] + [(0x00B if i % 2 == 0 else 0x019) for i in range(w - 2)] + [0x01A]
+        base = [0x020] + [0x013] * (w - 2) + [0x022]
+        door_top, door = 0x019, 0x0A7  # MB_NON_ANIMATED_DOOR; 0x021 is MB_ANIMATED_DOOR and hangs with Fortree
     elif kind in ("wood", "wood_civic"):
         # Fallarbor two-storey wooden house, stretched. Door is 0x2A5 (light-roof);
         # 0x2A6 is the vanilla window-on-foundation tile used beside that door.
@@ -163,7 +175,7 @@ def stretch_facade(kind: str, w: int, h: int, doors: list[int]) -> list[list[int
     else:
         raise SystemExit(f"unknown facade {kind}")
     assert w >= 4 and h >= 3, (kind, w, h)
-    ntop = 3 if h >= 4 else 2
+    ntop = 2 if kind == "manor" else (3 if h >= 4 else 2)
     rows = [list(r) for r in tops[:ntop]]
     while len(rows) < h - 1:
         rows.append(list(wall))
@@ -446,6 +458,11 @@ def compile_grid(path: Path):
             elif c == "W":
                 assert sty["exit"], f"{path}: W exits need the mauville style"
                 M[y][x] = sty["exit"]
+            elif c == "C":
+                M[y][x] = sty["canopy"][(x + y) & 1]
+                C[y][x] = 1
+            elif c == "E":
+                M[y][x] = 0x024
             elif c == "X":
                 M[y][x] = sty.get("exit_frame", EXIT_DARK)
                 C[y][x] = 1
