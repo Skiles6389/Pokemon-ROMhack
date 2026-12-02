@@ -766,6 +766,14 @@
 #define FLAG_ITEM_MTCORONET_1F_SOUTH_V06_1  0x4B3 // was FLAG_UNUSED_0x2B5 // Unused Flag
 #define FLAG_ITEM_ROUTE208_V06_1  0x4B4 // was FLAG_UNUSED_0x2B6 // Unused Flag
 #define FLAG_ITEM_ROUTE208_V06_2  0x4B5 // was FLAG_UNUSED_0x2B7 // Unused Flag
+
+// m57: readable aliases for existing Route 207/208/Coronet item flags
+#define FLAG_ITEM_ROUTE207_REVIVE           FLAG_ITEM_ROUTE207_V06_1
+#define FLAG_ITEM_ROUTE207_IRON             FLAG_ITEM_ROUTE207_V06_2
+#define FLAG_ITEM_ROUTE207_TIMER_BALL       FLAG_ITEM_ROUTE207_V06_4
+#define FLAG_ITEM_ROUTE208_CARBOS           FLAG_ITEM_ROUTE208_V06_1
+#define FLAG_ITEM_ROUTE208_GREAT_BALL       FLAG_ITEM_ROUTE208_V06_2
+#define FLAG_ITEM_MT_CORONET_DAWN_STONE     FLAG_ITEM_MTCORONET_1F_SOUTH_V06_1
 #define FLAG_ITEM_ROUTE209_V06_0  0x4B6 // was FLAG_UNUSED_0x2B8 // Unused Flag
 #define FLAG_ITEM_ROUTE209_V06_1  0x4B7 // was FLAG_UNUSED_0x2B9 // Unused Flag
 #define FLAG_ITEM_SOLACEONTOWN_V06_0  0x4B8 // was FLAG_UNUSED_0x2BA // Unused Flag
@@ -1394,10 +1402,10 @@
 #define FLAG_IS_CHAMPION                            (SYSTEM_FLAGS + 0x1F) // Seems to be related to linking.
 #define FLAG_NURSE_UNION_ROOM_REMINDER              (SYSTEM_FLAGS + 0x20)
 
-#define FLAG_UNUSED_0x881                           (SYSTEM_FLAGS + 0x21) // Unused Flag
-#define FLAG_UNUSED_0x882                           (SYSTEM_FLAGS + 0x22) // Unused Flag
-#define FLAG_UNUSED_0x883                           (SYSTEM_FLAGS + 0x23) // Unused Flag
-#define FLAG_UNUSED_0x884                           (SYSTEM_FLAGS + 0x24) // Unused Flag
+#define FLAG_HIDE_HEARTHOME_CITY_KEIRA              (SYSTEM_FLAGS + 0x21) // m57: set after Keira scene
+#define FLAG_HIDE_HEARTHOME_CITY_BUNEARY            (SYSTEM_FLAGS + 0x22) // m57: set after Keira scene
+#define FLAG_HIDE_HEARTHOME_CITY_GYM_GUIDE          (SYSTEM_FLAGS + 0x23) // m57: unused unless gym opens
+#define FLAG_HIDE_HEARTHOME_CITY_ROUTE_209_BLOCKADE (SYSTEM_FLAGS + 0x24) // m57: keep shown this milestone
 #define FLAG_UNUSED_0x885                           (SYSTEM_FLAGS + 0x25) // Unused Flag
 #define FLAG_UNUSED_0x886                           (SYSTEM_FLAGS + 0x26) // Unused Flag
 #define FLAG_UNUSED_0x887                           (SYSTEM_FLAGS + 0x27) // Unused Flag
@@ -1557,27 +1565,27 @@
 #define FLAG_HIDE_ROUTE206_CUT_2                           (SYSTEM_FLAGS + 0xAD) // m56: Sinnoh map flag
 #define FLAG_HIDE_ROUTE206_CUT_3                           (SYSTEM_FLAGS + 0xAE) // m56: Sinnoh map flag
 #define FLAG_HIDE_ROUTE211_ROCK                           (SYSTEM_FLAGS + 0xAF) // m56: Sinnoh map flag
-#define FLAG_UNUSED_0x910                           (SYSTEM_FLAGS + 0xB0) // Unused Flag
-#define FLAG_UNUSED_0x911                           (SYSTEM_FLAGS + 0xB1) // Unused Flag
-#define FLAG_UNUSED_0x912                           (SYSTEM_FLAGS + 0xB2) // Unused Flag
-#define FLAG_UNUSED_0x913                           (SYSTEM_FLAGS + 0xB3) // Unused Flag
-#define FLAG_UNUSED_0x914                           (SYSTEM_FLAGS + 0xB4) // Unused Flag
-#define FLAG_UNUSED_0x915                           (SYSTEM_FLAGS + 0xB5) // Unused Flag
-#define FLAG_UNUSED_0x916                           (SYSTEM_FLAGS + 0xB6) // Unused Flag
-#define FLAG_UNUSED_0x917                           (SYSTEM_FLAGS + 0xB7) // Unused Flag
-#define FLAG_UNUSED_0x918                           (SYSTEM_FLAGS + 0xB8) // Unused Flag
-#define FLAG_UNUSED_0x919                           (SYSTEM_FLAGS + 0xB9) // Unused Flag
-#define FLAG_UNUSED_0x91A                           (SYSTEM_FLAGS + 0xBA) // Unused Flag
-#define FLAG_UNUSED_0x91B                           (SYSTEM_FLAGS + 0xBB) // Unused Flag
-#define FLAG_UNUSED_0x91C                           (SYSTEM_FLAGS + 0xBC) // Unused Flag
-#define FLAG_UNUSED_0x91D                           (SYSTEM_FLAGS + 0xBD) // Unused Flag
-#define FLAG_UNUSED_0x91E                           (SYSTEM_FLAGS + 0xBE) // Unused Flag
-#define FLAG_UNUSED_0x91F                           (SYSTEM_FLAGS + 0xBF) // Unused Flag
+#define FLAG_ITEM_ROUTE207_SUPER_POTION             (SYSTEM_FLAGS + 0xB0) // m57
+#define FLAG_HIDDEN_ITEM_ROUTE207_RARE_CANDY        (SYSTEM_FLAGS + 0xB1) // m57
+#define FLAG_HIDDEN_ITEM_ROUTE207_RED_SHARD         (SYSTEM_FLAGS + 0xB2) // m57
+#define FLAG_HIDDEN_ITEM_ROUTE207_POKE_BALL         (SYSTEM_FLAGS + 0xB3) // m57
+#define FLAG_HIDDEN_ITEM_ROUTE207_GREAT_BALL        (SYSTEM_FLAGS + 0xB4) // m57
+#define FLAG_HIDDEN_ITEM_ROUTE207_REVIVE            (SYSTEM_FLAGS + 0xB5) // m57
+#define FLAG_HIDDEN_ITEM_ROUTE208_STAR_PIECE        (SYSTEM_FLAGS + 0xB6) // m57
+#define FLAG_HIDDEN_ITEM_ROUTE208_TINY_MUSHROOM     (SYSTEM_FLAGS + 0xB7) // m57
+#define FLAG_HIDDEN_ITEM_MT_CORONET_1F_STARDUST     (SYSTEM_FLAGS + 0xB8) // m57
+#define FLAG_HIDDEN_ITEM_MT_CORONET_1F_ENERGYPOWDER (SYSTEM_FLAGS + 0xB9) // m57
+#define FLAG_HIDDEN_ITEM_MT_CORONET_1F_REVIVE       (SYSTEM_FLAGS + 0xBA) // m57
+#define FLAG_HIDDEN_ITEM_HEARTHOME_BIG_MUSHROOM     (SYSTEM_FLAGS + 0xBB) // m57
+#define FLAG_ITEM_AMITY_SQUARE_TM45                 (SYSTEM_FLAGS + 0xBC) // m57
+#define FLAG_ITEM_AMITY_SQUARE_TM43                 (SYSTEM_FLAGS + 0xBD) // m57
+#define FLAG_ITEM_AMITY_SQUARE_SPOOKY_PLATE         (SYSTEM_FLAGS + 0xBE) // m57
+#define FLAG_ITEM_AMITY_SQUARE_AMULET_COIN          (SYSTEM_FLAGS + 0xBF) // m57
 
 // Daily Flags
 // These flags are cleared once per day
 // The start and end are byte-aligned because the flags are cleared in byte increments
-#define DAILY_FLAGS_START                           (FLAG_UNUSED_0x91F + (8 - FLAG_UNUSED_0x91F % 8))
+#define DAILY_FLAGS_START                           (FLAG_ITEM_AMITY_SQUARE_AMULET_COIN + (8 - FLAG_ITEM_AMITY_SQUARE_AMULET_COIN % 8))
 #define FLAG_UNUSED_0x920                           (DAILY_FLAGS_START + 0x0)  // Unused Flag
 #define FLAG_DAILY_CONTEST_LOBBY_RECEIVED_BERRY     (DAILY_FLAGS_START + 0x1)
 #define FLAG_DAILY_SECRET_BASE                      (DAILY_FLAGS_START + 0x2)

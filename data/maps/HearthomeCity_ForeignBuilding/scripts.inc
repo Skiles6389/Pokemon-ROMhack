@@ -10,10 +10,11 @@ HearthomeCity_ForeignBuilding_EventScript_Woman::
 	end
 
 HearthomeCity_ForeignBuilding_Text_Elder:
-	.string "This hall is for quiet thoughts.\p"
-	.string "Sit a while. Let your journey settle\n"
-	.string "like dust in a sunbeam.$"
+	.string "This chapel keeps a quiet hour for\n"
+	.string "anyone who needs a still room.\p"
+	.string "Light through the glass is enough of\n"
+	.string "a sermon most days.$"
 
 HearthomeCity_ForeignBuilding_Text_Woman:
-	.string "I come here when battles grow loud.\n"
-	.string "Silence helps me hear my POKéMON.$"
+	.string "I come here when the streets get\n"
+	.string "too loud. The benches never rush you.$"

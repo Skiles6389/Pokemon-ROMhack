@@ -268,7 +268,7 @@
 #define VAR_RIVAL_RAYQUAZA_CALL_STEP_COUNTER             0x40F6
 #define VAR_ROUTE207_STATE                               0x40F7 // Sinnoh M16: 0 = Dawn/Lucas pending, 1 = done
 #define VAR_MT_CORONET_SOUTH_STATE                       0x40F8 // Sinnoh M16: 0 = Cyrus pending, 1 = done
-#define VAR_HEARTHOME_CITY_STATE                         0x40F9 // Sinnoh M17: 0 Barry pending, 1 Barry done
+#define VAR_HEARTHOME_CITY_STATE                         0x40F9 // m57: 0 Barry, 1 Keira, 2 done
 #define VAR_ROUTE210_STATE                               0x40FA // Sinnoh M18: Psyduck blockade (0 blocked)
 #define VAR_VEILSTONE_CITY_STATE                         0x40FB // Sinnoh M19: 0 counterpart pending, 1 warehouse standoff, 2 grunts beaten
 #define VAR_PASTORIA_CITY_STATE                          0x40FC // Sinnoh M20: 0 Barry, 1 gym open, 2 chase ready, 3 chase done

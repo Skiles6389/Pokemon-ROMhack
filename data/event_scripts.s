@@ -275,6 +275,7 @@ gStdScripts_End::
 	.include "data/maps/HearthomeCity_ContestLobby/scripts.inc"
 	.include "data/maps/HearthomeCity_PoffinHouse/scripts.inc"
 	.include "data/maps/HearthomeCity_Gym/scripts.inc"
+	.include "data/maps/AmitySquare/scripts.inc"
 	.include "data/maps/HearthomeCity_AmitySquareWestGate/scripts.inc"
 	.include "data/maps/HearthomeCity_AmitySquareEastGate/scripts.inc"
 	.include "data/maps/HearthomeCity_Route209Gate/scripts.inc"

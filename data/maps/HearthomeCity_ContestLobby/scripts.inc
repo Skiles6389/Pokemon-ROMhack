@@ -18,21 +18,19 @@ HearthomeCity_ContestLobby_EventScript_Fan::
 	end
 
 HearthomeCity_ContestLobby_Text_Receptionist:
-	.string "Welcome to the Super Contest Hall!\p"
-	.string "Full Contest performances aren't open\n"
-	.string "yet, but please enjoy the lobby!\p"
-	.string "FANTINA often visits--she's both a\n"
-	.string "Contest star and our Gym Leader!$"
+	.string "The main stage is between shows.\n"
+	.string "You're welcome to look around.$"
 
 HearthomeCity_ContestLobby_Text_Keira:
-	.string "KEIRA: I'm studying Contest appeals.\p"
-	.string "When the stage is ready, I'll teach\n"
-	.string "you how to dazzle the judges!$"
+	.string "KEIRA: Oh, it's you! Sorry again\n"
+	.string "about the dash on the street.\p"
+	.string "When the curtains go up, I'll be\n"
+	.string "judging from this side of the table.$"
 
 HearthomeCity_ContestLobby_Text_Mom:
-	.string "My child loves watching Contests.\n"
-	.string "Hearthome feels so lively!$"
+	.string "My child wants a ribbon someday.\n"
+	.string "We're only browsing today.$"
 
 HearthomeCity_ContestLobby_Text_Fan:
-	.string "I hope FANTINA dances on stage again.\n"
-	.string "Her Ghost appeals are unforgettable!$"
+	.string "I come just to watch the rehearsal\n"
+	.string "lights. The real show can wait.$"

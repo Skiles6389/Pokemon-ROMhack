@@ -6,6 +6,7 @@ HearthomeCity_PoffinHouse_EventScript_Baker::
 	end
 
 HearthomeCity_PoffinHouse_Text_Baker:
-	.string "I bake Poffins for Contest hopefuls.\p"
-	.string "The ovens aren't ready for guests yet,\n"
-	.string "but smell that berry sweetness!$"
+	.string "The ovens are warm, but the mixers\n"
+	.string "are still being tuned.\p"
+	.string "Come back later if you want to bake\n"
+	.string "a tray with me.$"

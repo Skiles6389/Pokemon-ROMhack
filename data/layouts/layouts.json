@@ -11622,6 +11622,17 @@
       "border_filepath": "data/layouts/MtCoronet_Route211West/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_Route211West/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_AMITY_SQUARE",
+      "name": "AmitySquare_Layout",
+      "width": 64,
+      "height": 64,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/AmitySquare/border.bin",
+      "blockdata_filepath": "data/layouts/AmitySquare/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
