@@ -1,5 +1,16 @@
 EternaCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, EternaCity_Gym_OnLoad
 	.byte 0
+
+EternaCity_Gym_OnLoad:
+	goto_if_set FLAG_ETERNA_GYM_CLOCKS_DONE, EternaCity_Gym_EventScript_OpenHedge
+	end
+
+EternaCity_Gym_EventScript_OpenHedge::
+	setmetatile 10, 6, 0x201, FALSE
+	setmetatile 11, 6, 0x201, FALSE
+	setmetatile 12, 6, 0x201, FALSE
+	end
 
 EternaCity_Gym_EventScript_Gardenia::
 	trainerbattle_single TRAINER_LEADER_GARDENIA, EternaCity_Gym_Text_GardeniaIntro, EternaCity_Gym_Text_GardeniaDefeat, EternaCity_Gym_EventScript_GardeniaDefeated, NO_MUSIC
@@ -9,13 +20,12 @@ EternaCity_Gym_EventScript_Gardenia::
 	end
 
 EternaCity_Gym_EventScript_GardeniaDefeated::
-	message EternaCity_Gym_Text_ReceivedForestBadge
+	message EternaCity_Gym_Text_ReceivedBadge
 	waitmessage
 	call Common_EventScript_PlayGymBadgeFanfare
-	msgbox EternaCity_Gym_Text_ForestBadgeInfo, MSGBOX_DEFAULT
+	msgbox EternaCity_Gym_Text_BadgeInfo, MSGBOX_DEFAULT
 	setflag FLAG_BADGE02_GET
 	setvar VAR_ETERNA_CITY_STATE, 3
-	clearflag FLAG_HIDE_ETERNA_CITY_GARDENIA
 	goto EternaCity_Gym_EventScript_GiveTM
 	end
 
@@ -45,13 +55,13 @@ EternaCity_Gym_EventScript_Angela::
 EternaCity_Gym_EventScript_GymGuide::
 	lock
 	faceplayer
-	goto_if_set FLAG_BADGE02_GET, EternaCity_Gym_EventScript_GuideVictory
-	msgbox EternaCity_Gym_Text_GuideAdvice, MSGBOX_DEFAULT
+	goto_if_set FLAG_BADGE02_GET, EternaCity_Gym_EventScript_GuideWon
+	msgbox EternaCity_Gym_Text_Guide, MSGBOX_DEFAULT
 	release
 	end
 
-EternaCity_Gym_EventScript_GuideVictory::
-	msgbox EternaCity_Gym_Text_GuideVictory, MSGBOX_DEFAULT
+EternaCity_Gym_EventScript_GuideWon::
+	msgbox EternaCity_Gym_Text_GuideWon, MSGBOX_DEFAULT
 	release
 	end
 
@@ -67,97 +77,186 @@ EternaCity_Gym_EventScript_StatueWon::
 	releaseall
 	end
 
-EternaCity_Gym_Text_GuideAdvice:
-	.string "Hey, there!\n"
-	.string "How's it going, Champ-to-be?\p"
-	.string "The GYM LEADER, GARDENIA, is a user\n"
-	.string "of Grass-type POKéMON.\p"
-	.string "It should be obvious, but Grass-type\n"
-	.string "POKéMON really hate fire.\p"
-	.string "They're also at a huge disadvantage\n"
-	.string "against the Flying type, too.\p"
-	.string "You can't challenge the GYM LEADER\n"
-	.string "until you beat all the GYM's Trainers.$"
+EternaCity_Gym_EventScript_Clock1::
+	lockall
+	addvar VAR_TEMP_2, 1
+	goto_if_gt VAR_TEMP_2, 12, EternaCity_Gym_EventScript_Clock1Wrap
+	goto EternaCity_Gym_EventScript_Clock1Show
+	end
 
-EternaCity_Gym_Text_GuideVictory:
-	.string "Oh! {PLAYER}!\n"
-	.string "You've beaten the GYM LEADER!\p"
-	.string "Your POKéMON look much tougher than\n"
-	.string "when they went in, too!$"
+EternaCity_Gym_EventScript_Clock1Wrap::
+	setvar VAR_TEMP_2, 1
+	goto EternaCity_Gym_EventScript_Clock1Show
+	end
 
-EternaCity_Gym_Text_Statue:
-	.string "ETERNA CITY POKéMON GYM\p"
-	.string "LEADER: GARDENIA$"
+EternaCity_Gym_EventScript_Clock1Show::
+	buffernumberstring STR_VAR_1, VAR_TEMP_2
+	msgbox EternaCity_Gym_Text_ClockRead, MSGBOX_DEFAULT
+	goto EternaCity_Gym_EventScript_ClockCheck
+	end
 
-EternaCity_Gym_Text_StatueWon:
-	.string "ETERNA CITY POKéMON GYM\p"
-	.string "LEADER: GARDENIA\p"
-	.string "Certified Trainers:\n"
-	.string "{PLAYER}$"
+EternaCity_Gym_EventScript_Clock2::
+	lockall
+	addvar VAR_TEMP_3, 1
+	goto_if_gt VAR_TEMP_3, 12, EternaCity_Gym_EventScript_Clock2Wrap
+	goto EternaCity_Gym_EventScript_Clock2Show
+	end
 
-EternaCity_Gym_Text_CarolineIntro:
-	.string "Aromatherapy keeps my team calm!\n"
-	.string "Can you?$"
+EternaCity_Gym_EventScript_Clock2Wrap::
+	setvar VAR_TEMP_3, 1
+	goto EternaCity_Gym_EventScript_Clock2Show
+	end
 
-EternaCity_Gym_Text_CarolineDefeat:
-	.string "Wilting...$"
+EternaCity_Gym_EventScript_Clock2Show::
+	buffernumberstring STR_VAR_1, VAR_TEMP_3
+	msgbox EternaCity_Gym_Text_ClockRead, MSGBOX_DEFAULT
+	goto EternaCity_Gym_EventScript_ClockCheck
+	end
 
-EternaCity_Gym_Text_CarolineAfter:
-	.string "GARDENIA's tougher than sweet scents.$"
+EternaCity_Gym_EventScript_Clock3::
+	lockall
+	addvar VAR_TEMP_4, 1
+	goto_if_gt VAR_TEMP_4, 12, EternaCity_Gym_EventScript_Clock3Wrap
+	goto EternaCity_Gym_EventScript_Clock3Show
+	end
 
-EternaCity_Gym_Text_JennaIntro:
-	.string "Feel this floral power!$"
+EternaCity_Gym_EventScript_Clock3Wrap::
+	setvar VAR_TEMP_4, 1
+	goto EternaCity_Gym_EventScript_Clock3Show
+	end
 
-EternaCity_Gym_Text_JennaDefeat:
-	.string "Petals scattered...$"
+EternaCity_Gym_EventScript_Clock3Show::
+	buffernumberstring STR_VAR_1, VAR_TEMP_4
+	msgbox EternaCity_Gym_Text_ClockRead, MSGBOX_DEFAULT
+	goto EternaCity_Gym_EventScript_ClockCheck
+	end
 
-EternaCity_Gym_Text_JennaAfter:
-	.string "Use status moves wisely in here.$"
+EternaCity_Gym_EventScript_Clock4::
+	lockall
+	addvar VAR_TEMP_5, 1
+	goto_if_gt VAR_TEMP_5, 12, EternaCity_Gym_EventScript_Clock4Wrap
+	goto EternaCity_Gym_EventScript_Clock4Show
+	end
 
-EternaCity_Gym_Text_AngelaIntro:
-	.string "Grass types rule Eterna!$"
+EternaCity_Gym_EventScript_Clock4Wrap::
+	setvar VAR_TEMP_5, 1
+	goto EternaCity_Gym_EventScript_Clock4Show
+	end
 
-EternaCity_Gym_Text_AngelaDefeat:
-	.string "Trimmed down...$"
+EternaCity_Gym_EventScript_Clock4Show::
+	buffernumberstring STR_VAR_1, VAR_TEMP_5
+	msgbox EternaCity_Gym_Text_ClockRead, MSGBOX_DEFAULT
+	goto EternaCity_Gym_EventScript_ClockCheck
+	end
 
-EternaCity_Gym_Text_AngelaAfter:
-	.string "The leader's waiting above.$"
+EternaCity_Gym_EventScript_ClockCheck::
+	goto_if_set FLAG_ETERNA_GYM_CLOCKS_DONE, EternaCity_Gym_EventScript_ClockDone
+	goto_if_ne VAR_TEMP_2, 4, EternaCity_Gym_EventScript_ClockRelease
+	goto_if_ne VAR_TEMP_3, 8, EternaCity_Gym_EventScript_ClockRelease
+	goto_if_ne VAR_TEMP_4, 10, EternaCity_Gym_EventScript_ClockRelease
+	goto_if_ne VAR_TEMP_5, 2, EternaCity_Gym_EventScript_ClockRelease
+	msgbox EternaCity_Gym_Text_ClockSolved, MSGBOX_DEFAULT
+	setflag FLAG_ETERNA_GYM_CLOCKS_DONE
+	setmetatile 10, 6, 0x201, FALSE
+	setmetatile 11, 6, 0x201, FALSE
+	setmetatile 12, 6, 0x201, FALSE
+	special DrawWholeMapView
+	playse SE_SWITCH
+	waitse
+	releaseall
+	end
+
+EternaCity_Gym_EventScript_ClockDone::
+	releaseall
+	end
+
+EternaCity_Gym_EventScript_ClockRelease::
+	releaseall
+	end
 
 EternaCity_Gym_Text_GardeniaIntro:
-	.string "You kept me waiting!\p"
-	.string "I'm Eterna's GYM LEADER, GARDENIA,\n"
-	.string "the Grass-type master!\p"
-	.string "When I first saw you, I was convinced\n"
-	.string "you'd find your way to me.\p"
-	.string "My hunch was right on the money.\n"
-	.string "You have a winning aura about you.\p"
-	.string "So, anyway, this will be fun.\n"
-	.string "Let's have our battle!$"
+	.string "The hedges finally opened for you.\n"
+	.string "Good. I'm GARDENIA.\p"
+	.string "My team lives for sunlight and a hard\n"
+	.string "fight. Let's see if you can keep up.$"
 
 EternaCity_Gym_Text_GardeniaDefeat:
-	.string "Amazing!\n"
-	.string "You're very good, aren't you?$"
+	.string "The garden went quiet…\n"
+	.string "You really earned this.$"
 
-EternaCity_Gym_Text_ReceivedForestBadge:
-	.string "{PLAYER} received the FOREST BADGE\n"
-	.string "from GARDENIA!$"
+EternaCity_Gym_Text_ReceivedBadge:
+	.string "{PLAYER} accepted FOREST BADGE,\n"
+	.string "handed over by GARDENIA.$"
 
-EternaCity_Gym_Text_ForestBadgeInfo:
-	.string "With the FOREST BADGE, your POKéMON\n"
-	.string "can use the hidden move Cut outside\l"
-	.string "of battle.\p"
-	.string "I've also got something else.\n"
-	.string "It's a gift from me!$"
+EternaCity_Gym_Text_BadgeInfo:
+	.string "That badge lets CUT work in the field.\n"
+	.string "Take this TM as well.$"
 
 EternaCity_Gym_Text_ExplainTM:
-	.string "That TM contains GIGA DRAIN.\p"
-	.string "It's one of my favorite moves.\n"
-	.string "Steal HP while you deal damage!$"
+	.string "TM19 is GIGA DRAIN.\n"
+	.string "It steals strength and mends your own.$"
 
 EternaCity_Gym_Text_GardeniaPost:
-	.string "Yup! If there's one thing I can tell\n"
-	.string "you, it's this…\p"
-	.string "Being a Gym Leader is tough, but it's\n"
-	.string "also a lot of fun!\p"
-	.string "Come back anytime you want tips\n"
-	.string "about Grass-type Pokémon!$"
+	.string "Keep walking with your team.\n"
+	.string "A garden only grows if you tend it.$"
+
+EternaCity_Gym_Text_CarolineIntro:
+	.string "Don't step on the flower beds!\n"
+	.string "You'll answer to me first.$"
+
+EternaCity_Gym_Text_CarolineDefeat:
+	.string "I got mulched…$"
+
+EternaCity_Gym_Text_CarolineAfter:
+	.string "The sundials in the middle aren't\n"
+	.string "decorations. Turn them with a purpose.$"
+
+EternaCity_Gym_Text_JennaIntro:
+	.string "I steeped my team in petals all week.\n"
+	.string "They're ready to bloom on you.$"
+
+EternaCity_Gym_Text_JennaDefeat:
+	.string "Wilted in a hurry.$"
+
+EternaCity_Gym_Text_JennaAfter:
+	.string "Four, eight, ten, then two.\n"
+	.string "That's the rhythm GARDENIA hums.$"
+
+EternaCity_Gym_Text_AngelaIntro:
+	.string "The air in here smells like cut stems.\n"
+	.string "I'll add your defeat to the bouquet.$"
+
+EternaCity_Gym_Text_AngelaDefeat:
+	.string "Snipped short…$"
+
+EternaCity_Gym_Text_AngelaAfter:
+	.string "Once the clocks agree, the north hedge\n"
+	.string "steps aside for the leader.$"
+
+EternaCity_Gym_Text_Guide:
+	.string "Welcome in. GARDENIA waits beyond a\n"
+	.string "hedge that only opens when four\l"
+	.string "sundials show 4, 8, 10, and 2.\p"
+	.string "Touch a dial to nudge its hour.\n"
+	.string "Her team is all Grass, so Fire and\l"
+	.string "Flying will serve you well.$"
+
+EternaCity_Gym_Text_GuideWon:
+	.string "You made the garden listen.\n"
+	.string "That's a rare kind of win.$"
+
+EternaCity_Gym_Text_Statue:
+	.string "ETERNA POKéMON GYM\n"
+	.string "CHALLENGERS: {PLAYER}$"
+
+EternaCity_Gym_Text_StatueWon:
+	.string "ETERNA POKéMON GYM\n"
+	.string "GARDENIA'S CERTIFIED TRAINER:\l"
+	.string "{PLAYER}$"
+
+EternaCity_Gym_Text_ClockRead:
+	.string "The sundial now reads {STR_VAR_1}.$"
+
+EternaCity_Gym_Text_ClockSolved:
+	.string "The four dials lock in place.\n"
+	.string "The hedge ahead rustles and parts.$"

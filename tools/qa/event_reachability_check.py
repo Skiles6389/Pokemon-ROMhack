@@ -53,7 +53,7 @@ DEFAULT_MAPS = [
     "ValleyWindworks_Exterior",
     "ValleyWindworks_Interior",
     "EternaForest",
-    "OldChateau_Stub",
+    "OldChateau_Stub", "EternaCity", "Route211_West", "Route206", "Route206_CyclingRoadNorthGate", "Route206_CyclingRoadSouthGate", "MtCoronet_Route211West", "EternaCity_Gym", "EternaCity_BikeShop", "EternaCity_Condo", "EternaCity_EastHouse", "EternaCity_HerbShop", "EternaCity_Mart", "EternaCity_PokemonCenter_1F", "EternaCity_SouthHouse", "EternaCity_UndergroundManHouse", "TeamGalacticEternaBuilding_1F", "TeamGalacticEternaBuilding_2F", "TeamGalacticEternaBuilding_3F", "TeamGalacticEternaBuilding_4F",
     "Route205_South_House",
 ]
 
@@ -288,7 +288,34 @@ def check_map(name: str) -> dict:
                 comps.append(comp)
                 seen |= {ww["pos"] for ww in warps if ww["pos"] in comp}
             if len(comps) > 1:
-                issues.append(f"warps sit in {len(comps)} disconnected no-smash components")
+                # Warps that share a destination map (e.g. Cycling Road's
+                # two-level south gate) link otherwise-disconnected elevations.
+                parent = {id(c): id(c) for c in comps}
+
+                def find(a):
+                    while parent[a] != a:
+                        parent[a] = parent[parent[a]]
+                        a = parent[a]
+                    return a
+
+                def union(a, b):
+                    ra, rb = find(a), find(b)
+                    if ra != rb:
+                        parent[rb] = ra
+
+                dest_comps: dict[str, list[int]] = {}
+                for wr in warps:
+                    dest = wr.get("dest")
+                    if not dest or wr["pos"] not in no_smash:
+                        continue
+                    cid = next(id(c) for c in comps if wr["pos"] in c)
+                    dest_comps.setdefault(dest, []).append(cid)
+                for ids in dest_comps.values():
+                    for x in ids[1:]:
+                        union(ids[0], x)
+                nlink = len({find(id(c)) for c in comps})
+                if nlink > 1:
+                    issues.append(f"warps sit in {nlink} disconnected no-smash components")
 
     def reach_status(pos, kind: str):
         if pos not in foot and pos not in surf:

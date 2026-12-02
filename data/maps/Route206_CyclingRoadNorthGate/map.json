@@ -36,7 +36,7 @@
       "y": 5,
       "elevation": 0,
       "dest_map": "MAP_ETERNA_CITY",
-      "dest_warp_id": "11"
+      "dest_warp_id": "10"
     },
     {
       "x": 2,
@@ -63,6 +63,15 @@
   "coord_events": [
     {
       "type": "trigger",
+      "x": 6,
+      "y": 4,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "Route206_CyclingRoadNorthGate_EventScript_BikeCheck"
+    },
+    {
+      "type": "trigger",
       "x": 7,
       "y": 4,
       "elevation": 0,
@@ -72,7 +81,25 @@
     },
     {
       "type": "trigger",
+      "x": 8,
+      "y": 4,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "Route206_CyclingRoadNorthGate_EventScript_BikeCheck"
+    },
+    {
+      "type": "trigger",
       "x": 5,
+      "y": 4,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "Route206_CyclingRoadNorthGate_EventScript_ClearCyclingRoad"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
       "y": 4,
       "elevation": 0,
       "var": "VAR_TEMP_1",

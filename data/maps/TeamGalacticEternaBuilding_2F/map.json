@@ -17,47 +17,95 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_M",
-      "x": 6,
-      "y": 8,
+      "x": 7,
+      "y": 6,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "3",
-      "script": "TeamGalacticEternaBuilding_2F_EventScript_Grunt1",
-      "flag": "FLAG_ETERNA_BUILDING_CLEARED"
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "TeamGalacticEternaBuilding_2F_EventScript_GruntM",
+      "flag": "FLAG_HIDE_ETERNA_CITY_GALACTIC"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_F",
+      "x": 19,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "TeamGalacticEternaBuilding_2F_EventScript_GruntF",
+      "flag": "FLAG_HIDE_ETERNA_CITY_GALACTIC"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_M",
-      "x": 18,
+      "x": 3,
       "y": 6,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NORMAL",
-      "trainer_sight_or_berry_tree_id": "4",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "TeamGalacticEternaBuilding_2F_EventScript_Grunt1",
+      "flag": "FLAG_HIDE_ETERNA_CITY_GALACTIC"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_F",
+      "x": 13,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
       "script": "TeamGalacticEternaBuilding_2F_EventScript_Grunt2",
-      "flag": "FLAG_ETERNA_BUILDING_CLEARED"
+      "flag": "FLAG_HIDE_ETERNA_CITY_GALACTIC"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 3,
+      "y": 12,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_X_SPEED",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_ITEM_GALACTIC_2F_X_SPEED"
     }
   ],
   "warp_events": [
     {
       "x": 12,
-      "y": 15,
+      "y": 14,
       "elevation": 0,
       "dest_map": "MAP_TEAM_GALACTIC_ETERNA_BUILDING_1F",
-      "dest_warp_id": "3"
+      "dest_warp_id": "2"
     },
     {
       "x": 12,
-      "y": 0,
+      "y": 2,
       "elevation": 0,
       "dest_map": "MAP_TEAM_GALACTIC_ETERNA_BUILDING_3F",
       "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 16,
+      "y": 2,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "TeamGalacticEternaBuilding_2F_EventScript_Sign"
+    }
+  ]
 }

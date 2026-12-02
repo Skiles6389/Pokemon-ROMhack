@@ -67,6 +67,7 @@ DOOR_METATILES = {
     0x1CD,  # gym door (common)
     0x209,  # mat
     0x09F, 0x0A7,  # cave mouth
+    0x282,          # Rustboro non-animated door (MB_NON_ANIMATED_DOOR)
 }
 
 # City sidewalk / plaza pavement (secondary tilesets)

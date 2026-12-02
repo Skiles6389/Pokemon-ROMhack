@@ -9704,7 +9704,7 @@
       "width": 32,
       "height": 128,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/Route206/border.bin",
       "blockdata_filepath": "data/layouts/Route206/map.bin",
       "layout_version": "emerald"
@@ -11600,6 +11600,28 @@
       "secondary_tileset": "gTileset_Facility",
       "border_filepath": "data/layouts/OldChateau_Entrance/border.bin",
       "blockdata_filepath": "data/layouts/OldChateau_Entrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE211_WEST",
+      "name": "Route211_West_Layout",
+      "layout_version": "emerald",
+      "width": 32,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Rustboro",
+      "border_filepath": "data/layouts/Route211_West/border.bin",
+      "blockdata_filepath": "data/layouts/Route211_West/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_CORONET_ROUTE211_WEST",
+      "name": "MtCoronet_Route211West_Layout",
+      "width": 16,
+      "height": 16,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/MtCoronet_Route211West/border.bin",
+      "blockdata_filepath": "data/layouts/MtCoronet_Route211West/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

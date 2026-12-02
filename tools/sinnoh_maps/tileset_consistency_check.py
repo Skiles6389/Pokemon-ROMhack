@@ -51,7 +51,7 @@ VIEW_X, VIEW_Y = 7, 5   # metatiles visible beside / above-below the player
 
 DEFAULT_MAPS = ["TwinleafTown", "Route201", "VerityLakefront", "LakeVerity",
                 "SandgemTown", "Route202", "JubilifeCity", "Route203", "OreburghCity",
-                "Route207", "Route204_South", "Route204_North", "RavagedPath", "FloaromaTown", "OreburghGate_1F", "Route205_South", "Route205_North", "ValleyWindworks_Exterior", "ValleyWindworks_Interior", "EternaForest", "OldChateau_Stub"]
+                "Route207", "Route204_South", "Route204_North", "RavagedPath", "FloaromaTown", "OreburghGate_1F", "Route205_South", "Route205_North", "ValleyWindworks_Exterior", "ValleyWindworks_Interior", "EternaForest", "OldChateau_Stub", "EternaCity", "Route211_West", "Route206", "Route206_CyclingRoadNorthGate", "Route206_CyclingRoadSouthGate", "MtCoronet_Route211West"]
 
 # Vanilla Hoenn layouts (left untouched by the Sinnoh port) - reference usage per secondary.
 HOENN = re.compile(

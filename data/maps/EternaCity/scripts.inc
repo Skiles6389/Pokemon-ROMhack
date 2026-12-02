@@ -4,27 +4,56 @@ EternaCity_MapScripts::
 
 EternaCity_OnTransition:
 	setflag FLAG_VISITED_ETERNA_CITY
+	goto_if_set FLAG_ETERNA_BUILDING_CLEARED, EternaCity_OnTransition_AfterRaid
+	setflag FLAG_HIDE_ETERNA_CITY_GALACTIC_CUT_1
+	setflag FLAG_HIDE_ETERNA_CITY_GALACTIC_CUT_2
+	setflag FLAG_HIDE_ETERNA_CITY_GALACTIC_CUT_3
+	setflag FLAG_HIDE_ETERNA_CITY_CYNTHIA
 	end
 
-EternaCity_EventScript_Cynthia::
-	lock
-	faceplayer
-	goto_if_set FLAG_RECEIVED_HM_CUT, EternaCity_EventScript_CynthiaDone
-	msgbox EternaCity_Text_CynthiaIntro, MSGBOX_DEFAULT
+EternaCity_OnTransition_AfterRaid:
+	goto_if_eq VAR_ETERNA_CITY_STATE, 1, EternaCity_OnTransition_CynthiaCut
+	goto_if_eq VAR_ETERNA_CITY_STATE, 3, EternaCity_OnTransition_CynthiaEgg
+	goto_if_set FLAG_BADGE02_GET, EternaCity_OnTransition_Done
+	clearflag FLAG_HIDE_ETERNA_CITY_GARDENIA
+	end
+
+EternaCity_OnTransition_CynthiaCut:
+	clearflag FLAG_HIDE_ETERNA_CITY_CYNTHIA
+	end
+
+EternaCity_OnTransition_CynthiaEgg:
+	clearflag FLAG_HIDE_ETERNA_CITY_CYNTHIA
+	setobjectxyperm LOCALID_ETERNA_CITY_CYNTHIA, 21, 28
+	end
+
+EternaCity_OnTransition_Done:
+	setflag FLAG_HIDE_ETERNA_CITY_GARDENIA
+	setflag FLAG_HIDE_ETERNA_CITY_CYNTHIA
+	end
+
+EternaCity_EventScript_CynthiaGiveCut::
+	lockall
+	applymovement LOCALID_ETERNA_CITY_CYNTHIA, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_ETERNA_CITY_CYNTHIA, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox EternaCity_Text_CynthiaCut, MSGBOX_DEFAULT
 	giveitem ITEM_HM_CUT
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_HM_CUT
 	setvar VAR_ETERNA_CITY_STATE, 2
-	msgbox EternaCity_Text_CynthiaGiveCut, MSGBOX_DEFAULT
+	msgbox EternaCity_Text_CynthiaCutAfter, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_ETERNA_CITY_CYNTHIA, EternaCity_Movement_CynthiaLeave
+	applymovement LOCALID_ETERNA_CITY_CYNTHIA, EternaCity_Movement_CynthiaLeaveCut
 	waitmovement 0
 	removeobject LOCALID_ETERNA_CITY_CYNTHIA
 	setflag FLAG_HIDE_ETERNA_CITY_CYNTHIA
-	release
+	clearflag FLAG_HIDE_ETERNA_CITY_GARDENIA
+	releaseall
 	end
 
-EternaCity_Movement_CynthiaLeave:
+EternaCity_Movement_CynthiaLeaveCut:
 	walk_right
 	walk_right
 	walk_right
@@ -33,9 +62,58 @@ EternaCity_Movement_CynthiaLeave:
 	walk_right
 	step_end
 
-EternaCity_EventScript_CynthiaDone::
-	msgbox EternaCity_Text_CynthiaAfterGift, MSGBOX_DEFAULT
+EternaCity_EventScript_CynthiaGiveEgg::
+	lockall
+	applymovement LOCALID_ETERNA_CITY_CYNTHIA, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox EternaCity_Text_CynthiaEggOffer, MSGBOX_DEFAULT
+	getpartysize
+	goto_if_eq VAR_RESULT, PARTY_SIZE, EternaCity_EventScript_EggNoRoom
+	playfanfare MUS_OBTAIN_ITEM
+	message EternaCity_Text_GotEgg
+	waitfanfare
+	giveegg SPECIES_TOGEPI
+	setflag FLAG_RECEIVED_TOGEPI_EGG
+	setvar VAR_ETERNA_CITY_STATE, 4
+	msgbox EternaCity_Text_CynthiaEggAfter, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_ETERNA_CITY_CYNTHIA, EternaCity_Movement_CynthiaLeaveEgg
+	waitmovement 0
+	removeobject LOCALID_ETERNA_CITY_CYNTHIA
+	setflag FLAG_HIDE_ETERNA_CITY_CYNTHIA
+	releaseall
+	end
+
+EternaCity_EventScript_EggNoRoom::
+	msgbox EternaCity_Text_EggNoRoom, MSGBOX_DEFAULT
+	releaseall
+	end
+
+EternaCity_Movement_CynthiaLeaveEgg:
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+EternaCity_EventScript_Cynthia::
+	lock
+	faceplayer
+	goto_if_eq VAR_ETERNA_CITY_STATE, 1, EternaCity_EventScript_CynthiaTalkCut
+	goto_if_eq VAR_ETERNA_CITY_STATE, 3, EternaCity_EventScript_CynthiaTalkEgg
+	msgbox EternaCity_Text_CynthiaIdle, MSGBOX_DEFAULT
 	release
+	end
+
+EternaCity_EventScript_CynthiaTalkCut::
+	msgbox EternaCity_Text_CynthiaCutHint, MSGBOX_DEFAULT
+	release
+	end
+
+EternaCity_EventScript_CynthiaTalkEgg::
+	goto EternaCity_EventScript_CynthiaGiveEgg
 	end
 
 EternaCity_EventScript_Gardenia::
@@ -51,187 +129,196 @@ EternaCity_EventScript_Gardenia::
 	end
 
 EternaCity_Movement_GardeniaLeave:
-	walk_down
-	walk_down
-	walk_down
-	walk_right
-	walk_right
-	walk_right
-	walk_right
+	walk_up
+	walk_up
 	step_end
 
-EternaCity_EventScript_GalacticGrunt1::
-	goto_if_set FLAG_HIDE_ETERNA_CITY_GALACTIC, EternaCity_EventScript_GruntGone
-	msgbox EternaCity_Text_GalacticBlock, MSGBOX_NPC
+EternaCity_EventScript_Grunt1::
+	msgbox EternaCity_Text_Grunt1, MSGBOX_NPC
 	end
 
-EternaCity_EventScript_GalacticGrunt2::
-	goto_if_set FLAG_HIDE_ETERNA_CITY_GALACTIC, EternaCity_EventScript_GruntGone
-	msgbox EternaCity_Text_GalacticBlock, MSGBOX_NPC
+EternaCity_EventScript_Grunt2::
+	msgbox EternaCity_Text_Grunt2, MSGBOX_NPC
 	end
 
-EternaCity_EventScript_GruntGone::
+EternaCity_EventScript_Grunt3::
+	msgbox EternaCity_Text_Grunt3, MSGBOX_NPC
 	end
 
-EternaCity_EventScript_SuperRepel::
-	finditem ITEM_SUPER_REPEL
+EternaCity_EventScript_BreederM::
+	msgbox EternaCity_Text_BreederM, MSGBOX_NPC
 	end
 
-EternaCity_EventScript_CyclingRoadGate::
-	lock
-	msgbox EternaCity_Text_CyclingRoadClosed, MSGBOX_DEFAULT
-	closemessage
-	applymovement OBJ_EVENT_ID_PLAYER, EternaCity_Movement_PushBack
-	waitmovement 0
-	release
+EternaCity_EventScript_ExpertM::
+	msgbox EternaCity_Text_ExpertM, MSGBOX_NPC
 	end
 
-EternaCity_EventScript_Route211Gate::
-	lock
-	msgbox EternaCity_Text_Route211Closed, MSGBOX_DEFAULT
-	closemessage
-	applymovement OBJ_EVENT_ID_PLAYER, EternaCity_Movement_PushWest
-	waitmovement 0
-	release
+EternaCity_EventScript_NinjaBoy::
+	msgbox EternaCity_Text_NinjaBoy, MSGBOX_NPC
 	end
 
-EternaCity_Movement_PushBack:
-	walk_down
-	step_end
+EternaCity_EventScript_BreederF1::
+	msgbox EternaCity_Text_BreederF1, MSGBOX_NPC
+	end
 
-EternaCity_Movement_PushWest:
-	walk_left
-	step_end
+EternaCity_EventScript_Ace::
+	msgbox EternaCity_Text_Ace, MSGBOX_NPC
+	end
+
+EternaCity_EventScript_BugCatcher::
+	msgbox EternaCity_Text_BugCatcher, MSGBOX_NPC
+	end
+
+EternaCity_EventScript_BreederF2::
+	msgbox EternaCity_Text_BreederF2, MSGBOX_NPC
+	end
+
+EternaCity_EventScript_GalacticSign::
+	msgbox EternaCity_Text_GalacticSign, MSGBOX_SIGN
+	end
+
+EternaCity_EventScript_Statue::
+	msgbox EternaCity_Text_Statue, MSGBOX_SIGN
+	end
+
+EternaCity_EventScript_CitySignWest::
+	msgbox EternaCity_Text_CitySignWest, MSGBOX_SIGN
+	end
+
+EternaCity_EventScript_UndergroundSign::
+	msgbox EternaCity_Text_UndergroundSign, MSGBOX_SIGN
+	end
+
+EternaCity_EventScript_CitySignEast::
+	msgbox EternaCity_Text_CitySignEast, MSGBOX_SIGN
+	end
+
+EternaCity_EventScript_BikeShopSign::
+	msgbox EternaCity_Text_BikeShopSign, MSGBOX_SIGN
+	end
+
+EternaCity_EventScript_CondoSign::
+	msgbox EternaCity_Text_CondoSign, MSGBOX_SIGN
+	end
 
 EternaCity_EventScript_GymSign::
 	msgbox EternaCity_Text_GymSign, MSGBOX_SIGN
 	end
 
-EternaCity_EventScript_CitySign::
-	msgbox EternaCity_Text_CitySign, MSGBOX_SIGN
-	end
+EternaCity_Text_CynthiaCut:
+	.string "I watched you clear that office.\n"
+	.string "Clean work.\p"
+	.string "Trees will sprout over their door by\n"
+	.string "morning. Take this, and prune a path\l"
+	.string "if you need to go back in.$"
 
-EternaCity_Text_CynthiaIntro:
-	.string "Oh, that device you have...\p"
-	.string "It is a POKéDEX?\n"
-	.string "Wow, it brings back some memories.\p"
-	.string "Pardon me, but what's your name?\p"
-	.string "...\p"
-	.string "OK, hello, {PLAYER}.\n"
-	.string "I'll be sure to remember that name!\p"
-	.string "My name is CYNTHIA.\n"
-	.string "I'm a Trainer just like you.\p"
-	.string "I've been studying POKéMON mythology\n"
-	.string "lately, just out of curiosity.\p"
-	.string "Here in Eterna City, there is a statue\n"
-	.string "of an ancient POKéMON.\p"
-	.string "Who knows? You may encounter something\n"
-	.string "like it while you're traveling.\p"
-	.string "Oh, I know! Try using this.\n"
-	.string "It should be helpful.$"
+EternaCity_Text_CynthiaCutAfter:
+	.string "CUT is a field skill first, a blade\n"
+	.string "second. Use it with a little care.$"
 
-EternaCity_Text_CynthiaGiveCut:
-	.string "CYNTHIA: Remember, the hidden move\n"
-	.string "Cut can be used in the field.\p"
-	.string "It will let you go places that were\n"
-	.string "previously inaccessible to you.\p"
-	.string "That's important for filling up your\n"
-	.string "POKéDEX, right?\p"
-	.string "Then luck be with you, young Trainer!\p"
-	.string "Oh, there's one last thing!\n"
-	.string "Please give my regards to Prof. Rowan.$"
+EternaCity_Text_CynthiaCutHint:
+	.string "You're the one who walked into that\n"
+	.string "office, aren't you? I have something\l"
+	.string "for you when you're ready.$"
 
-EternaCity_Text_CynthiaAfterGift:
-	.string "CYNTHIA: Cut will open new paths.\n"
-	.string "Use it wisely, {PLAYER}.$"
+EternaCity_Text_CynthiaEggOffer:
+	.string "You claimed the Forest Badge.\n"
+	.string "That tells me enough.\p"
+	.string "I found an EGG on the road and I\n"
+	.string "want it raised by someone who walks.$"
+
+EternaCity_Text_GotEgg:
+	.string "{PLAYER} received a strange EGG.$"
+
+EternaCity_Text_CynthiaEggAfter:
+	.string "Warm it by traveling. Don't rush the\n"
+	.string "shell. I'll be on the road ahead.$"
+
+EternaCity_Text_EggNoRoom:
+	.string "Your party is packed tight.\n"
+	.string "Make a space, then come find me.$"
+
+EternaCity_Text_CynthiaIdle:
+	.string "The old stone in the garden still\n"
+	.string "holds a quiet story. Listen later.$"
 
 EternaCity_Text_GardeniaCameo:
-	.string "GARDENIA: The Gym's open!\n"
-	.string "My Grass types are waiting.$"
+	.string "You must be the new challenger.\n"
+	.string "I'm GARDENIA. When you're ready,\l"
+	.string "step inside and try my garden.$"
 
-EternaCity_Text_GalacticBlock:
-	.string "GRUNT: Commander Jupiter's orders!\n"
-	.string "No one interrupts our work!$"
+EternaCity_Text_Grunt1:
+	.string "Keep walking. This block is under\n"
+	.string "new management until we say otherwise.$"
 
-EternaCity_Text_CyclingRoadClosed:
-	.string "CYCLING ROAD AHEAD\n"
-	.string "The gate is open. Grab a Bicycle\n"
-	.string "from the Bike Shop if you need one.$"
+EternaCity_Text_Grunt2:
+	.string "Our boss is busy upstairs.\n"
+	.string "Don't poke around the offices.$"
 
-EternaCity_Text_Route211Closed:
-	.string "ROUTE 211\n"
-	.string "This path isn't open yet.\n"
-	.string "Please come back another time.$"
+EternaCity_Text_Grunt3:
+	.string "A bike shop? Not my problem.\n"
+	.string "We're here for the statue, not gears.$"
+
+EternaCity_Text_BreederM:
+	.string "The gym hedges look soft, but they\n"
+	.string "bite if you wander in half-ready.$"
+
+EternaCity_Text_ExpertM:
+	.string "Steam used to rise from vents all\n"
+	.string "over town. These days the pipes\l"
+	.string "just rattle and go quiet.$"
+
+EternaCity_Text_NinjaBoy:
+	.string "I hide in the bushes by the pond.\n"
+	.string "Nobody ever looks twice.$"
+
+EternaCity_Text_BreederF1:
+	.string "Grass types love this climate.\n"
+	.string "The leader made sure of that.$"
+
+EternaCity_Text_Ace:
+	.string "I trained on Cycling Road until my\n"
+	.string "legs shook. The slope does half the\l"
+	.string "work if you let it.$"
+
+EternaCity_Text_BugCatcher:
+	.string "There's a shop that sells bitter\n"
+	.string "roots. My POKéMON hate the taste,\l"
+	.string "but they stand up faster.$"
+
+EternaCity_Text_BreederF2:
+	.string "The gym door is just up this path.\n"
+	.string "Don't let the hedges startle you.$"
+
+EternaCity_Text_GalacticSign:
+	.string "GALACTIC ETERNA BUILDING\n"
+	.string "Research and outreach, so they claim.$"
+
+EternaCity_Text_Statue:
+	.string "A weathered figure faces the pond.\n"
+	.string "The plaque is too worn to read.$"
+
+EternaCity_Text_CitySignWest:
+	.string "ETERNA CITY\n"
+	.string "The old green heart of Sinnoh.$"
+
+EternaCity_Text_UndergroundSign:
+	.string "UNDERGROUND MAN'S HOUSE\n"
+	.string "Ask about the tunnels under Sinnoh.$"
+
+EternaCity_Text_CitySignEast:
+	.string "EAST EXIT: ROUTE 211\n"
+	.string "Mt. Coronet rises beyond the river.$"
+
+EternaCity_Text_BikeShopSign:
+	.string "RAD RICKSHAW'S CYCLE SHOP\n"
+	.string "Wheels for every kind of slope.$"
+
+EternaCity_Text_CondoSign:
+	.string "ETERNA CONDOMINIUMS\n"
+	.string "Rooms stacked like planters.$"
 
 EternaCity_Text_GymSign:
-	.string "ETERNA CITY POKéMON GYM\n"
-	.string "LEADER: GARDENIA\n"
-	.string "The Verdant Virtuoso$"
-
-EternaCity_Text_CitySign:
-	.string "ETERNA CITY\n"
-	.string "History Blooming$"
-EternaCity_EventScript_PlatNpc0::
-	msgbox EternaCity_EventScript_PlatNpc0_Text, MSGBOX_NPC
-	end
-
-EternaCity_EventScript_PlatNpc0_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-EternaCity_EventScript_PlatNpc1::
-	msgbox EternaCity_EventScript_PlatNpc1_Text, MSGBOX_NPC
-	end
-
-EternaCity_EventScript_PlatNpc1_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-EternaCity_EventScript_PlatNpc2::
-	msgbox EternaCity_EventScript_PlatNpc2_Text, MSGBOX_NPC
-	end
-
-EternaCity_EventScript_PlatNpc2_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-EternaCity_EventScript_PlatNpc3::
-	msgbox EternaCity_EventScript_PlatNpc3_Text, MSGBOX_NPC
-	end
-
-EternaCity_EventScript_PlatNpc3_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-EternaCity_EventScript_PlatNpc4::
-	msgbox EternaCity_EventScript_PlatNpc4_Text, MSGBOX_NPC
-	end
-
-EternaCity_EventScript_PlatNpc4_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-EternaCity_EventScript_PlatNpc5::
-	msgbox EternaCity_EventScript_PlatNpc5_Text, MSGBOX_NPC
-	end
-
-EternaCity_EventScript_PlatNpc5_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-EternaCity_EventScript_PlatNpc6::
-	msgbox EternaCity_EventScript_PlatNpc6_Text, MSGBOX_NPC
-	end
-
-EternaCity_EventScript_PlatNpc6_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-EternaCity_EventScript_PlatNpc7::
-	msgbox EternaCity_EventScript_PlatNpc7_Text, MSGBOX_NPC
-	end
-
-EternaCity_EventScript_PlatNpc7_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
+	.string "ETERNA GYM\n"
+	.string "GARDENIA, the restless gardener\l"
+	.string "who greets every visitor standing.$"

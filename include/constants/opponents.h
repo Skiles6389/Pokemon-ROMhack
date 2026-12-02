@@ -495,9 +495,12 @@
 #define TRAINER_ISAIAH_1                    376
 #define TRAINER_PABLO_1                     377
 #define TRAINER_CHASE                       378
-#define TRAINER_ISAIAH_2                    379
-#define TRAINER_ISAIAH_3                    380
-#define TRAINER_ISAIAH_4                    381
+#define TRAINER_BIRD_KEEPER_ALEXANDRA_R211W                    379 // m56: was TRAINER_ISAIAH_2
+#define TRAINER_ISAIAH_2 TRAINER_BIRD_KEEPER_ALEXANDRA_R211W
+#define TRAINER_HIKER_LOUIS_R211W                    380 // m56: was TRAINER_ISAIAH_3
+#define TRAINER_ISAIAH_3 TRAINER_HIKER_LOUIS_R211W
+#define TRAINER_NINJA_BOY_ZACH_R211W                    381 // m56: was TRAINER_ISAIAH_4
+#define TRAINER_ISAIAH_4 TRAINER_NINJA_BOY_ZACH_R211W
 #define TRAINER_ISAIAH_5                    382
 #define TRAINER_ISOBEL                      383
 #define TRAINER_DONNY                       384
