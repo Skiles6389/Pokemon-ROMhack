@@ -258,6 +258,8 @@ gStdScripts_End::
 	.include "data/maps/Route206/scripts.inc"
 	.include "data/maps/Route206_CyclingRoadNorthGate/scripts.inc"
 	.include "data/maps/Route206_CyclingRoadSouthGate/scripts.inc"
+	.include "data/maps/Route211_West/scripts.inc"
+	.include "data/maps/MtCoronet_Route211West/scripts.inc"
 	.include "data/maps/Route207/scripts.inc"
 	.include "data/maps/MtCoronet_1F_South/scripts.inc"
 	.include "data/maps/Route208/scripts.inc"

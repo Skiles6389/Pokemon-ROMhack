@@ -4,14 +4,11 @@ EternaCity_Mart_MapScripts::
 EternaCity_Mart_EventScript_Clerk::
 	lock
 	faceplayer
-	msgbox EternaCity_Mart_Text_ClerkAsk, MSGBOX_DEFAULT
+	message gText_HowMayIServeYou
+	waitmessage
 	pokemart EternaCity_Mart_Pokemart
-	msgbox EternaCity_Mart_Text_ClerkFarewell, MSGBOX_DEFAULT
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
-	end
-
-EternaCity_Mart_EventScript_Scientist::
-	msgbox EternaCity_Mart_Text_Scientist, MSGBOX_NPC
 	end
 
 	.align 2
@@ -23,20 +20,27 @@ EternaCity_Mart_Pokemart:
 	.2byte ITEM_ANTIDOTE
 	.2byte ITEM_PARALYZE_HEAL
 	.2byte ITEM_AWAKENING
+	.2byte ITEM_BURN_HEAL
+	.2byte ITEM_ESCAPE_ROPE
 	.2byte ITEM_REPEL
 	.2byte ITEM_SUPER_REPEL
-		.2byte ITEM_NONE
+	.2byte ITEM_NONE
 	release
 	end
 
-EternaCity_Mart_Text_ClerkAsk:
-	.string "Welcome to Eterna Mart!\n"
-	.string "What can I get you?$"
+EternaCity_Mart_EventScript_Guitarist::
+	msgbox EternaCity_Mart_Text_Guitarist, MSGBOX_NPC
+	end
 
-EternaCity_Mart_Text_ClerkFarewell:
-	.string "Herbs are popular near the forest.\n"
-	.string "Stock up before you go!$"
+EternaCity_Mart_EventScript_Hiker::
+	msgbox EternaCity_Mart_Text_Hiker, MSGBOX_NPC
+	end
 
-EternaCity_Mart_Text_Scientist:
-	.string "Team Galactic can't steal shopping\n"
-	.string "time from me!$"
+EternaCity_Mart_Text_Guitarist:
+	.string "I came in for strings and walked out\n"
+	.string "with eight kinds of medicine.$"
+
+EternaCity_Mart_Text_Hiker:
+	.string "Stock SUPER REPEL before you try\n"
+	.string "the mountain trail. The grass there\l"
+	.string "does not give you a quiet minute.$"

@@ -203,6 +203,7 @@
     "Route218",
     "CanalaveCity",
     "IronIsland",
+    "Route211_West",
     "Route211_East",
     "Route216",
     "Route217",
@@ -571,7 +572,8 @@
     "OreburghMine_B1F",
     "OreburghMine_B2F",
     "RavagedPath",
-    "MtCoronet_1F_South"
+    "MtCoronet_1F_South",
+    "MtCoronet_Route211West"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",

@@ -1530,33 +1530,33 @@
 #define FLAG_HIDE_ETERNA_FOREST_CUT_5                           (SYSTEM_FLAGS + 0x92) // m55: Sinnoh map flag
 #define FLAG_HIDE_WINDWORKS_CHARON                           (SYSTEM_FLAGS + 0x93) // m55: Sinnoh map flag
 #define FLAG_HIDE_WINDWORKS_ENTRY_GRUNT                           (SYSTEM_FLAGS + 0x94) // m55: Sinnoh map flag
-#define FLAG_UNUSED_0x8F5                           (SYSTEM_FLAGS + 0x95) // Unused Flag
-#define FLAG_UNUSED_0x8F6                           (SYSTEM_FLAGS + 0x96) // Unused Flag
-#define FLAG_UNUSED_0x8F7                           (SYSTEM_FLAGS + 0x97) // Unused Flag
-#define FLAG_UNUSED_0x8F8                           (SYSTEM_FLAGS + 0x98) // Unused Flag
-#define FLAG_UNUSED_0x8F9                           (SYSTEM_FLAGS + 0x99) // Unused Flag
-#define FLAG_UNUSED_0x8FA                           (SYSTEM_FLAGS + 0x9A) // Unused Flag
-#define FLAG_UNUSED_0x8FB                           (SYSTEM_FLAGS + 0x9B) // Unused Flag
-#define FLAG_UNUSED_0x8FC                           (SYSTEM_FLAGS + 0x9C) // Unused Flag
-#define FLAG_UNUSED_0x8FD                           (SYSTEM_FLAGS + 0x9D) // Unused Flag
-#define FLAG_UNUSED_0x8FE                           (SYSTEM_FLAGS + 0x9E) // Unused Flag
-#define FLAG_UNUSED_0x8FF                           (SYSTEM_FLAGS + 0x9F) // Unused Flag
-#define FLAG_UNUSED_0x900                           (SYSTEM_FLAGS + 0xA0) // Unused Flag
-#define FLAG_UNUSED_0x901                           (SYSTEM_FLAGS + 0xA1) // Unused Flag
-#define FLAG_UNUSED_0x902                           (SYSTEM_FLAGS + 0xA2) // Unused Flag
-#define FLAG_UNUSED_0x903                           (SYSTEM_FLAGS + 0xA3) // Unused Flag
-#define FLAG_UNUSED_0x904                           (SYSTEM_FLAGS + 0xA4) // Unused Flag
-#define FLAG_UNUSED_0x905                           (SYSTEM_FLAGS + 0xA5) // Unused Flag
-#define FLAG_UNUSED_0x906                           (SYSTEM_FLAGS + 0xA6) // Unused Flag
-#define FLAG_UNUSED_0x907                           (SYSTEM_FLAGS + 0xA7) // Unused Flag
-#define FLAG_UNUSED_0x908                           (SYSTEM_FLAGS + 0xA8) // Unused Flag
-#define FLAG_UNUSED_0x909                           (SYSTEM_FLAGS + 0xA9) // Unused Flag
-#define FLAG_UNUSED_0x90A                           (SYSTEM_FLAGS + 0xAA) // Unused Flag
-#define FLAG_UNUSED_0x90B                           (SYSTEM_FLAGS + 0xAB) // Unused Flag
-#define FLAG_UNUSED_0x90C                           (SYSTEM_FLAGS + 0xAC) // Unused Flag
-#define FLAG_UNUSED_0x90D                           (SYSTEM_FLAGS + 0xAD) // Unused Flag
-#define FLAG_UNUSED_0x90E                           (SYSTEM_FLAGS + 0xAE) // Unused Flag
-#define FLAG_UNUSED_0x90F                           (SYSTEM_FLAGS + 0xAF) // Unused Flag
+#define FLAG_HIDDEN_ITEM_ETERNA_CITY_DRACO_PLATE                           (SYSTEM_FLAGS + 0x95) // m56: Sinnoh map flag
+#define FLAG_HIDDEN_ITEM_ETERNA_CITY_MOON_STONE                           (SYSTEM_FLAGS + 0x96) // m56: Sinnoh map flag
+#define FLAG_ITEM_ETERNA_CITY_TM_THIEF                           (SYSTEM_FLAGS + 0x97) // m56: Sinnoh map flag
+#define FLAG_ITEM_ETERNA_CITY_SUPER_POTION                           (SYSTEM_FLAGS + 0x98) // m56: Sinnoh map flag
+#define FLAG_HIDE_ETERNA_LOOKER                           (SYSTEM_FLAGS + 0x99) // m56: Sinnoh map flag
+#define FLAG_HIDE_GALACTIC_4F_HOSTAGES                           (SYSTEM_FLAGS + 0x9A) // m56: Sinnoh map flag
+#define FLAG_HIDE_CYCLE_SHOP_CLEFAIRY                           (SYSTEM_FLAGS + 0x9B) // m56: Sinnoh map flag
+#define FLAG_RECEIVED_ETERNA_BICYCLE                           (SYSTEM_FLAGS + 0x9C) // m56: Sinnoh map flag
+#define FLAG_RECEIVED_TOGEPI_EGG                           (SYSTEM_FLAGS + 0x9D) // m56: Sinnoh map flag
+#define FLAG_RECEIVED_UNDERGROUND_PACK                           (SYSTEM_FLAGS + 0x9E) // m56: Sinnoh map flag
+#define FLAG_HIDDEN_ITEM_ROUTE211_WEST_GREAT_BALL                           (SYSTEM_FLAGS + 0x9F) // m56: Sinnoh map flag
+#define FLAG_ITEM_ROUTE211_WEST_TM_TAUNT                           (SYSTEM_FLAGS + 0xA0) // m56: Sinnoh map flag
+#define FLAG_HIDDEN_ITEM_ROUTE206_ETHER                           (SYSTEM_FLAGS + 0xA1) // m56: Sinnoh map flag
+#define FLAG_HIDDEN_ITEM_ROUTE206_TINYMUSHROOM                           (SYSTEM_FLAGS + 0xA2) // m56: Sinnoh map flag
+#define FLAG_ITEM_ROUTE206_BURN_HEAL                           (SYSTEM_FLAGS + 0xA3) // m56: Sinnoh map flag
+#define FLAG_ITEM_ROUTE206_SUPER_REPEL                           (SYSTEM_FLAGS + 0xA4) // m56: Sinnoh map flag
+#define FLAG_ITEM_GALACTIC_2F_X_SPEED                           (SYSTEM_FLAGS + 0xA5) // m56: Sinnoh map flag
+#define FLAG_ITEM_GALACTIC_3F_X_SPECIAL                           (SYSTEM_FLAGS + 0xA6) // m56: Sinnoh map flag
+#define FLAG_ITEM_GALACTIC_4F_REVIVE                           (SYSTEM_FLAGS + 0xA7) // m56: Sinnoh map flag
+#define FLAG_ITEM_GALACTIC_4F_BLUE_SHARD                           (SYSTEM_FLAGS + 0xA8) // m56: Sinnoh map flag
+#define FLAG_ITEM_GALACTIC_4F_UPGRADE                           (SYSTEM_FLAGS + 0xA9) // m56: Sinnoh map flag
+#define FLAG_HIDE_ETERNA_CITY_CUT_4                           (SYSTEM_FLAGS + 0xAA) // m56: Sinnoh map flag
+#define FLAG_ETERNA_GYM_CLOCKS_DONE                           (SYSTEM_FLAGS + 0xAB) // m56: Sinnoh map flag
+#define FLAG_HIDE_ROUTE206_CUT_1                           (SYSTEM_FLAGS + 0xAC) // m56: Sinnoh map flag
+#define FLAG_HIDE_ROUTE206_CUT_2                           (SYSTEM_FLAGS + 0xAD) // m56: Sinnoh map flag
+#define FLAG_HIDE_ROUTE206_CUT_3                           (SYSTEM_FLAGS + 0xAE) // m56: Sinnoh map flag
+#define FLAG_HIDE_ROUTE211_ROCK                           (SYSTEM_FLAGS + 0xAF) // m56: Sinnoh map flag
 #define FLAG_UNUSED_0x910                           (SYSTEM_FLAGS + 0xB0) // Unused Flag
 #define FLAG_UNUSED_0x911                           (SYSTEM_FLAGS + 0xB1) // Unused Flag
 #define FLAG_UNUSED_0x912                           (SYSTEM_FLAGS + 0xB2) // Unused Flag

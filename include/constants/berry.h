@@ -158,3 +158,7 @@ enum __attribute__((__packed__)) Flavor
 #define BERRY_TREES_COUNT 128
 
 #endif // GUARD_CONSTANTS_BERRY_H
+#define BERRY_TREE_ROUTE_206_1    100
+#define BERRY_TREE_ROUTE_206_2    101
+#define BERRY_TREE_ROUTE_206_3    102
+#define BERRY_TREE_ROUTE_206_4    103

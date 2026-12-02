@@ -1,83 +1,110 @@
 TeamGalacticEternaBuilding_4F_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, TeamGalacticEternaBuilding_4F_OnTransition
 	.byte 0
 
-TeamGalacticEternaBuilding_4F_OnTransition:
-	call_if_set FLAG_ETERNA_BUILDING_CLEARED, TeamGalacticEternaBuilding_4F_EventScript_HideJupiter
-	return
-
-TeamGalacticEternaBuilding_4F_EventScript_HideJupiter::
-	clearflag FLAG_HIDE_ETERNA_BUILDING_RICKSHAW
-	return
-
 TeamGalacticEternaBuilding_4F_EventScript_Jupiter::
-	goto TeamGalacticEternaBuilding_4F_EventScript_JupiterBattle
-	end
-
-TeamGalacticEternaBuilding_4F_EventScript_JupiterTrigger::
-	goto_if_set FLAG_ETERNA_BUILDING_CLEARED, TeamGalacticEternaBuilding_4F_EventScript_JupiterTriggerEnd
-	goto TeamGalacticEternaBuilding_4F_EventScript_JupiterBattle
-TeamGalacticEternaBuilding_4F_EventScript_JupiterTriggerEnd::
-	end
-
-TeamGalacticEternaBuilding_4F_EventScript_JupiterBattle::
-	lockall
-	playbgm MUS_PL_ENCOUNTER_GALACTIC, FALSE
-	applymovement LOCALID_GALACTIC_JUPITER, Common_Movement_FacePlayer
-	waitmovement 0
+	lock
+	faceplayer
+	goto_if_set FLAG_ETERNA_BUILDING_CLEARED, TeamGalacticEternaBuilding_4F_EventScript_JupiterGone
 	msgbox TeamGalacticEternaBuilding_4F_Text_JupiterIntro, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_COMMANDER_JUPITER, TeamGalacticEternaBuilding_4F_Text_JupiterDefeat
-	msgbox TeamGalacticEternaBuilding_4F_Text_JupiterAfter, MSGBOX_DEFAULT
+	goto TeamGalacticEternaBuilding_4F_EventScript_JupiterAfter
+	end
+
+TeamGalacticEternaBuilding_4F_EventScript_JupiterAfter::
+	msgbox TeamGalacticEternaBuilding_4F_Text_JupiterLeaves, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_GALACTIC_JUPITER, TeamGalacticEternaBuilding_4F_Movement_JupiterLeave
 	waitmovement 0
 	removeobject LOCALID_GALACTIC_JUPITER
+	applymovement LOCALID_ETERNA_RICKSHAW, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox TeamGalacticEternaBuilding_4F_Text_RickshawThanks, MSGBOX_DEFAULT
+	closemessage
 	setflag FLAG_ETERNA_BUILDING_CLEARED
 	setflag FLAG_HIDE_ETERNA_CITY_GALACTIC
-	clearflag FLAG_HIDE_ETERNA_BUILDING_RICKSHAW
+	setflag FLAG_HIDE_GALACTIC_4F_HOSTAGES
 	clearflag FLAG_HIDE_BIKE_SHOP_OWNER
-	fadedefaultbgm
-	msgbox TeamGalacticEternaBuilding_4F_Text_Rickshaw, MSGBOX_DEFAULT
-	releaseall
+	clearflag FLAG_HIDE_CYCLE_SHOP_CLEFAIRY
+	clearflag FLAG_HIDE_ETERNA_LOOKER
+	clearflag FLAG_HIDE_ETERNA_CITY_CYNTHIA
+	clearflag FLAG_HIDE_ETERNA_CITY_GALACTIC_CUT_1
+	clearflag FLAG_HIDE_ETERNA_CITY_GALACTIC_CUT_2
+	clearflag FLAG_HIDE_ETERNA_CITY_GALACTIC_CUT_3
+	setvar VAR_ETERNA_CITY_STATE, 1
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_ETERNA_RICKSHAW
+	removeobject LOCALID_ETERNA_CLEFAIRY
+	removeobject LOCALID_ETERNA_BUNEARY
+	fadescreen FADE_FROM_BLACK
+	release
 	end
 
 TeamGalacticEternaBuilding_4F_Movement_JupiterLeave:
-	walk_down
-	walk_down
+	walk_left
+	walk_left
 	walk_down
 	walk_down
 	walk_down
 	walk_down
 	step_end
 
+TeamGalacticEternaBuilding_4F_EventScript_JupiterGone::
+	msgbox TeamGalacticEternaBuilding_4F_Text_Empty, MSGBOX_DEFAULT
+	release
+	end
+
+TeamGalacticEternaBuilding_4F_EventScript_Clefairy::
+	msgbox TeamGalacticEternaBuilding_4F_Text_Clefairy, MSGBOX_NPC
+	end
+
+TeamGalacticEternaBuilding_4F_EventScript_Buneary::
+	msgbox TeamGalacticEternaBuilding_4F_Text_Buneary, MSGBOX_NPC
+	end
+
 TeamGalacticEternaBuilding_4F_EventScript_Rickshaw::
-	msgbox TeamGalacticEternaBuilding_4F_Text_RickshawChat, MSGBOX_NPC
+	msgbox TeamGalacticEternaBuilding_4F_Text_RickshawHeld, MSGBOX_NPC
+	end
+
+TeamGalacticEternaBuilding_4F_EventScript_Sign::
+	msgbox TeamGalacticEternaBuilding_4F_Text_Sign, MSGBOX_SIGN
 	end
 
 TeamGalacticEternaBuilding_4F_Text_JupiterIntro:
-	.string "Eh? Did you want something?\p"
-	.string "How silly of me to even ask.\n"
-	.string "You want to free the POKéMON.\p"
-	.string "Fine!\n"
-	.string "I, JUPITER, will deal with you.$"
+	.string "JUPITER: You climbed all this way\n"
+	.string "for a shopkeeper and a pair of pets?\p"
+	.string "Our interest is the statue, not this\n"
+	.string "town. Still, I won't let a child undo\l"
+	.string "a commander's work.$"
 
 TeamGalacticEternaBuilding_4F_Text_JupiterDefeat:
-	.string "Losing to some child...\n"
-	.string "Being careless cost me too much.$"
+	.string "Hmph. A lucky garden tour.$"
 
-TeamGalacticEternaBuilding_4F_Text_JupiterAfter:
-	.string "Well, aren't you tough...?\p"
-	.string "It's OK, though. Our official POKéMON-\n"
-	.string "statue investigation is finished.\p"
-	.string "We're withdrawing from Eterna for now.\n"
-	.string "Remember the name Team Galactic!$"
+TeamGalacticEternaBuilding_4F_Text_JupiterLeaves:
+	.string "Enjoy your little rescue.\n"
+	.string "The statue's secret isn't going\l"
+	.string "anywhere, and neither are we.\p"
+	.string "We'll meet when the timing is mine.$"
 
-TeamGalacticEternaBuilding_4F_Text_Rickshaw:
-	.string "I got my CLEFAIRY back, and it's all\n"
-	.string "thanks to you!\p"
-	.string "Please visit my Cycle Shop.\n"
-	.string "I insist on thanking you properly!$"
+TeamGalacticEternaBuilding_4F_Text_RickshawThanks:
+	.string "I thought I'd rust in this office!\n"
+	.string "I'm RAD RICKSHAW. Come by the Cycle\l"
+	.string "Shop later-I owe you a proper gift.$"
 
-TeamGalacticEternaBuilding_4F_Text_RickshawChat:
-	.string "RICKSHAW: Galactic's gone. Eterna can\n"
-	.string "breathe again.$"
+TeamGalacticEternaBuilding_4F_Text_Empty:
+	.string "Only quiet desks remain.$"
+
+TeamGalacticEternaBuilding_4F_Text_Clefairy:
+	.string "CLEFAIRY: Pii…$"
+
+TeamGalacticEternaBuilding_4F_Text_Buneary:
+	.string "The rabbit POKéMON looks tense,\n"
+	.string "but it doesn't run.$"
+
+TeamGalacticEternaBuilding_4F_Text_RickshawHeld:
+	.string "They grabbed me on my lunch walk.\n"
+	.string "If you can get us out, my shop is\l"
+	.string "yours to visit.$"
+
+TeamGalacticEternaBuilding_4F_Text_Sign:
+	.string "A commander's desk, still cluttered\n"
+	.string "with photos of the garden statue.$"

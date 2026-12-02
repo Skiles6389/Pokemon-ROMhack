@@ -44,13 +44,14 @@ Route206_CyclingRoadNorthGate_Movement_PushWest:
 	step_end
 
 Route206_CyclingRoadNorthGate_Text_Clerk:
-	.string "On CYCLING ROAD, you can go all out\n"
-	.string "and cycle as fast as you'd like.\pIt feels great to go that fast, but try\p"
-	.string "not to crash into anyone!$"
+	.string "Cycling Road is a long yellow drop.\n"
+	.string "Stay on the bike and watch the rails.$"
+
 Route206_CyclingRoadNorthGate_Text_NoBike:
-	.string "Sorry, you can't walk on CYCLING\n"
-	.string "ROAD. It's too dangerous.\pPlease come back with a BIKE.\p"
-	.string "There's a Cycle Shop in Eterna City!$"
+	.string "Sorry-foot traffic isn't allowed on\n"
+	.string "that slope. Come back with a BIKE.\p"
+	.string "The Cycle Shop in Eterna can help.$"
+
 Route206_CyclingRoadNorthGate_Text_GetOnBike:
-	.string "Please get on your BIKE before\n"
-	.string "entering CYCLING ROAD!$"
+	.string "Please hop on your BIKE before you\n"
+	.string "roll onto Cycling Road.$"
