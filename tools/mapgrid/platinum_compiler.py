@@ -162,7 +162,7 @@ def stretch_facade(kind: str, w: int, h: int, doors: list[int]) -> list[list[int
                 [0x010] + [0x011] * (w - 2) + [0x012]]
         wall = [0x018] + [(0x00B if i % 2 == 0 else 0x019) for i in range(w - 2)] + [0x01A]
         base = [0x020] + [0x013] * (w - 2) + [0x022]
-        door_top, door = 0x019, 0x021
+        door_top, door = 0x019, 0x0A7  # MB_NON_ANIMATED_DOOR; 0x021 is MB_ANIMATED_DOOR and hangs with Fortree
     elif kind in ("wood", "wood_civic"):
         # Fallarbor two-storey wooden house, stretched. Door is 0x2A5 (light-roof);
         # 0x2A6 is the vanilla window-on-foundation tile used beside that door.
