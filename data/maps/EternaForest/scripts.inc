@@ -99,6 +99,7 @@ EternaForest_EventScript_CherylLeaveTrigger::
 	msgbox EternaForest_Text_CherylFarewell, MSGBOX_DEFAULT
 	closemessage
 	destroyfollowernpc
+	removeobject LOCALID_ETERNA_FOREST_CHERYL
 	playse SE_EXIT
 	waitse
 	setvar VAR_ETERNA_FOREST_CHERYL_STATE, 2

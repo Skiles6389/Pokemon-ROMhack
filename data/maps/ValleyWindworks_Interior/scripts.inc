@@ -110,6 +110,10 @@ ValleyWindworks_Interior_EventScript_MarsBattle::
 	msgbox ValleyWindworks_Interior_Text_MarsSnaps, MSGBOX_DEFAULT
 	msgbox ValleyWindworks_Interior_Text_CharonLeaves, MSGBOX_DEFAULT
 	closemessage
+	applymovement LOCALID_WINDWORKS_GRUNT2, ValleyWindworks_Interior_Movement_Grunt2Leave
+	applymovement LOCALID_WINDWORKS_GRUNT3, ValleyWindworks_Interior_Movement_Grunt3Leave
+	applymovement LOCALID_WINDWORKS_GRUNT4, ValleyWindworks_Interior_Movement_Grunt4Leave
+	waitmovement 0
 	fadescreen FADE_TO_BLACK
 	playse SE_EXIT
 	removeobject LOCALID_WINDWORKS_MARS
@@ -141,6 +145,21 @@ ValleyWindworks_Interior_EventScript_MarsBattle::
 ValleyWindworks_Interior_Movement_DaughterRun:
 	walk_up
 	face_up
+	step_end
+
+ValleyWindworks_Interior_Movement_Grunt2Leave:
+	walk_down
+	walk_down
+	step_end
+
+ValleyWindworks_Interior_Movement_Grunt3Leave:
+	walk_down
+	walk_down
+	step_end
+
+ValleyWindworks_Interior_Movement_Grunt4Leave:
+	walk_down
+	walk_down
 	step_end
 
 ValleyWindworks_Interior_EventScript_Charon::
