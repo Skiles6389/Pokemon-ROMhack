@@ -239,6 +239,69 @@
       "elevation": 0,
       "dest_map": "MAP_HEARTHOME_CITY_AMITY_SQUARE_EAST_GATE",
       "dest_warp_id": "3"
+    },
+    {
+      "x": 17,
+      "y": 17,
+      "elevation": 0,
+      "dest_map": "MAP_AMITY_SQUARE",
+      "dest_warp_id": "5"
+    },
+    {
+      "x": 35,
+      "y": 16,
+      "elevation": 0,
+      "dest_map": "MAP_AMITY_SQUARE",
+      "dest_warp_id": "6"
+    },
+    {
+      "x": 52,
+      "y": 26,
+      "elevation": 0,
+      "dest_map": "MAP_AMITY_SQUARE",
+      "dest_warp_id": "7"
+    },
+    {
+      "x": 47,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_AMITY_SQUARE",
+      "dest_warp_id": "8"
+    },
+    {
+      "x": 15,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_AMITY_SQUARE",
+      "dest_warp_id": "9"
+    },
+    {
+      "x": 33,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_AMITY_SQUARE",
+      "dest_warp_id": "10"
+    },
+    {
+      "x": 26,
+      "y": 10,
+      "elevation": 0,
+      "dest_map": "MAP_AMITY_SQUARE",
+      "dest_warp_id": "11"
+    },
+    {
+      "x": 41,
+      "y": 17,
+      "elevation": 0,
+      "dest_map": "MAP_AMITY_SQUARE",
+      "dest_warp_id": "12"
+    },
+    {
+      "x": 47,
+      "y": 35,
+      "elevation": 0,
+      "dest_map": "MAP_AMITY_SQUARE",
+      "dest_warp_id": "4"
     }
   ],
   "bg_events": [],
