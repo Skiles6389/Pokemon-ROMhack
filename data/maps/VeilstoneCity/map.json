@@ -289,9 +289,9 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_POTION",
+      "trainer_sight_or_berry_tree_id": "ITEM_FULL_INCENSE",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_ITEM_VEILSTONECITY_V06_0"
+      "flag": "FLAG_ITEM_VEILSTONE_FULL_INCENSE"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
@@ -302,9 +302,9 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_POTION",
+      "trainer_sight_or_berry_tree_id": "ITEM_RARE_CANDY",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_ITEM_VEILSTONECITY_V06_1"
+      "flag": "FLAG_ITEM_VEILSTONE_RARE_CANDY"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
@@ -315,9 +315,9 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_POTION",
+      "trainer_sight_or_berry_tree_id": "ITEM_STAR_PIECE",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_ITEM_VEILSTONECITY_V06_2"
+      "flag": "FLAG_ITEM_VEILSTONE_STAR_PIECE"
     }
   ],
   "warp_events": [
@@ -414,14 +414,14 @@
     },
     {
       "x": 46,
-      "y": 62,
+      "y": 61,
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_ROUTE214_GATE",
       "dest_warp_id": "0"
     },
     {
       "x": 47,
-      "y": 62,
+      "y": 61,
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_ROUTE214_GATE",
       "dest_warp_id": "1"
@@ -435,6 +435,13 @@
     },
     {
       "x": 48,
+      "y": 13,
+      "elevation": 0,
+      "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_1F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 45,
       "y": 13,
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_1F",
@@ -787,6 +794,62 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VeilstoneCity_EventScript_CraterSign"
+    },
+    {
+      "type": "hidden_item",
+      "x": 16,
+      "y": 16,
+      "elevation": 3,
+      "item": "ITEM_CALCIUM",
+      "flag": "FLAG_HIDDEN_ITEM_VEILSTONE_CALCIUM"
+    },
+    {
+      "type": "hidden_item",
+      "x": 23,
+      "y": 23,
+      "elevation": 3,
+      "item": "ITEM_PP_UP",
+      "flag": "FLAG_HIDDEN_ITEM_VEILSTONE_PP_UP"
+    },
+    {
+      "type": "hidden_item",
+      "x": 60,
+      "y": 54,
+      "elevation": 3,
+      "item": "ITEM_STAR_PIECE",
+      "flag": "FLAG_HIDDEN_ITEM_VEILSTONE_STAR_PIECE"
+    },
+    {
+      "type": "sign",
+      "x": 57,
+      "y": 40,
+      "elevation": 3,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "VeilstoneCity_EventScript_MeteoriteWest"
+    },
+    {
+      "type": "sign",
+      "x": 59,
+      "y": 46,
+      "elevation": 3,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "VeilstoneCity_EventScript_MeteoriteMid"
+    },
+    {
+      "type": "sign",
+      "x": 60,
+      "y": 52,
+      "elevation": 3,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "VeilstoneCity_EventScript_MeteoriteEast"
+    },
+    {
+      "type": "sign",
+      "x": 58,
+      "y": 53,
+      "elevation": 3,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "VeilstoneCity_EventScript_MeteoritePit"
     }
   ]
 }

@@ -250,8 +250,8 @@ VeilstoneCity_Text_CounterpartThanks:
 	.string "left a lot behind in a hurry!$"
 
 VeilstoneCity_Text_NeedTwoMons:
-	.string "You need at least two POKéMON able\n"
-	.string "to battle to take on both grunts.$"
+	.string "Bring a pair of healthy partners.\n"
+	.string "One fighter isn't enough for both of them.$"
 
 VeilstoneCity_Text_WarehouseGrunt:
 	.string "Move along. This warehouse is off\n"
@@ -317,11 +317,9 @@ VeilstoneCity_EventScript_Woman::
 	end
 
 VeilstoneCity_Text_Woman:
-	.string "Veilstone is the city of stone.\n"
-	.string "Even the streets feel sturdy!\p"
-	.string "The quarry winds down to the sea\n"
-	.string "from here.$"
-
+	.string "This town was cut from the hillside.\n"
+	.string "Walk these streets and you can still\l"
+	.string "feel the quarry under your shoes.$"
 VeilstoneCity_EventScript_Man::
 	msgbox VeilstoneCity_Text_Man, MSGBOX_NPC
 	end
@@ -373,18 +371,16 @@ VeilstoneCity_EventScript_GymSign::
 	end
 
 VeilstoneCity_Text_GymSign:
-	.string "VEILSTONE CITY POKéMON GYM\n"
-	.string "LEADER: MAYLENE\l"
-	.string "The Iron-Willed Bruiser!$"
-
+	.string "VEILSTONE GYM\n"
+	.string "Leader Maylene welcomes challengers.\l"
+	.string "Her fists never back down.$"
 VeilstoneCity_EventScript_CitySign::
 	msgbox VeilstoneCity_Text_CitySign, MSGBOX_SIGN
 	end
 
 VeilstoneCity_Text_CitySign:
 	.string "VEILSTONE CITY\n"
-	.string "A city carved from stone$"
-
+	.string "Built where the mountains open$"
 VeilstoneCity_EventScript_DeptStoreSign::
 	msgbox VeilstoneCity_Text_DeptStoreSign, MSGBOX_SIGN
 	end
@@ -490,3 +486,35 @@ VeilstoneCity_EventScript_PlatNpc10_Text:
 	.string "These roads keep surprising me.\n"
 	.string "Every corner hides another path.$"
 
+
+VeilstoneCity_EventScript_MeteoriteWest::
+	msgbox VeilstoneCity_Text_MeteoriteWest, MSGBOX_SIGN
+	end
+
+VeilstoneCity_Text_MeteoriteWest:
+	.string "A pitted stone sits half-buried\n"
+	.string "in the packed dirt.$"
+
+VeilstoneCity_EventScript_MeteoriteMid::
+	msgbox VeilstoneCity_Text_MeteoriteMid, MSGBOX_SIGN
+	end
+
+VeilstoneCity_Text_MeteoriteMid:
+	.string "Tiny holes cover this dark rock.\n"
+	.string "It looks older than the city.$"
+
+VeilstoneCity_EventScript_MeteoriteEast::
+	msgbox VeilstoneCity_Text_MeteoriteEast, MSGBOX_SIGN
+	end
+
+VeilstoneCity_Text_MeteoriteEast:
+	.string "The stone is cool and heavy.\n"
+	.string "Dust clings to every groove.$"
+
+VeilstoneCity_EventScript_MeteoritePit::
+	msgbox VeilstoneCity_Text_MeteoritePit, MSGBOX_SIGN
+	end
+
+VeilstoneCity_Text_MeteoritePit:
+	.string "This crater swallows the path.\n"
+	.string "A scorched chunk rests at its center.$"

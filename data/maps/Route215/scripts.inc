@@ -63,8 +63,8 @@ Route215_EventScript_PaybackAfter::
 	release
 	end
 
-Route215_EventScript_ItemEther::
-	finditem ITEM_ETHER
+Route215_EventScript_ItemMaxEther::
+	finditem ITEM_MAX_ETHER
 	end
 
 Route215_EventScript_ItemHyperPotion::
@@ -261,4 +261,13 @@ Route215_EventScript_AceMaya_Defeat:
 Route215_EventScript_AceMaya_After:
 	.string "Keep moving. Every route has a\n"
 	.string "lesson if you look for it.$"
+
+Route215_EventScript_TrainerTips::
+	msgbox Route215_Text_TrainerTips, MSGBOX_SIGN
+	end
+
+Route215_Text_TrainerTips:
+	.string "TIPS\n"
+	.string "A soaked trail favors Water-type\n"
+	.string "moves. Keep a backup partner handy.$"
 
