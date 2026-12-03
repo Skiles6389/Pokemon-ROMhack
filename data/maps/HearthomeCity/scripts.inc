@@ -44,6 +44,7 @@ HearthomeCity_EventScript_BattleTurtwig::
 	end
 
 HearthomeCity_EventScript_AfterBarry::
+	fadescreen FADE_FROM_BLACK
 	msgbox HearthomeCity_Text_BarryAfter, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_HEARTHOME_BARRY, HearthomeCity_Movement_BarryLeave
