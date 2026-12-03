@@ -113,156 +113,141 @@ CanalaveCity_Text_Rowan:
 	.string "I'll return to the lab for now.$"
 
 CanalaveCity_EventScript_PlatNpc0::
-	msgbox CanalaveCity_EventScript_PlatNpc0_Text, MSGBOX_NPC
+	msgbox CanalaveCity_Text_PlatNpc0, MSGBOX_NPC
 	end
 
-CanalaveCity_EventScript_PlatNpc0_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
+CanalaveCity_Text_PlatNpc0:
+	.string "Steel towns run on schedules and gossip.\n"
+	.string "I keep a notebook for both.$"
 
 CanalaveCity_EventScript_PlatNpc1::
-	msgbox CanalaveCity_EventScript_PlatNpc1_Text, MSGBOX_NPC
+	msgbox CanalaveCity_Text_PlatNpc1, MSGBOX_NPC
 	end
 
-CanalaveCity_EventScript_PlatNpc1_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
+CanalaveCity_Text_PlatNpc1:
+	.string "The library stairs wear down faster than\n"
+	.string "the docks. Proof that words outlast ore.$"
 
 CanalaveCity_EventScript_PlatNpc2::
-	msgbox CanalaveCity_EventScript_PlatNpc2_Text, MSGBOX_NPC
+	msgbox CanalaveCity_Text_PlatNpc2, MSGBOX_NPC
 	end
 
-CanalaveCity_EventScript_PlatNpc2_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
+CanalaveCity_Text_PlatNpc2:
+	.string "If the drawbridge sticks, we walk the\n"
+	.string "long way and complain the whole time.$"
 
 CanalaveCity_EventScript_PlatNpc3::
-	msgbox CanalaveCity_EventScript_PlatNpc3_Text, MSGBOX_NPC
+	msgbox CanalaveCity_Text_PlatNpc3, MSGBOX_NPC
 	end
 
-CanalaveCity_EventScript_PlatNpc3_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
-
-CanalaveCity_EventScript_PlatNpc4::
-	msgbox CanalaveCity_EventScript_PlatNpc4_Text, MSGBOX_NPC
-	end
-
-CanalaveCity_EventScript_PlatNpc4_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
-
-CanalaveCity_EventScript_PlatNpc5::
-	msgbox CanalaveCity_EventScript_PlatNpc5_Text, MSGBOX_NPC
-	end
-
-CanalaveCity_EventScript_PlatNpc5_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
-
-CanalaveCity_EventScript_PlatNpc6::
-	msgbox CanalaveCity_EventScript_PlatNpc6_Text, MSGBOX_NPC
-	end
-
-CanalaveCity_EventScript_PlatNpc6_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
-
-CanalaveCity_EventScript_PlatNpc7::
-	msgbox CanalaveCity_EventScript_PlatNpc7_Text, MSGBOX_NPC
-	end
-
-CanalaveCity_EventScript_PlatNpc7_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
-
-CanalaveCity_EventScript_PlatNpc8::
-	msgbox CanalaveCity_EventScript_PlatNpc8_Text, MSGBOX_NPC
-	end
-
-CanalaveCity_EventScript_PlatNpc8_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
+CanalaveCity_Text_PlatNpc3:
+	.string "My boy ran off to the Gym again.\n"
+	.string "Byron will send him home hungrier.$"
 
 CanalaveCity_EventScript_PlatNpc9::
-	msgbox CanalaveCity_EventScript_PlatNpc9_Text, MSGBOX_NPC
+	msgbox CanalaveCity_Text_PlatNpc9, MSGBOX_NPC
 	end
 
-CanalaveCity_EventScript_PlatNpc9_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
+CanalaveCity_Text_PlatNpc9:
+	.string "I tried to count every plank on the pier.\n"
+	.string "Lost track around the second gull.$"
 
 CanalaveCity_EventScript_PlatNpc10::
-	msgbox CanalaveCity_EventScript_PlatNpc10_Text, MSGBOX_NPC
+	msgbox CanalaveCity_Text_PlatNpc10, MSGBOX_NPC
 	end
 
-CanalaveCity_EventScript_PlatNpc10_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
-
-CanalaveCity_EventScript_PlatNpc11::
-	msgbox CanalaveCity_EventScript_PlatNpc11_Text, MSGBOX_NPC
-	end
-
-CanalaveCity_EventScript_PlatNpc11_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
-
-CanalaveCity_EventScript_PlatNpc12::
-	msgbox CanalaveCity_EventScript_PlatNpc12_Text, MSGBOX_NPC
-	end
-
-CanalaveCity_EventScript_PlatNpc12_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
-
-CanalaveCity_EventScript_PlatNpc13::
-	msgbox CanalaveCity_EventScript_PlatNpc13_Text, MSGBOX_NPC
-	end
-
-CanalaveCity_EventScript_PlatNpc13_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
+CanalaveCity_Text_PlatNpc10:
+	.string "Cargo comes in dented, stories come in\n"
+	.string "worse. That's a harbor for you.$"
 
 CanalaveCity_EventScript_PlatNpc14::
-	msgbox CanalaveCity_EventScript_PlatNpc14_Text, MSGBOX_NPC
+	msgbox CanalaveCity_Text_PlatNpc14, MSGBOX_NPC
 	end
 
-CanalaveCity_EventScript_PlatNpc14_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
+CanalaveCity_Text_PlatNpc14:
+	.string "Keep clear of the canal edge after rain.\n"
+	.string "The stones get slick as a wet deck.$"
 
 CanalaveCity_EventScript_PlatNpc15::
-	msgbox CanalaveCity_EventScript_PlatNpc15_Text, MSGBOX_NPC
+	msgbox CanalaveCity_Text_PlatNpc15, MSGBOX_NPC
 	end
 
-CanalaveCity_EventScript_PlatNpc15_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
+CanalaveCity_Text_PlatNpc15:
+	.string "I dropped a pebble in the south water\n"
+	.string "and waited for a splash. Still waiting.$"
 
 CanalaveCity_EventScript_PlatNpc16::
-	msgbox CanalaveCity_EventScript_PlatNpc16_Text, MSGBOX_NPC
+	msgbox CanalaveCity_Text_PlatNpc16, MSGBOX_NPC
 	end
 
-CanalaveCity_EventScript_PlatNpc16_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
-
-CanalaveCity_EventScript_PlatNpc17::
-	msgbox CanalaveCity_EventScript_PlatNpc17_Text, MSGBOX_NPC
-	end
-
-CanalaveCity_EventScript_PlatNpc17_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
+CanalaveCity_Text_PlatNpc16:
+	.string "Iron Island is a short hop and a long\n"
+	.string "climb. Pack a lunch either way.$"
 
 CanalaveCity_EventScript_PlatNpc18::
-	msgbox CanalaveCity_EventScript_PlatNpc18_Text, MSGBOX_NPC
+	msgbox CanalaveCity_Text_PlatNpc18, MSGBOX_NPC
 	end
 
-CanalaveCity_EventScript_PlatNpc18_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
+CanalaveCity_Text_PlatNpc18:
+	.string "Rowan filled half a table with notes.\n"
+	.string "I only understood the doodles.$"
+
+CanalaveCity_EventScript_InnSign::
+	msgbox CanalaveCity_Text_InnSign, MSGBOX_SIGN
+	end
+
+CanalaveCity_Text_InnSign:
+	.string "CANALAVE INN\n"
+	.string "Beds for tired crews$"
+
+CanalaveCity_EventScript_HarborSign::
+	msgbox CanalaveCity_Text_HarborSign, MSGBOX_SIGN
+	end
+
+CanalaveCity_Text_HarborSign:
+	.string "Harbor office\n"
+	.string "Ferries leave from the south pier$"
+
+CanalaveCity_EventScript_LibrarySign::
+	msgbox CanalaveCity_Text_LibrarySign, MSGBOX_SIGN
+	end
+
+CanalaveCity_Text_LibrarySign:
+	.string "CANALAVE LIBRARY\n"
+	.string "Quiet floors, tall shelves$"
+
+CanalaveCity_EventScript_GymSign::
+	msgbox CanalaveCity_Text_GymSign, MSGBOX_SIGN
+	end
+
+CanalaveCity_Text_GymSign:
+	.string "CANALAVE GYM\n"
+	.string "Leader: BYRON\l"
+	.string "The man of steel$"
+
+CanalaveCity_Text_HouseSign:
+	.string "A Canalave home\n"
+	.string "Boots off at the door, please$"
+
+CanalaveCity_EventScript_HouseSign::
+	msgbox CanalaveCity_Text_HouseSign, MSGBOX_SIGN
+	end
+
+CanalaveCity_EventScript_DockSign::
+	msgbox CanalaveCity_Text_DockSign, MSGBOX_SIGN
+	end
+
+CanalaveCity_Text_DockSign:
+	.string "South pier\n"
+	.string "Watch your step around the moorings$"
+
+CanalaveCity_EventScript_CitySign::
+	msgbox CanalaveCity_Text_CitySign, MSGBOX_SIGN
+	end
+
+CanalaveCity_Text_CitySign:
+	.string "CANALAVE CITY\n"
+	.string "Where iron meets the sea$"
 
 CanalaveCity_EventScript_FerrySailor::
 	lock
@@ -285,4 +270,3 @@ CanalaveCity_Text_FerryOffer:
 
 CanalaveCity_Text_FerryNo:
 	.string "Come back when the ore calls.$"
-

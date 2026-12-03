@@ -1,21 +1,13 @@
 IronIsland_MapScripts::
 	.byte 0
 
-IronIsland_EventScript_PlatNpc0::
-	msgbox IronIsland_EventScript_PlatNpc0_Text, MSGBOX_NPC
+IronIsland_EventScript_Dockhand::
+	msgbox IronIsland_Text_Dockhand, MSGBOX_NPC
 	end
 
-IronIsland_EventScript_PlatNpc0_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
-
-IronIsland_EventScript_PlatNpc1::
-	msgbox IronIsland_EventScript_PlatNpc1_Text, MSGBOX_NPC
-	end
-
-IronIsland_EventScript_PlatNpc1_Text:
-	.string "Ships, steel, and stories pile up\n"
-	.string "along this western shore.$"
+IronIsland_Text_Dockhand:
+	.string "The shafts go deeper than the charts\n"
+	.string "admit. Take a partner if you can.$"
 
 IronIsland_EventScript_ReturnFerry::
 	lock
@@ -37,4 +29,3 @@ IronIsland_Text_ReturnFerry:
 
 IronIsland_Text_Stay:
 	.string "Watch your step in the shafts.$"
-
