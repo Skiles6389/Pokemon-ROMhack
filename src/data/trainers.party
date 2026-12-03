@@ -18277,9 +18277,9 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_ACE_TRAINER_ALYSSA ===
 Name: Alyssa
 Class: Cooltrainer
-Pic: Cooltrainer M
-Gender: Male
-Music: Male
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
 Double Battle: No
 AI: Check Bad Move
 
@@ -18352,8 +18352,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DRAGON_TAMER_PATRICK ===
 Name: Patrick
-Class: Youngster
-Pic: Youngster
+Class: Dragon Tamer
+Pic: Dragon Tamer
 Gender: Male
 Music: Male
 Double Battle: No
@@ -18371,10 +18371,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_BRIANNA ===
 Name: Brianna
-Class: Youngster
-Pic: Youngster
-Gender: Male
-Music: Male
+Class: Bird Keeper
+Pic: Bird Keeper
+Gender: Female
+Music: Female
 Double Battle: No
 AI: Check Bad Move
 
@@ -18390,11 +18390,11 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DOUBLE_TEAM_ZAC_AND_JEN ===
 Name: Jen
-Class: Youngster
-Pic: Youngster
-Gender: Male
-Music: Male
-Double Battle: No
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Female
+Double Battle: Yes
 AI: Check Bad Move
 
 Starly
@@ -18409,8 +18409,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_VETERAN_BRIAN ===
 Name: Brian
-Class: Youngster
-Pic: Youngster
+Class: Expert
+Pic: Expert M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -18575,10 +18575,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BIRD_KEEPER_KATHERINE ===
 Name: Katherine
-Class: Youngster
-Pic: Youngster
-Gender: Male
-Music: Male
+Class: Bird Keeper
+Pic: Bird Keeper
+Gender: Female
+Music: Female
 Double Battle: No
 AI: Basic Trainer
 
@@ -18613,8 +18613,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BLACK_BELT_SEAN ===
 Name: Sean
-Class: Hiker
-Pic: Hiker
+Class: Black Belt
+Pic: Black Belt
 Gender: Male
 Music: Male
 Double Battle: No
@@ -18632,8 +18632,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RUIN_MANIAC_HARRY ===
 Name: Harry
-Class: Youngster
-Pic: Youngster
+Class: Ruin Maniac
+Pic: Ruin Maniac
 Gender: Male
 Music: Male
 Double Battle: No

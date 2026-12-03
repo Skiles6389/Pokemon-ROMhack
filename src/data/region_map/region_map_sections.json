@@ -1792,6 +1792,14 @@
       "name": "ROUTE 210"
     },
     {
+      "id": "MAPSEC_CELESTIC_TOWN",
+      "name": "CELESTIC TOWN",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
       "id": "MAPSEC_ROUTE_215",
       "name": "ROUTE 215"
     },

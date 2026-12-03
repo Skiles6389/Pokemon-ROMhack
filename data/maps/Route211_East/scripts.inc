@@ -2,210 +2,90 @@ Route211_East_MapScripts::
 	.byte 0
 
 Route211_East_EventScript_BirdKeeperKatherine_0::
-	trainerbattle_single TRAINER_BIRD_KEEPER_KATHERINE, Route211_East_EventScript_BirdKeeperKatherine_0_Intro, Route211_East_EventScript_BirdKeeperKatherine_0_Defeat
-	msgbox Route211_East_EventScript_BirdKeeperKatherine_0_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_BIRD_KEEPER_KATHERINE, Route211_East_Text_KatherineIntro, Route211_East_Text_KatherineDefeat
+	msgbox Route211_East_Text_KatherineAfter, MSGBOX_AUTOCLOSE
 	end
-
-Route211_East_EventScript_BirdKeeperKatherine_0_Intro:
-	.string "Cold enough to freeze a battle!\n"
-	.string "Warm up against me!$"
-
-Route211_East_EventScript_BirdKeeperKatherine_0_Defeat:
-	.string "Chilled out.$"
-
-Route211_East_EventScript_BirdKeeperKatherine_0_After:
-	.string "Snowpoint is farther north.\n"
-	.string "The path gets steeper ahead.$"
 
 Route211_East_EventScript_NinjaBoyNick_1::
-	trainerbattle_single TRAINER_NINJA_BOY_NICK, Route211_East_EventScript_NinjaBoyNick_1_Intro, Route211_East_EventScript_NinjaBoyNick_1_Defeat
-	msgbox Route211_East_EventScript_NinjaBoyNick_1_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_NINJA_BOY_NICK, Route211_East_Text_NickIntro, Route211_East_Text_NickDefeat
+	msgbox Route211_East_Text_NickAfter, MSGBOX_AUTOCLOSE
 	end
-
-Route211_East_EventScript_NinjaBoyNick_1_Intro:
-	.string "Cold enough to freeze a battle!\n"
-	.string "Warm up against me!$"
-
-Route211_East_EventScript_NinjaBoyNick_1_Defeat:
-	.string "Chilled out.$"
-
-Route211_East_EventScript_NinjaBoyNick_1_After:
-	.string "Snowpoint is farther north.\n"
-	.string "The path gets steeper ahead.$"
 
 Route211_East_EventScript_BlackBeltSean_2::
-	trainerbattle_single TRAINER_BLACK_BELT_SEAN, Route211_East_EventScript_BlackBeltSean_2_Intro, Route211_East_EventScript_BlackBeltSean_2_Defeat
-	msgbox Route211_East_EventScript_BlackBeltSean_2_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_BLACK_BELT_SEAN, Route211_East_Text_SeanIntro, Route211_East_Text_SeanDefeat
+	msgbox Route211_East_Text_SeanAfter, MSGBOX_AUTOCLOSE
 	end
-
-Route211_East_EventScript_BlackBeltSean_2_Intro:
-	.string "Cold enough to freeze a battle!\n"
-	.string "Warm up against me!$"
-
-Route211_East_EventScript_BlackBeltSean_2_Defeat:
-	.string "Chilled out.$"
-
-Route211_East_EventScript_BlackBeltSean_2_After:
-	.string "Snowpoint is farther north.\n"
-	.string "The path gets steeper ahead.$"
-
-Route211_East_EventScript_PlatNpc3::
-	msgbox Route211_East_EventScript_PlatNpc3_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc3_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc4::
-	msgbox Route211_East_EventScript_PlatNpc4_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc4_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc5::
-	msgbox Route211_East_EventScript_PlatNpc5_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc5_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc6::
-	msgbox Route211_East_EventScript_PlatNpc6_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc6_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc7::
-	msgbox Route211_East_EventScript_PlatNpc7_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc7_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc8::
-	msgbox Route211_East_EventScript_PlatNpc8_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc8_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc9::
-	msgbox Route211_East_EventScript_PlatNpc9_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc9_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc10::
-	msgbox Route211_East_EventScript_PlatNpc10_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc10_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc11::
-	msgbox Route211_East_EventScript_PlatNpc11_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc11_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc12::
-	msgbox Route211_East_EventScript_PlatNpc12_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc12_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc13::
-	msgbox Route211_East_EventScript_PlatNpc13_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc13_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc14::
-	msgbox Route211_East_EventScript_PlatNpc14_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc14_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc15::
-	msgbox Route211_East_EventScript_PlatNpc15_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc15_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc16::
-	msgbox Route211_East_EventScript_PlatNpc16_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc16_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc17::
-	msgbox Route211_East_EventScript_PlatNpc17_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc17_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc18::
-	msgbox Route211_East_EventScript_PlatNpc18_Text, MSGBOX_NPC
-	end
-
-Route211_East_EventScript_PlatNpc18_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
 
 Route211_East_EventScript_RuinManiacHarry_19::
-	trainerbattle_single TRAINER_RUIN_MANIAC_HARRY, Route211_East_EventScript_RuinManiacHarry_19_Intro, Route211_East_EventScript_RuinManiacHarry_19_Defeat
-	msgbox Route211_East_EventScript_RuinManiacHarry_19_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_RUIN_MANIAC_HARRY, Route211_East_Text_HarryIntro, Route211_East_Text_HarryDefeat
+	msgbox Route211_East_Text_HarryAfter, MSGBOX_AUTOCLOSE
 	end
 
-Route211_East_EventScript_RuinManiacHarry_19_Intro:
-	.string "Cold enough to freeze a battle!\n"
-	.string "Warm up against me!$"
-
-Route211_East_EventScript_RuinManiacHarry_19_Defeat:
-	.string "Chilled out.$"
-
-Route211_East_EventScript_RuinManiacHarry_19_After:
-	.string "Snowpoint is farther north.\n"
-	.string "The path gets steeper ahead.$"
-
-Route211_East_EventScript_PlatNpc20::
-	msgbox Route211_East_EventScript_PlatNpc20_Text, MSGBOX_NPC
+Route211_East_EventScript_TrainerTips::
+	msgbox Route211_East_Text_TrainerTips, MSGBOX_SIGN
 	end
 
-Route211_East_EventScript_PlatNpc20_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
-
-Route211_East_EventScript_PlatNpc21::
-	msgbox Route211_East_EventScript_PlatNpc21_Text, MSGBOX_NPC
+Route211_East_EventScript_CoronetSign::
+	msgbox Route211_East_Text_CoronetSign, MSGBOX_SIGN
 	end
 
-Route211_East_EventScript_PlatNpc21_Text:
-	.string "Snow piles higher every mile north.\n"
-	.string "Pack warm clothes and warmer POK-MON.$"
+Route211_East_EventScript_CelesticSign::
+	msgbox Route211_East_Text_CelesticSign, MSGBOX_SIGN
+	end
 
+Route211_East_Text_KatherineIntro:
+	.string "The mountain wind is perfect for a\n"
+	.string "quick aerial drill. Join in!$"
+
+Route211_East_Text_KatherineDefeat:
+	.string "Grounded. I'll give you that.$"
+
+Route211_East_Text_KatherineAfter:
+	.string "West of here the trail burrows into\n"
+	.string "Mt. Coronet. Pack a lunch.$"
+
+Route211_East_Text_NickIntro:
+	.string "I was going to drop from that ledge.\n"
+	.string "You spoiled the surprise.$"
+
+Route211_East_Text_NickDefeat:
+	.string "The surprise was yours.$"
+
+Route211_East_Text_NickAfter:
+	.string "Rocks on this slope break if you\n"
+	.string "know the right kind of punch.$"
+
+Route211_East_Text_SeanIntro:
+	.string "Grass up to the knees, then a test\n"
+	.string "of stance. Ready?$"
+
+Route211_East_Text_SeanDefeat:
+	.string "Your stance was lower than mine.$"
+
+Route211_East_Text_SeanAfter:
+	.string "I run laps around this tall grass\n"
+	.string "until my legs stop complaining.$"
+
+Route211_East_Text_HarryIntro:
+	.string "Celestic's shrine is only the start.\n"
+	.string "The mountain holds older masonry.$"
+
+Route211_East_Text_HarryDefeat:
+	.string "My notes did not cover you.$"
+
+Route211_East_Text_HarryAfter:
+	.string "If you can shove that boulder, a\n"
+	.string "shelf of relics opens above.$"
+
+Route211_East_Text_TrainerTips:
+	.string "TRAINER TIPS\n"
+	.string "Strength moves boulders. Rock Smash\l"
+	.string "clears cracked stones from a trail.$"
+
+Route211_East_Text_CoronetSign:
+	.string "MT. CORONET\n"
+	.string "East trail--watch your step.$"
+
+Route211_East_Text_CelesticSign:
+	.string "EAST: Celestic Town\n"
+	.string "WEST: Mt. Coronet$"
