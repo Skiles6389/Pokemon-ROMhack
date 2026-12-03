@@ -9737,7 +9737,7 @@
       "width": 64,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohCliffs",
       "border_filepath": "data/layouts/Route208/border.bin",
       "blockdata_filepath": "data/layouts/Route208/map.bin",
       "layout_version": "emerald"
@@ -11629,7 +11629,7 @@
       "width": 64,
       "height": 64,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohCliffs",
       "border_filepath": "data/layouts/AmitySquare/border.bin",
       "blockdata_filepath": "data/layouts/AmitySquare/map.bin",
       "layout_version": "emerald"
