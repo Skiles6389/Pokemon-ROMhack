@@ -40998,146 +40998,18 @@
           "map": "MAP_ROUTE209",
           "base_label": "gRoute209",
           "land_mons": {
-            "encounter_rate": 30,
+            "encounter_rate": 20,
             "mons": [
               {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_ROSELIA"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_BIBAREL"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_STARAVIA"
+                "min_level": 16,
+                "max_level": 16,
+                "species": "SPECIES_ZUBAT"
               },
               {
                 "min_level": 16,
                 "max_level": 16,
-                "species": "SPECIES_RALTS"
+                "species": "SPECIES_GASTLY"
               },
-              {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_CHANSEY"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_ROSELIA"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_BIBAREL"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_STARAVIA"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_RALTS"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_CHANSEY"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_ROSELIA"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_BIBAREL"
-              }
-            ]
-          }
-        },
-        {
-          "map": "MAP_ROUTE209",
-          "base_label": "gRoute209_Day",
-          "land_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_ROSELIA"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_BIBAREL"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_STARAVIA"
-              },
-              {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_RALTS"
-              },
-              {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_CHANSEY"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_ROSELIA"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_BIBAREL"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_STARAVIA"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_RALTS"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_CHANSEY"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_ROSELIA"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_BIBAREL"
-              }
-            ]
-          }
-        },
-        {
-          "map": "MAP_ROUTE209",
-          "base_label": "gRoute209_Night",
-          "land_mons": {
-            "encounter_rate": 30,
-            "mons": [
               {
                 "min_level": 17,
                 "max_level": 17,
@@ -41146,264 +41018,201 @@
               {
                 "min_level": 17,
                 "max_level": 17,
+                "species": "SPECIES_BIDOOF"
+              },
+              {
+                "min_level": 18,
+                "max_level": 18,
+                "species": "SPECIES_GASTLY"
+              },
+              {
+                "min_level": 18,
+                "max_level": 18,
+                "species": "SPECIES_STARAVIA"
+              },
+              {
+                "min_level": 19,
+                "max_level": 19,
                 "species": "SPECIES_BIBAREL"
               },
               {
                 "min_level": 18,
                 "max_level": 18,
+                "species": "SPECIES_ZUBAT"
+              },
+              {
+                "min_level": 19,
+                "max_level": 19,
+                "species": "SPECIES_GASTLY"
+              },
+              {
+                "min_level": 19,
+                "max_level": 19,
+                "species": "SPECIES_STARAVIA"
+              },
+              {
+                "min_level": 18,
+                "max_level": 18,
+                "species": "SPECIES_CHANSEY"
+              },
+              {
+                "min_level": 19,
+                "max_level": 19,
                 "species": "SPECIES_DUSKULL"
+              }
+            ]
+          },
+          "water_mons": {
+            "encounter_rate": 2,
+            "mons": [
+              {
+                "min_level": 20,
+                "max_level": 25,
+                "species": "SPECIES_PSYDUCK"
               },
               {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_RALTS"
+                "min_level": 20,
+                "max_level": 25,
+                "species": "SPECIES_PSYDUCK"
               },
               {
-                "min_level": 16,
-                "max_level": 16,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 25,
+                "max_level": 30,
+                "species": "SPECIES_PSYDUCK"
               },
               {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_ROSELIA"
+                "min_level": 25,
+                "max_level": 30,
+                "species": "SPECIES_GOLDUCK"
               },
               {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_BIBAREL"
+                "min_level": 30,
+                "max_level": 35,
+                "species": "SPECIES_GOLDUCK"
+              }
+            ]
+          },
+          "fishing_mons": {
+            "encounter_rate": 30,
+            "mons": [
+              {
+                "min_level": 5,
+                "max_level": 10,
+                "species": "SPECIES_MAGIKARP"
               },
               {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_STARAVIA"
+                "min_level": 5,
+                "max_level": 10,
+                "species": "SPECIES_MAGIKARP"
               },
               {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_RALTS"
+                "min_level": 10,
+                "max_level": 25,
+                "species": "SPECIES_MAGIKARP"
               },
               {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_CHANSEY"
+                "min_level": 10,
+                "max_level": 25,
+                "species": "SPECIES_BARBOACH"
               },
               {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_ROSELIA"
+                "min_level": 15,
+                "max_level": 25,
+                "species": "SPECIES_PSYDUCK"
               },
               {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_BIBAREL"
+                "min_level": 20,
+                "max_level": 30,
+                "species": "SPECIES_BARBOACH"
+              },
+              {
+                "min_level": 25,
+                "max_level": 35,
+                "species": "SPECIES_GYARADOS"
+              },
+              {
+                "min_level": 25,
+                "max_level": 35,
+                "species": "SPECIES_WHISCASH"
+              },
+              {
+                "min_level": 30,
+                "max_level": 40,
+                "species": "SPECIES_GYARADOS"
+              },
+              {
+                "min_level": 30,
+                "max_level": 40,
+                "species": "SPECIES_WHISCASH"
               }
             ]
           }
         },
         {
           "map": "MAP_ROUTE210_SOUTH",
-          "base_label": "gRoute210South",
+          "base_label": "gRoute210_South",
           "land_mons": {
-            "encounter_rate": 30,
+            "encounter_rate": 20,
             "mons": [
+              {
+                "min_level": 19,
+                "max_level": 19,
+                "species": "SPECIES_MACHOP"
+              },
               {
                 "min_level": 18,
                 "max_level": 18,
-                "species": "SPECIES_STARAVIA"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
                 "species": "SPECIES_GEODUDE"
               },
               {
                 "min_level": 19,
                 "max_level": 19,
-                "species": "SPECIES_SCYTHER"
+                "species": "SPECIES_PSYDUCK"
               },
               {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_PONYTA"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_ROSELIA"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_CHANSEY"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_MACHOP"
               },
               {
                 "min_level": 19,
                 "max_level": 19,
-                "species": "SPECIES_STARAVIA"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
                 "species": "SPECIES_GEODUDE"
               },
               {
                 "min_level": 20,
                 "max_level": 20,
-                "species": "SPECIES_SCYTHER"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_PONYTA"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_ROSELIA"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_CHANSEY"
-              }
-            ]
-          }
-        },
-        {
-          "map": "MAP_ROUTE210_SOUTH",
-          "base_label": "gRoute210South_Day",
-          "land_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_STARAVIA"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_GEODUDE"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_SCYTHER"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_PONYTA"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_ROSELIA"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_CHANSEY"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_STARAVIA"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_GEODUDE"
+                "species": "SPECIES_KRICKETUNE"
               },
               {
                 "min_level": 20,
                 "max_level": 20,
-                "species": "SPECIES_SCYTHER"
+                "species": "SPECIES_PSYDUCK"
               },
               {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_PONYTA"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_ROSELIA"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_CHANSEY"
-              }
-            ]
-          }
-        },
-        {
-          "map": "MAP_ROUTE210_SOUTH",
-          "base_label": "gRoute210South_Night",
-          "land_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_STARAVIA"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_ZUBAT"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_SCYTHER"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_PONYTA"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_ROSELIA"
-              },
-              {
-                "min_level": 17,
-                "max_level": 17,
-                "species": "SPECIES_DUSKULL"
-              },
-              {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_STARAVIA"
-              },
-              {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 21,
+                "max_level": 21,
+                "species": "SPECIES_MACHOP"
               },
               {
                 "min_level": 20,
                 "max_level": 20,
-                "species": "SPECIES_SCYTHER"
+                "species": "SPECIES_STARAVIA"
               },
               {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_PONYTA"
+                "min_level": 21,
+                "max_level": 21,
+                "species": "SPECIES_KRICKETUNE"
               },
               {
-                "min_level": 19,
-                "max_level": 19,
-                "species": "SPECIES_ROSELIA"
+                "min_level": 21,
+                "max_level": 21,
+                "species": "SPECIES_MACHOKE"
               },
               {
-                "min_level": 18,
-                "max_level": 18,
-                "species": "SPECIES_CHANSEY"
+                "min_level": 21,
+                "max_level": 21,
+                "species": "SPECIES_GRAVELER"
               }
             ]
           }
@@ -42784,6 +42593,75 @@
                 "min_level": 24,
                 "max_level": 24,
                 "species": "SPECIES_FLOATZEL"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_SOLACEON_RUINS_INTERIOR",
+          "base_label": "gSolaceonRuins_Interior",
+          "land_mons": {
+            "encounter_rate": 10,
+            "mons": [
+              {
+                "min_level": 22,
+                "max_level": 22,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 22,
+                "max_level": 22,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 23,
+                "max_level": 23,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 23,
+                "max_level": 23,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 24,
+                "max_level": 24,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 24,
+                "max_level": 24,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 22,
+                "max_level": 22,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 23,
+                "max_level": 23,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 24,
+                "max_level": 24,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 25,
+                "max_level": 25,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 22,
+                "max_level": 22,
+                "species": "SPECIES_UNOWN"
+              },
+              {
+                "min_level": 25,
+                "max_level": 25,
+                "species": "SPECIES_UNOWN"
               }
             ]
           }

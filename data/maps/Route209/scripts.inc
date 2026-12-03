@@ -269,3 +269,20 @@ Route209_EventScript_PokeKidDanielle_After:
 	.string "Keep moving. Every route has a\n"
 	.string "lesson if you look for it.$"
 
+
+Route209_EventScript_LostTowerSign::
+	msgbox Route209_Text_LostTowerSign, MSGBOX_SIGN
+	end
+
+Route209_EventScript_TrainerTips::
+	msgbox Route209_Text_TrainerTips, MSGBOX_SIGN
+	end
+
+Route209_Text_LostTowerSign:
+	.string "LOST TOWER\n"
+	.string "A quiet place to remember the fallen.$"
+
+Route209_Text_TrainerTips:
+	.string "TRAINER TIPS\p"
+	.string "Some items hide in the grass and along\n"
+	.string "the riverbank. Search every corner.$"
