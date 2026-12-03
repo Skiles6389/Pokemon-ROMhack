@@ -1,0 +1,87 @@
+# Amity Square — Platinum park layout, Emerald General + Petalburg.
+# Hedge walls are tree masses (no trimmed-hedge tileset). Ponds, paths, fences,
+# flower beds and rest-house footprints follow the Platinum grid. Rest-house
+# doorways are same-map warps (follower-hedge system deferred) so every room
+# is reachable. Gate warp ids 0-3 are unchanged.
+@compiler platinum
+@name AmitySquare
+@layout LAYOUT_AMITY_SQUARE
+@width 64
+@height 64
+@style petalburg
+@allow_singles 1
+@primary gTileset_General
+@secondary gTileset_Petalburg
+@warp MAP_HEARTHOME_CITY_AMITY_SQUARE_WEST_GATE 2
+@warp MAP_HEARTHOME_CITY_AMITY_SQUARE_WEST_GATE 3
+@warp MAP_HEARTHOME_CITY_AMITY_SQUARE_EAST_GATE 2
+@warp MAP_HEARTHOME_CITY_AMITY_SQUARE_EAST_GATE 3
+@order MAP_HEARTHOME_CITY_AMITY_SQUARE_WEST_GATE
+@order MAP_HEARTHOME_CITY_AMITY_SQUARE_WEST_GATE
+@order MAP_HEARTHOME_CITY_AMITY_SQUARE_EAST_GATE
+@order MAP_HEARTHOME_CITY_AMITY_SQUARE_EAST_GATE
+@grid
+====T========TT====TTTTTT=================TTT========TTTT=T==TTT
+====T========TT====TTTTTT=================TTT========TTTT=T==TTT
+====T========TT====TTTTTT=================TTT========TTTT=T==TTT
+====TTTTTTTTTTT====TTTTTT=================TTT========TTTT=T==TTT
+TTTTTTTTTTTTT=T====TTTTTT=================TTT========TTTT=T==TTT
+TTTTTTTTTTTTT=T====TTTTTT=================TTT========TTTT=T==TTT
+TTTTTTTTTTTTT=T====TTTTTT===TTTTTTTTTTTTTTTTTTTTTTTT=TTTT=T==TTT
+TTTTTTT=TTTTT=TTTTTTTTTTT===TTTTTTTTTTTTTTTT=======T=TTTT=T==TTT
+======T=TTTTT=======TTTTT===TT=#===#=#==TTTTTTTTTTTT=TTTT=T==TTT
+======T=TTTTTTTTTTTTTTTTTTTTTT=#===#====T==#=#===#TT=TTTT=T==TTT
+======T=TTTTTTTTTTTTTTTT#===#T=##=##===#T#===#===#TT=TTTT=T==TTT
+======T=TTT==#===#=#==TT#===#T=========#T#===##=##TT=TTTT=T==TTT
+======T=TTT==#===#===#TT##=##T==========T=========TT=TTTT=T==TTT
+======T=TTT==##=##===#TT=====TTTTTTTTTTTT=========TT=TTTT=T==TTT
+======T=TTT===========TT=====TTTTTTTTTTTTTTTTTT===TT=TTTT=T==TTT
+======T=TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT===TT=TTTT=T==TTT
+======T=TTTTTTTTTTTTTTTTTTTTTTTTT#.=.#TTTTTTTTT===TT=TTTT=T==TTT
+======T=T===#==#===#TT==TTTTTTTTT#...#T#===#TTT===TT=TTTT=TTTTTT
+======T=T#=====#===#TT==TTTTTTTTT##.##T#===#TTT===TT=TTTT#===#TT
+======T=T#=====##=##TTTTTT............T##=##TTT===TT=TTTT#===#TT
+======T=T===========TTTTTT............T=====TTT===TT=TTTT##=##TT
+TTTTTTT=TTTT...TTTTTTTTTTT...TTTTTTTTTT=====TTT===TT=TTTT=====TT
+TTTTTTTTTT.....FFFFFFFF...........#..TTTTTTTTTT#==TT=TTTT=====TT
+TTTTTTTTTT.....Ff.f.f.F......####...#T=======TT===TTTTTTTTTTTTTT
+TTFFFFFFFF.#...FFFFFFFF#.....#..#...#TTTTTTTTTT===T===TT=======T
+TTF......F...................#..#...........TTT===TTTTTT=======T
+TTFffffffF...................####...........TTT===#===#T=======T
+TTF......F..FFFF..TTTTTT....................TTT===#===#T=======T
+TTFffffffF..Ff.F..TTTTTT....................TTT===##=##T=======T
+TTF......F..Ff.F..TT..#........#............TTT========T=======T
+TTFffffffF..FFFF..TT#...~~~~~~TTTT~..~~~~...TTT========T=======T
+TTF......F...#....###...~~~~~~TTTT~..~~~~...TTT========T=======T
+TTFffffffF........TT....~~.f~~~~~~~..~~~~...TTT...#..#.TTTTTTTTT
+TTF......F............~~~~..~~~~~~~..~.~~...TTTTTTT..TTTTTTTTTTT
+TTFffffffF..TT.......~~~~~..~~~~~~~f..~~~...TTTTTTT...TTTTTTTTTT
+TTF......F..TT.......~~~~.TTT.~~~~~..~~~~...T#.=.#T...TTTTTTTTTT
+TTFffffffF..TT..TTTT.~~~.fT.Tf.~~~~..~~~~#..T#...#T...TTTTTTTTTT
+TTF......F..TT..TTTT.~~...T.....f~~..~~~~...T##.##T...TTTTTTTTTT
+TTFffffffF..TT..~~~~~~~f..T......~~..~~~~...T.....T...TTTTTTTTTT
+TTF......F..TT..~~~~~~~.....T.f....f..~~~...T.....T...TTTTTTTTTT
+TTFffffffF......~~~f~~......Tf.....~~~~~~...T.....T...TTTTTTTTTT
+TTFFFFFFFF.............f.fT.TT....~~~~~~~...T.....T...TTTTTTTTTT
+TTTTTTTTTT#..#.....f..f~~.T..T.f~~~~~~~~~...T.....TT..TTTTTTTTTT
+TTTTTTTTTT......~~~~.f~~~~TT.T~~~~~~~FFF....TTTTTTTT..TTTTTTTTTT
+TTTTTTTTTT......~~~~~.~~~~~TTT~~~~~~~F.F....TTTTTTF...TTTTTTTTTT
+TTTTTTTTTT##.F..~~~~~~~~~~~~~~~~~~~~~FfF....TTTTTTF.##TTTTTTTTTT
+TTTTTTTTTT.=.F..~~~~~~~~~~~~~~~~~~~~~F.F..FFFFTTTTF.=.TTTTTTTTTT
+TTTTTTTTTT##.F....FFFF.FFFFFFFFFF.FFFFfF..Ff.FTTTTF.##TTTTTTTTTT
+TTTTTTTTF....F....Ff.F.Ff.f.f.f.F.Ff.f.F..Ff.FTTTTF....FTTTTTTTT
+TTTTTTTTF....F....FFFF#FFFFFFFFFF#FFFFFF..Ff.FTTTTF....FTTTTTTTT
+TTTTTTTTF....FTT..........................Ff.FTTTTF....FTTTTTTTT
+TTTTTTTTF.WW.FTT..........................Ff.FTTTTF.WW.FTTTTTTTT
+TTTTTTTT######TTFFFFFFFFFFFFFFFFFFFFFFFFFFFf.FTTTT######TTTTTTTT
+TTTTTTTT######TTFf.f.f.f.f.f.f.f.f.f.f.f.f.f.FTTTT######TTTTTTTT
+TTTTTTTT######TTFf.f.f.f.f.f.f.f.f.f.f.f.f.f.FTTTT######TTTTTTTT
+TTTTTTTT######TTFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFTTTT######TTTTTTTT
+TTTTTTTT######TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT######TTTTTTTT
+TTTTTTTT######TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT######TTTTTTTT
+TTTTTTTT######TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT######TTTTTTTT
+TTTTTTTT######TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT######TTTTTTTT
+TTTTTTTT......TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT......TTTTTTTT
+TTTTTTTT......TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT......TTTTTTTT
+TTTTTTTT........TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT#.......TTTTTTTT
+TTTTTTTT........TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT#.......TTTTTTTT

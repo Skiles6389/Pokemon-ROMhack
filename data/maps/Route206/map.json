@@ -346,6 +346,20 @@
       "elevation": 0,
       "dest_map": "MAP_ROUTE206_CYCLING_ROAD_SOUTH_GATE",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 14,
+      "y": 126,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE207",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 15,
+      "y": 126,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE207",
+      "dest_warp_id": "2"
     }
   ],
   "coord_events": [],

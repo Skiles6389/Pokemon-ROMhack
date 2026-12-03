@@ -15,7 +15,7 @@ Route208_BerryMastersHouse_EventScript_BerryMaster::
 	end
 
 Route208_BerryMastersHouse_EventScript_ReceivedToday::
-	msgbox Route208_BerryMastersHouse_Text_FeedBerries, MSGBOX_DEFAULT
+	msgbox Route208_BerryMastersHouse_Text_ComeTomorrow, MSGBOX_DEFAULT
 	release
 	end
 
@@ -23,15 +23,31 @@ Route208_BerryMastersHouse_EventScript_Wife::
 	msgbox Route208_BerryMastersHouse_Text_Wife, MSGBOX_NPC
 	end
 
+Route208_BerryMastersHouse_EventScript_Twin::
+	msgbox Route208_BerryMastersHouse_Text_Twin, MSGBOX_NPC
+	end
+
 Route208_BerryMastersHouse_Text_DeserveBerry:
-	.string "Everyone seems to call me the Berry\n"
-	.string "Master.\pI hand out Berries daily because\p"
-	.string "I want people to learn how wonderful\lthey are.\pYou're deserving of one!$"
+	.string "They nicknamed me the BERRY MASTER,\n"
+	.string "which sounds fancier than I feel.\p"
+	.string "Still, I like sending travelers off\n"
+	.string "with one fresh fruit a day.\p"
+	.string "This one's yours. Don't waste it.$"
+
 Route208_BerryMastersHouse_Text_FeedBerries:
-	.string "Berries are gifts of nature.\pI encourage you to feed Berries to\n"
-	.string "POKéMON.\pThat will make POKéMON happy.\p"
-	.string "Seeing that, people will be motivated\lto plant more Berries.\pAnd that will make Sinnoh a greener,\n"
-	.string "more natural place.$"
+	.string "Offer fruit to your partners.\n"
+	.string "A happy eater works harder later.\p"
+	.string "If more people planted bushes, this\n"
+	.string "ridge would stay green all year.$"
+
+Route208_BerryMastersHouse_Text_ComeTomorrow:
+	.string "That's all I can spare until the\n"
+	.string "next sunrise. Come back then.$"
+
 Route208_BerryMastersHouse_Text_Wife:
-	.string "My husband loves Berries so much.\n"
-	.string "He gives them away every day!$"
+	.string "He gives away more than he keeps.\n"
+	.string "I hide a handful so we can bake.$"
+
+Route208_BerryMastersHouse_Text_Twin:
+	.string "Grandpa smells like juice and dirt.\n"
+	.string "I like both!$"

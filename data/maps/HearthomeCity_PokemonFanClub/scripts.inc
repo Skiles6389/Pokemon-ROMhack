@@ -18,20 +18,20 @@ HearthomeCity_PokemonFanClub_EventScript_Boy::
 	end
 
 HearthomeCity_PokemonFanClub_Text_Chairman:
-	.string "I'm the Fan Club chairman!\p"
-	.string "Friendship and carefully baked Poffins\n"
-	.string "make Contests shine!\p"
-	.string "Treat your POKéMON kindly and they'll\n"
-	.string "answer with dazzling performances!$"
+	.string "I chair this little club of devotees.\p"
+	.string "Kind handling and a well-timed snack\n"
+	.string "will make any partner gleam on stage.\p"
+	.string "Treat them gently, and they'll answer\n"
+	.string "with a performance worth cheering.$"
 
 HearthomeCity_PokemonFanClub_Text_Woman:
-	.string "I brush my POKéMON every morning.\n"
-	.string "Soft coats win Cute Contests!$"
+	.string "I comb my pal before breakfast.\n"
+	.string "A smooth coat photographs better.$"
 
 HearthomeCity_PokemonFanClub_Text_Man:
-	.string "Poffins boost condition stats.\n"
-	.string "Sweet ones are my favorite.$"
+	.string "Those baked snacks sharpen condition.\n"
+	.string "I always pick the sweet tray.$"
 
 HearthomeCity_PokemonFanClub_Text_Boy:
-	.string "When my POKéMON likes me a lot,\n"
-	.string "it follows me everywhere!$"
+	.string "When my pal really likes me, it trots\n"
+	.string "right at my heel all afternoon.$"

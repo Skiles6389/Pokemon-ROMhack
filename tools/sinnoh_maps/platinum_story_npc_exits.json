@@ -363,7 +363,9 @@
       "flag": "FLAG_HIDE_MT_CORONET_CYRUS",
       "walk": true,
       "role": "Cyrus",
-      "optional_local_id": true
+      "optional_local_id": true,
+      "deferred": true,
+      "note": "Idle flavor NPC in the 1F south cave; the leaving scene is a later Coronet beat, not v1.17."
     },
     {
       "map": "SpearPillar",

@@ -42,7 +42,7 @@
     {
       "name": "JubilifeCity",
       "status": "PASS",
-      "checked": 9,
+      "checked": 10,
       "issues": []
     },
     {
@@ -121,10 +121,18 @@
     "oldale_mart",
     "rustboro_pc",
     "rustboro_mart",
+    "fallarbor_pc",
+    "fallarbor_mart",
     "rustboro_house",
     "rustboro_civic",
     "rustboro_civic_wide",
     "mauville_gym",
-    "fenced_flower_garden"
+    "fenced_flower_garden",
+    "general_house_4",
+    "general_house_5t",
+    "mauville_house_4",
+    "mauville_house_5t",
+    "verdanturf_house_4",
+    "birch_lab_w8"
   ]
 }

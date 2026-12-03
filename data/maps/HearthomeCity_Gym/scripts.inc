@@ -78,13 +78,13 @@ HearthomeCity_Gym_Text_GuideVictory:
 	.string "BARRY is pacing near the east gate.$"
 
 HearthomeCity_Gym_Text_Statue:
-	.string "HEARTHOME CITY POKéMON GYM\p"
-	.string "LEADER: FANTINA$"
+	.string "HEARTHOME GYM\p"
+	.string "Head: FANTINA$"
 
 HearthomeCity_Gym_Text_StatueWon:
-	.string "HEARTHOME CITY POKéMON GYM\p"
-	.string "LEADER: FANTINA\p"
-	.string "Certified Trainers:\n"
+	.string "HEARTHOME GYM\p"
+	.string "Head: FANTINA\p"
+	.string "Challengers honored:\n"
 	.string "{PLAYER}$"
 
 HearthomeCity_Gym_Text_MollyIntro:
@@ -128,8 +128,8 @@ HearthomeCity_Gym_Text_FantinaDefeat:
 	.string "Magnifique! You outshone my ghosts!$"
 
 HearthomeCity_Gym_Text_ReceivedRelicBadge:
-	.string "{PLAYER} received the RELIC BADGE\n"
-	.string "from FANTINA!$"
+	.string "{PLAYER} accepted FANTINA's RELIC\n"
+	.string "BADGE in the hall!$"
 
 HearthomeCity_Gym_Text_RelicBadgeInfo:
 	.string "With the RELIC BADGE, your journey\n"

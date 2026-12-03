@@ -8,14 +8,11 @@ HearthomeCity_OnTransition:
 
 HearthomeCity_EventScript_BarryTrigger::
 	lockall
-	goto_if_unset FLAG_BADGE03_GET, HearthomeCity_EventScript_NeedRelicBadge
 	goto_if_set FLAG_HIDE_HEARTHOME_BARRY, HearthomeCity_EventScript_BarryAlreadyDone
 	playse SE_PIN
 	applymovement LOCALID_HEARTHOME_BARRY, Common_Movement_ExclamationMark
 	waitmovement 0
 	applymovement LOCALID_HEARTHOME_BARRY, Common_Movement_FacePlayer
-	waitmovement 0
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
 	waitmovement 0
 	msgbox HearthomeCity_Text_BarryIntro, MSGBOX_DEFAULT
 	closemessage
@@ -25,14 +22,6 @@ HearthomeCity_EventScript_BarryTrigger::
 	case 0, HearthomeCity_EventScript_BattleChimchar
 	case 1, HearthomeCity_EventScript_BattlePiplup
 	case 2, HearthomeCity_EventScript_BattleTurtwig
-	end
-
-HearthomeCity_EventScript_NeedRelicBadge::
-	msgbox HearthomeCity_Text_NeedRelicBadge, MSGBOX_DEFAULT
-	closemessage
-	applymovement OBJ_EVENT_ID_PLAYER, HearthomeCity_Movement_PushWest
-	waitmovement 0
-	releaseall
 	end
 
 HearthomeCity_EventScript_BarryAlreadyDone::
@@ -73,10 +62,6 @@ HearthomeCity_EventScript_Barry::
 	msgbox HearthomeCity_Text_BarryWait, MSGBOX_NPC
 	end
 
-HearthomeCity_Movement_PushWest:
-	walk_left
-	step_end
-
 HearthomeCity_Movement_BarryLeave:
 	walk_fast_up
 	walk_fast_up
@@ -86,50 +71,167 @@ HearthomeCity_Movement_BarryLeave:
 	walk_fast_right
 	step_end
 
-HearthomeCity_EventScript_FantinaCameo::
-	lock
-	faceplayer
-	msgbox HearthomeCity_Text_FantinaCameo, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_HEARTHOME_FANTINA, HearthomeCity_Movement_FantinaLeave
+HearthomeCity_EventScript_KeiraTrigger::
+	lockall
+	clearflag FLAG_HIDE_HEARTHOME_CITY_KEIRA
+	clearflag FLAG_HIDE_HEARTHOME_CITY_BUNEARY
+	addobject LOCALID_HEARTHOME_KEIRA
+	addobject LOCALID_HEARTHOME_BUNEARY
+	applymovement LOCALID_HEARTHOME_BUNEARY, HearthomeCity_Movement_BunearyHop
+	playmoncry SPECIES_SKITTY, CRY_MODE_NORMAL
+	applymovement LOCALID_HEARTHOME_KEIRA, HearthomeCity_Movement_KeiraEnter
 	waitmovement 0
-	removeobject LOCALID_HEARTHOME_FANTINA
-	setflag FLAG_HIDE_HEARTHOME_FANTINA
-	release
+	waitmoncry
+	removeobject LOCALID_HEARTHOME_BUNEARY
+	setflag FLAG_HIDE_HEARTHOME_CITY_BUNEARY
+	msgbox HearthomeCity_Text_ImKeira, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_HEARTHOME_KEIRA, HearthomeCity_Movement_KeiraLeave
+	waitmovement 0
+	removeobject LOCALID_HEARTHOME_KEIRA
+	setflag FLAG_HIDE_HEARTHOME_CITY_KEIRA
+	setvar VAR_HEARTHOME_CITY_STATE, 2
+	releaseall
 	end
 
-HearthomeCity_Movement_FantinaLeave:
-	walk_right
-	walk_right
-	walk_right
-	walk_down
-	walk_down
-	walk_down
-	walk_down
+HearthomeCity_EventScript_Keira::
+	msgbox HearthomeCity_Text_ImKeira, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_Buneary::
+	playmoncry SPECIES_SKITTY, CRY_MODE_NORMAL
+	msgbox HearthomeCity_Text_Buneary, MSGBOX_NPC
+	waitmoncry
+	end
+
+HearthomeCity_Movement_BunearyHop:
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
 	step_end
 
-HearthomeCity_EventScript_Woman::
-	msgbox HearthomeCity_Text_Woman, MSGBOX_NPC
+HearthomeCity_Movement_KeiraEnter:
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	step_end
+
+HearthomeCity_Movement_KeiraLeave:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	step_end
+
+HearthomeCity_EventScript_GymGuide::
+	msgbox HearthomeCity_Text_GymGuide, MSGBOX_NPC
 	end
 
-HearthomeCity_EventScript_Man::
-	msgbox HearthomeCity_Text_Man, MSGBOX_NPC
+HearthomeCity_EventScript_Fisherman::
+	msgbox HearthomeCity_Text_Fisherman, MSGBOX_NPC
 	end
 
-HearthomeCity_EventScript_Girl::
-	msgbox HearthomeCity_Text_Girl, MSGBOX_NPC
+HearthomeCity_EventScript_PokefanM1::
+	msgbox HearthomeCity_Text_PokefanM1, MSGBOX_NPC
 	end
 
-HearthomeCity_EventScript_Boy::
-	msgbox HearthomeCity_Text_Boy, MSGBOX_NPC
+HearthomeCity_EventScript_BreederF1::
+	msgbox HearthomeCity_Text_BreederF1, MSGBOX_NPC
 	end
 
-HearthomeCity_EventScript_OldWoman::
-	msgbox HearthomeCity_Text_OldWoman, MSGBOX_NPC
+HearthomeCity_EventScript_Baby1::
+	msgbox HearthomeCity_Text_Baby, MSGBOX_NPC
 	end
 
-HearthomeCity_EventScript_FatMan::
-	msgbox HearthomeCity_Text_FatMan, MSGBOX_NPC
+HearthomeCity_EventScript_BreederM1::
+	msgbox HearthomeCity_Text_BreederM1, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_PokefanF::
+	msgbox HearthomeCity_Text_PokefanF, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_MrGoods::
+	msgbox HearthomeCity_Text_MrGoods, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_BattleGirl1::
+	msgbox HearthomeCity_Text_BattleGirl1, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_BattleGirl2::
+	msgbox HearthomeCity_Text_BattleGirl2, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_Hiker1::
+	msgbox HearthomeCity_Text_Hiker1, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_Pachirisu::
+	playmoncry SPECIES_PIKACHU, CRY_MODE_NORMAL
+	msgbox HearthomeCity_Text_Pachirisu, MSGBOX_NPC
+	waitmoncry
+	end
+
+HearthomeCity_EventScript_PokefanM2::
+	msgbox HearthomeCity_Text_EastBlock, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_Hiker2::
+	msgbox HearthomeCity_Text_EastBlock, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_Hiker3::
+	msgbox HearthomeCity_Text_Hiker3, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_BreederF2::
+	msgbox HearthomeCity_Text_BreederF2, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_BlackBelt1::
+	msgbox HearthomeCity_Text_BlackBelt1, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_Baby2::
+	msgbox HearthomeCity_Text_Baby, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_BreederM2::
+	msgbox HearthomeCity_Text_BreederM2, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_Artist::
+	msgbox HearthomeCity_Text_Artist, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_BlackBelt2::
+	msgbox HearthomeCity_Text_BlackBelt2, MSGBOX_NPC
+	end
+
+HearthomeCity_EventScript_SignWest::
+	msgbox HearthomeCity_Text_SignWest, MSGBOX_SIGN
+	end
+
+HearthomeCity_EventScript_SignEast::
+	msgbox HearthomeCity_Text_SignEast, MSGBOX_SIGN
+	end
+
+HearthomeCity_EventScript_SignAmityWest::
+	msgbox HearthomeCity_Text_SignAmity, MSGBOX_SIGN
+	end
+
+HearthomeCity_EventScript_SignAmityEast::
+	msgbox HearthomeCity_Text_SignAmity, MSGBOX_SIGN
+	end
+
+HearthomeCity_EventScript_ContestSign::
+	msgbox HearthomeCity_Text_ContestSign, MSGBOX_SIGN
+	end
+
+HearthomeCity_EventScript_FanClubSign::
+	msgbox HearthomeCity_Text_FanClubSign, MSGBOX_SIGN
 	end
 
 HearthomeCity_EventScript_GymSign::
@@ -140,379 +242,147 @@ HearthomeCity_EventScript_CitySign::
 	msgbox HearthomeCity_Text_CitySign, MSGBOX_SIGN
 	end
 
-HearthomeCity_EventScript_ContestSign::
-	msgbox HearthomeCity_Text_ContestSign, MSGBOX_SIGN
+HearthomeCity_EventScript_PoffinSign::
+	msgbox HearthomeCity_Text_PoffinSign, MSGBOX_SIGN
 	end
 
-HearthomeCity_Text_NeedRelicBadge:
-	.string "The gate to Route 209 is sealed for now.\n"
-	.string "Challenge FANTINA for the Relic Badge\l"
-	.string "before heading east!$"
-
 HearthomeCity_Text_BarryIntro:
-	.string "BARRY: There you are!\p"
-	.string "I raced through Hearthome and even\n"
-	.string "watched the Contests!\p"
-	.string "You're not leaving for Route 209\n"
-	.string "without a battle!$"
+	.string "BARRY: {PLAYER}! You crawled out of\n"
+	.string "that mountain too?\p"
+	.string "This city is huge! I almost got lost\n"
+	.string "looking for the GYM.$"
 
 HearthomeCity_Text_BarryChallenge:
-	.string "My team is way tougher than before!\n"
-	.string "Let's go!$"
+	.string "BARRY: No time to gawk. I'll test you\n"
+	.string "right here at the gate!$"
 
 HearthomeCity_Text_BarryDefeat:
-	.string "Argh! You're still a step ahead!$"
+	.string "I still can't outpace you...$"
 
 HearthomeCity_Text_BarryAfter:
-	.string "BARRY: Fine! You win this round.\p"
-	.string "I'm heading to Solaceon next.\n"
-	.string "Don't you dare fall behind!$"
+	.string "BARRY: Fine, you win again.\p"
+	.string "I'm going to scout the rest of town.\n"
+	.string "Don't slack off while I'm gone!$"
 
 HearthomeCity_Text_BarryWait:
-	.string "BARRY: Get that Relic Badge, then\n"
-	.string "come battle me here!$"
+	.string "BARRY: Hold still. I'm not done\n"
+	.string "talking yet!$"
 
-HearthomeCity_Text_FantinaCameo:
-	.string "FANTINA: Ooh la la! Contests and Gym\n"
-	.string "battles both shine in Hearthome!\p"
-	.string "Visit my Gym when you're ready for a\n"
-	.string "ghostly performance!$"
+HearthomeCity_Text_ImKeira:
+	.string "KEIRA: Sorry! My partner bolted the\n"
+	.string "second we stepped outside.\p"
+	.string "I'm KEIRA. I work at the contest\n"
+	.string "hall up the street.\p"
+	.string "If you ever want to show off a cute\n"
+	.string "routine, come find me there.$"
 
-HearthomeCity_Text_Woman:
-	.string "Hearthome loves Contests almost as\n"
-	.string "much as Gym battles.$"
+HearthomeCity_Text_Buneary:
+	.string "The little one hops in a tight circle.$"
 
-HearthomeCity_Text_Man:
-	.string "Amity Square is a peaceful park.\n"
-	.string "They're still tidying the gates.$"
+HearthomeCity_Text_GymGuide:
+	.string "The LEADER is away at a pageant.\n"
+	.string "The GYM doors are open, but she may\l"
+	.string "not be ready for a real challenge yet.$"
 
-HearthomeCity_Text_Girl:
-	.string "Bebe raises the cutest EEVEE!\n"
-	.string "Her house is by the POKéMON CENTER.$"
+HearthomeCity_Text_Fisherman:
+	.string "I came for the hall, not the river.\n"
+	.string "The stage lights look like lures.$"
 
-HearthomeCity_Text_Boy:
-	.string "The Fan Club chairman talks forever\n"
-	.string "about friendship and Poffins.$"
+HearthomeCity_Text_PokefanM1:
+	.string "Folks here fuss over coats and bows.\n"
+	.string "My pal just likes a long walk.$"
 
-HearthomeCity_Text_OldWoman:
-	.string "The Foreign Building is quiet.\n"
-	.string "People go there to think.$"
+HearthomeCity_Text_BreederF1:
+	.string "The pram isn't just for show.\n"
+	.string "A nap now means a brighter smile later.$"
 
-HearthomeCity_Text_FatMan:
-	.string "Route 212 to the south is closed for\n"
-	.string "now. Try the east gate later!$"
+HearthomeCity_Text_Baby:
+	.string "The little one waves both hands.$"
+
+HearthomeCity_Text_BreederM1:
+	.string "AMITY SQUARE lets a few small pals\n"
+	.string "stroll beside you. Ask at the gates.$"
+
+HearthomeCity_Text_PokefanF:
+	.string "I rate every shop window on charm.\n"
+	.string "This street always scores high.$"
+
+HearthomeCity_Text_MrGoods:
+	.string "They used to call me MR. GOODS.\n"
+	.string "I still keep an eye on rare trinkets.$"
+
+HearthomeCity_Text_BattleGirl1:
+	.string "Cute can still hit hard.\n"
+	.string "Don't judge a bow by its ribbon.$"
+
+HearthomeCity_Text_BattleGirl2:
+	.string "I stretch in the square before I\n"
+	.string "try the hall's practice room.$"
+
+HearthomeCity_Text_Hiker1:
+	.string "My pal here loves the quiet park\n"
+	.string "more than any mountain trail.$"
+
+HearthomeCity_Text_Pachirisu:
+	.string "The little spark chirps and puffs.$"
+
+HearthomeCity_Text_EastBlock:
+	.string "The eastern road isn't open to\n"
+	.string "travelers just yet. Give it time.$"
+
+HearthomeCity_Text_Hiker3:
+	.string "I was told to wait by this corner.\n"
+	.string "Someone important may pass later.$"
+
+HearthomeCity_Text_BreederF2:
+	.string "The church windows throw colored\n"
+	.string "light on the pews at sunset.$"
+
+HearthomeCity_Text_BlackBelt1:
+	.string "I guard the north path out of habit.\n"
+	.string "Old drills die slowly.$"
+
+HearthomeCity_Text_BreederM2:
+	.string "A warm snack from the bake shop\n"
+	.string "settles a fussy partner faster than\l"
+	.string "any lecture.$"
+
+HearthomeCity_Text_Artist:
+	.string "The FAN CLUB door makes a perfect\n"
+	.string "frame. I sketch it every week.$"
+
+HearthomeCity_Text_BlackBelt2:
+	.string "The LEADER favors graceful moves.\n"
+	.string "I practice my footwork in this alley.$"
+
+HearthomeCity_Text_SignWest:
+	.string "HEARTHOME CITY\n"
+	.string "West: ROUTE 208$"
+
+HearthomeCity_Text_SignEast:
+	.string "HEARTHOME CITY\n"
+	.string "East: ROUTE 209 (closed)$"
+
+HearthomeCity_Text_SignAmity:
+	.string "AMITY SQUARE\n"
+	.string "A quiet park for well-mannered pals.$"
+
+HearthomeCity_Text_ContestSign:
+	.string "POKéMON CONTEST HALL\n"
+	.string "Dress, dance, and dazzle.$"
+
+HearthomeCity_Text_FanClubSign:
+	.string "POKéMON FAN CLUB\n"
+	.string "Pride, polish, and praise.$"
 
 HearthomeCity_Text_GymSign:
-	.string "HEARTHOME CITY POKéMON GYM\n"
-	.string "LEADER: FANTINA\l"
-	.string "The Mystical Dancer!$"
+	.string "HEARTHOME GYM\n"
+	.string "FANTINA, mistress of the curtain.$"
 
 HearthomeCity_Text_CitySign:
 	.string "HEARTHOME CITY\n"
-	.string "Where soft hearts find a home$"
-
-HearthomeCity_Text_ContestSign:
-	.string "HEARTHOME SUPER CONTEST HALL\n"
-	.string "Show the world your POKéMON's charm!$"
-HearthomeCity_EventScript_PlatNpc0::
-	msgbox HearthomeCity_EventScript_PlatNpc0_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_PlatNpc0_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-HearthomeCity_EventScript_PlatNpc1::
-	msgbox HearthomeCity_EventScript_PlatNpc1_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_PlatNpc1_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-HearthomeCity_EventScript_PlatNpc2::
-	msgbox HearthomeCity_EventScript_PlatNpc2_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_PlatNpc2_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-HearthomeCity_EventScript_PlatNpc4::
-	msgbox HearthomeCity_EventScript_PlatNpc4_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_PlatNpc4_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-HearthomeCity_EventScript_PlatNpc5::
-	msgbox HearthomeCity_EventScript_PlatNpc5_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_PlatNpc5_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-HearthomeCity_EventScript_PlatNpc6::
-	msgbox HearthomeCity_EventScript_PlatNpc6_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_PlatNpc6_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-HearthomeCity_EventScript_PlatNpc7::
-	msgbox HearthomeCity_EventScript_PlatNpc7_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_PlatNpc7_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-HearthomeCity_EventScript_PlatNpc8::
-	msgbox HearthomeCity_EventScript_PlatNpc8_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_PlatNpc8_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-HearthomeCity_EventScript_DensifyNpc0::
-	msgbox HearthomeCity_EventScript_DensifyNpc0_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc0_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc1::
-	msgbox HearthomeCity_EventScript_DensifyNpc1_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc1_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc2::
-	msgbox HearthomeCity_EventScript_DensifyNpc2_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc2_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc3::
-	msgbox HearthomeCity_EventScript_DensifyNpc3_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc3_Text:
-	.string "What a lovely day for a stroll.$"
-
-HearthomeCity_EventScript_DensifyNpc4::
-	msgbox HearthomeCity_EventScript_DensifyNpc4_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc4_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc5::
-	msgbox HearthomeCity_EventScript_DensifyNpc5_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc5_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc6::
-	msgbox HearthomeCity_EventScript_DensifyNpc6_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc6_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc7::
-	msgbox HearthomeCity_EventScript_DensifyNpc7_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc7_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc8::
-	msgbox HearthomeCity_EventScript_DensifyNpc8_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc8_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc9::
-	msgbox HearthomeCity_EventScript_DensifyNpc9_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc9_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc10::
-	msgbox HearthomeCity_EventScript_DensifyNpc10_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc10_Text:
-	.string "Pachi!$"
-
-HearthomeCity_EventScript_DensifySign11::
-	msgbox HearthomeCity_EventScript_DensifySign11_Text, MSGBOX_SIGN
-	end
-
-HearthomeCity_EventScript_DensifySign11_Text:
-	.string "Hearthome City$"
-
-HearthomeCity_EventScript_DensifySign12::
-	msgbox HearthomeCity_EventScript_DensifySign12_Text, MSGBOX_SIGN
-	end
-
-HearthomeCity_EventScript_DensifySign12_Text:
-	.string "Hearthome City$"
-
-HearthomeCity_EventScript_DensifySign13::
-	msgbox HearthomeCity_EventScript_DensifySign13_Text, MSGBOX_SIGN
-	end
-
-HearthomeCity_EventScript_DensifySign13_Text:
-	.string "Hearthome City$"
-
-HearthomeCity_EventScript_DensifySign14::
-	msgbox HearthomeCity_EventScript_DensifySign14_Text, MSGBOX_SIGN
-	end
-
-HearthomeCity_EventScript_DensifySign14_Text:
-	.string "Hearthome City$"
-
-HearthomeCity_EventScript_DensifySign15::
-	msgbox HearthomeCity_EventScript_DensifySign15_Text, MSGBOX_SIGN
-	end
-
-HearthomeCity_EventScript_DensifySign15_Text:
-	.string "Hearthome City$"
-
-HearthomeCity_EventScript_DensifySign16::
-	msgbox HearthomeCity_EventScript_DensifySign16_Text, MSGBOX_SIGN
-	end
-
-HearthomeCity_EventScript_DensifySign16_Text:
-	.string "Hearthome City$"
-
-HearthomeCity_EventScript_DensifySign17::
-	msgbox HearthomeCity_EventScript_DensifySign17_Text, MSGBOX_SIGN
-	end
-
-HearthomeCity_EventScript_DensifySign17_Text:
-	.string "Hearthome City$"
-
-HearthomeCity_EventScript_DensifySign18::
-	msgbox HearthomeCity_EventScript_DensifySign18_Text, MSGBOX_SIGN
-	end
-
-HearthomeCity_EventScript_DensifySign18_Text:
-	.string "Hearthome City$"
-
-HearthomeCity_EventScript_DensifyNpc19::
-	msgbox HearthomeCity_EventScript_DensifyNpc19_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc19_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc20::
-	msgbox HearthomeCity_EventScript_DensifyNpc20_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc20_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc21::
-	msgbox HearthomeCity_EventScript_DensifyNpc21_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc21_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc22::
-	msgbox HearthomeCity_EventScript_DensifyNpc22_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc22_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc23::
-	msgbox HearthomeCity_EventScript_DensifyNpc23_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc23_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc24::
-	msgbox HearthomeCity_EventScript_DensifyNpc24_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc24_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc25::
-	msgbox HearthomeCity_EventScript_DensifyNpc25_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc25_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc26::
-	msgbox HearthomeCity_EventScript_DensifyNpc26_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc26_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc27::
-	msgbox HearthomeCity_EventScript_DensifyNpc27_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc27_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc28::
-	msgbox HearthomeCity_EventScript_DensifyNpc28_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc28_Text:
-	.string "What a lovely day for a stroll.$"
-
-HearthomeCity_EventScript_DensifyNpc29::
-	msgbox HearthomeCity_EventScript_DensifyNpc29_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc29_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifySign30::
-	msgbox HearthomeCity_EventScript_DensifySign30_Text, MSGBOX_SIGN
-	end
-
-HearthomeCity_EventScript_DensifySign30_Text:
-	.string "Hearthome City$"
-
-HearthomeCity_EventScript_DensifyNpc31::
-	msgbox HearthomeCity_EventScript_DensifyNpc31_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc31_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc32::
-	msgbox HearthomeCity_EventScript_DensifyNpc32_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc32_Text:
-	.string "Welcome to Hearthome!$"
-
-HearthomeCity_EventScript_DensifyNpc33::
-	msgbox HearthomeCity_EventScript_DensifyNpc33_Text, MSGBOX_NPC
-	end
-
-HearthomeCity_EventScript_DensifyNpc33_Text:
-	.string "Welcome to Hearthome!$"
-
+	.string "Where people and POKéMON perform.$"
+
+HearthomeCity_Text_PoffinSign:
+	.string "POFFIN HOUSE\n"
+	.string "Baked treats for a brighter shine.$"

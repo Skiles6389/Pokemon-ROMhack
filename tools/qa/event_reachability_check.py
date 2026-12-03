@@ -55,7 +55,8 @@ DEFAULT_MAPS = [
     "EternaForest",
     "OldChateau_Stub", "EternaCity", "Route211_West", "Route206", "Route206_CyclingRoadNorthGate", "Route206_CyclingRoadSouthGate", "MtCoronet_Route211West", "EternaCity_Gym", "EternaCity_BikeShop", "EternaCity_Condo", "EternaCity_EastHouse", "EternaCity_HerbShop", "EternaCity_Mart", "EternaCity_PokemonCenter_1F", "EternaCity_SouthHouse", "EternaCity_UndergroundManHouse", "TeamGalacticEternaBuilding_1F", "TeamGalacticEternaBuilding_2F", "TeamGalacticEternaBuilding_3F", "TeamGalacticEternaBuilding_4F",
     "Route205_South_House",
-]
+    "Route207",
+    "Route208", "HearthomeCity", "MtCoronet_1F_South", "AmitySquare", "Route208_BerryMastersHouse", "Route208_HearthomeGate", "HearthomeCity_PokemonCenter_1F", "HearthomeCity_Mart", "HearthomeCity_PokemonFanClub", "HearthomeCity_ForeignBuilding", "HearthomeCity_ContestLobby", "HearthomeCity_PoffinHouse", "HearthomeCity_Gym", "HearthomeCity_BebesHouse", "HearthomeCity_NortheastHouse", "HearthomeCity_SoutheastHouse", "HearthomeCity_AmitySquareWestGate", "HearthomeCity_AmitySquareEastGate", "HearthomeCity_Route209Gate", "HearthomeCity_Route212Gate"]
 
 # Warps that sit behind an HM gate on purpose (optional side branch whose only
 # way in is through the gate itself, so the player is never stranded by it).

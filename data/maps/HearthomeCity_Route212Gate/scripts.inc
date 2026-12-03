@@ -12,6 +12,9 @@ HearthomeCity_Route212Gate_EventScript_GuardOpen::
 
 HearthomeCity_Route212Gate_EventScript_NeedFen::
 	goto_if_set FLAG_BADGE05_GET, HearthomeCity_Route212Gate_EventScript_Open
+	goto HearthomeCity_Route212Gate_EventScript_Closed
+	end
+
 HearthomeCity_Route212Gate_EventScript_Closed::
 	lockall
 	msgbox HearthomeCity_Route212Gate_Text_Closed, MSGBOX_DEFAULT

@@ -305,6 +305,8 @@ EventScript_ResetAllMapFlags::
 	setflag FLAG_HIDE_ETERNA_CITY_GALACTIC_CUT_3
 	setflag FLAG_HIDE_ETERNA_CITY_CUT_4
 	setflag FLAG_HIDE_HEARTHOME_FANTINA
+	setflag FLAG_HIDE_HEARTHOME_CITY_KEIRA
+	setflag FLAG_HIDE_HEARTHOME_CITY_BUNEARY
 	@ Cynthia starts visible on Route 210 South (hint NPC while Psyduck block);
 	@ her script walks her off and sets FLAG_HIDE_ROUTE210_CYNTHIA.
 	setflag FLAG_HIDE_VEILSTONE_MAYLENE
