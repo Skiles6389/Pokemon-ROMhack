@@ -36,6 +36,8 @@ DOOR_MTS = {s["door_mt"] for s in ALL_STAMPS if s.get("door_mt")}
 # Sibling double-door tiles
 DOOR_MTS |= {0x062, 0x042, 0x2A5}  # Fallarbor Door_LightRoof (MB_ANIMATED_DOOR)
 DOOR_MTS |= {0x282}  # Rustboro MB_NON_ANIMATED_DOOR (animated doors hang)
+DOOR_MTS |= {0x2B7, 0x2BA, 0x2BB}  # Pastoria water-gym + marsh-gate, MB_NON_ANIMATED_DOOR
+
 
 
 def load_grid(name: str):
