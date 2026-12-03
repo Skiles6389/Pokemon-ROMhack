@@ -1671,6 +1671,7 @@
 #define FLAG_HIDDEN_ITEM_CANALAVE_HEART_SCALE     (SYSTEM_FLAGS + 0x102) // m64
 #define FLAG_HIDDEN_ITEM_CANALAVE_BIG_PEARL       (SYSTEM_FLAGS + 0x103) // m64
 #define FLAG_HIDDEN_ITEM_IRON_ISLAND_MAX_POTION   (SYSTEM_FLAGS + 0x104) // m64
+#define FLAG_HIDDEN_ITEM_LAKE_VALOR_HP_UP         (SYSTEM_FLAGS + 0x105) // m65
 
 #define FLAG_ITEM_VEILSTONE_FULL_INCENSE          FLAG_ITEM_VEILSTONECITY_V06_0
 #define FLAG_ITEM_VEILSTONE_STAR_PIECE            FLAG_ITEM_VEILSTONECITY_V06_1
@@ -1683,6 +1684,8 @@
 #define FLAG_ITEM_ROUTE218_HONEY                   0x1F5 // m64
 #define FLAG_ITEM_ROUTE218_RARE_CANDY              0x1F6 // m64
 #define FLAG_ITEM_ROUTE218_HYPER_POTION            0x1F7 // m64
+#define FLAG_ITEM_LAKE_VALOR_TM25                  0x1F8 // m65
+#define FLAG_LAKE_VALOR_BOMB_SEEN                  0x1F9 // m65: first enter of drained lake
 
 #define FLAG_ITEM_ROUTE213_TM40                   FLAG_ITEM_ROUTE213_V06_0
 #define FLAG_ITEM_ROUTE213_YELLOW_SHARD           FLAG_ITEM_ROUTE213_V06_1
@@ -1701,7 +1704,7 @@
 // Daily Flags
 // These flags are cleared once per day
 // The start and end are byte-aligned because the flags are cleared in byte increments
-#define DAILY_FLAGS_START                           (FLAG_HIDDEN_ITEM_IRON_ISLAND_MAX_POTION + (8 - FLAG_HIDDEN_ITEM_IRON_ISLAND_MAX_POTION % 8))
+#define DAILY_FLAGS_START                           (FLAG_HIDDEN_ITEM_LAKE_VALOR_HP_UP + (8 - FLAG_HIDDEN_ITEM_LAKE_VALOR_HP_UP % 8))
 #define FLAG_UNUSED_0x920                           (DAILY_FLAGS_START + 0x0)  // Unused Flag
 #define FLAG_DAILY_CONTEST_LOBBY_RECEIVED_BERRY     (DAILY_FLAGS_START + 0x1)
 #define FLAG_DAILY_SECRET_BASE                      (DAILY_FLAGS_START + 0x2)

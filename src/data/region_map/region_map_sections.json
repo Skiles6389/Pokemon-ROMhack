@@ -1854,6 +1854,10 @@
     {
       "id": "MAPSEC_GREAT_MARSH_GATE",
       "name": "GREAT MARSH GATE"
+    },
+    {
+      "id": "MAPSEC_LAKE_VALOR",
+      "name": "LAKE VALOR"
     }
   ]
 }

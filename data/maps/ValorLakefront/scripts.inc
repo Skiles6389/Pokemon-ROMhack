@@ -1,5 +1,14 @@
 ValorLakefront_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, ValorLakefront_EventScript_SetDrainFlag
 	.byte 0
+
+ValorLakefront_EventScript_SetDrainFlag::
+	goto_if_set FLAG_BADGE05_GET, ValorLakefront_EventScript_MarkDrained
+	end
+
+ValorLakefront_EventScript_MarkDrained::
+	setflag FLAG_LAKE_VALOR_DRAINED
+	end
 
 ValorLakefront_EventScript_LakeComingSoon::
 	lockall

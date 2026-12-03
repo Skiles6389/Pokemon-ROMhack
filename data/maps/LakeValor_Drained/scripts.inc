@@ -1,307 +1,121 @@
 LakeValor_Drained_MapScripts::
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, LakeValor_Drained_MapScripts_FrameTable
 	.byte 0
 
-LakeValor_Drained_EventScript_Npc0::
-	msgbox LakeValor_Drained_EventScript_Npc0_Text, MSGBOX_NPC
+LakeValor_Drained_MapScripts_FrameTable:
+	map_script_2 VAR_TEMP_0, 0, LakeValor_Drained_EventScript_BombAftermath
+	.2byte 0
+
+LakeValor_Drained_EventScript_BombAftermath::
+	setvar VAR_TEMP_0, 1
+	goto_if_set FLAG_LAKE_VALOR_BOMB_SEEN, LakeValor_Drained_EventScript_BombDone
+	setflag FLAG_LAKE_VALOR_BOMB_SEEN
+	lockall
+	msgbox LakeValor_Drained_Text_BombAftermath, MSGBOX_DEFAULT
+	closemessage
+	releaseall
 	end
 
-LakeValor_Drained_EventScript_Npc0_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc1::
-	msgbox LakeValor_Drained_EventScript_Npc1_Text, MSGBOX_NPC
+LakeValor_Drained_EventScript_BombDone::
 	end
 
-LakeValor_Drained_EventScript_Npc1_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
+LakeValor_Drained_Text_BombAftermath:
+	.string "The basin is raw and empty.\n"
+	.string "A blast tore the water out of this\l"
+	.string "lake--and Team Galactic is still here.$"
 
-LakeValor_Drained_EventScript_Npc2::
-	msgbox LakeValor_Drained_EventScript_Npc2_Text, MSGBOX_NPC
+LakeValor_Drained_EventScript_GruntNpcWest::
+	msgbox LakeValor_Drained_Text_GruntNpcWest, MSGBOX_NPC
 	end
 
-LakeValor_Drained_EventScript_Npc2_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
+LakeValor_Drained_Text_GruntNpcWest:
+	.string "The Magikarp spilled everywhere when\n"
+	.string "the water dropped. Don't step on one.$"
 
-LakeValor_Drained_EventScript_Npc3::
-	msgbox LakeValor_Drained_EventScript_Npc3_Text, MSGBOX_NPC
+LakeValor_Drained_EventScript_GruntNpcRim::
+	msgbox LakeValor_Drained_Text_GruntNpcRim, MSGBOX_NPC
 	end
 
-LakeValor_Drained_EventScript_Npc3_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
+LakeValor_Drained_Text_GruntNpcRim:
+	.string "Keep away from the rim.\n"
+	.string "This crater is our work site now.$"
 
-LakeValor_Drained_EventScript_Grunt4::
-	trainerbattle_single TRAINER_GALACTIC_GRUNT_LAKE_VALOR_1, LakeValor_Drained_EventScript_Grunt4_Intro, LakeValor_Drained_EventScript_Grunt4_Defeat
-	msgbox LakeValor_Drained_EventScript_Grunt4_After, MSGBOX_AUTOCLOSE
+LakeValor_Drained_EventScript_GruntNpcEast::
+	msgbox LakeValor_Drained_Text_GruntNpcEast, MSGBOX_NPC
 	end
 
-LakeValor_Drained_EventScript_Grunt4_Intro:
-	.string "Team Galactic claims this crater!\n"
-	.string "Turn back!$"
+LakeValor_Drained_Text_GruntNpcEast:
+	.string "The Commander is at the cave mouth.\n"
+	.string "He doesn't like uninvited guests.$"
 
-LakeValor_Drained_EventScript_Grunt4_Defeat:
-	.string "Mission compromised...$"
-
-LakeValor_Drained_EventScript_Grunt4_After:
-	.string "The Commander is deeper in.\n"
-	.string "You will not stop the plan.$"
-
-LakeValor_Drained_EventScript_Grunt5::
-	trainerbattle_single TRAINER_GALACTIC_GRUNT_LAKE_VALOR_3, LakeValor_Drained_EventScript_Grunt5_Intro, LakeValor_Drained_EventScript_Grunt5_Defeat
-	msgbox LakeValor_Drained_EventScript_Grunt5_After, MSGBOX_AUTOCLOSE
+LakeValor_Drained_EventScript_Grunt1::
+	trainerbattle_single TRAINER_GALACTIC_GRUNT_LAKE_VALOR_1, LakeValor_Drained_Text_Grunt1Intro, LakeValor_Drained_Text_Grunt1Defeat
+	msgbox LakeValor_Drained_Text_Grunt1After, MSGBOX_AUTOCLOSE
 	end
 
-LakeValor_Drained_EventScript_Grunt5_Intro:
-	.string "Team Galactic claims this crater!\n"
-	.string "Turn back!$"
+LakeValor_Drained_Text_Grunt1Intro:
+	.string "This empty lake is Galactic ground!\n"
+	.string "Turn around while you still can.$"
 
-LakeValor_Drained_EventScript_Grunt5_Defeat:
-	.string "Mission compromised...$"
+LakeValor_Drained_Text_Grunt1Defeat:
+	.string "Ugh... the mission holds anyway.$"
 
-LakeValor_Drained_EventScript_Grunt5_After:
-	.string "The Commander is deeper in.\n"
-	.string "You will not stop the plan.$"
+LakeValor_Drained_Text_Grunt1After:
+	.string "The Commander is deeper in the basin.\n"
+	.string "You won't like what comes next.$"
 
-LakeValor_Drained_EventScript_Grunt6::
-	trainerbattle_single TRAINER_GALACTIC_GRUNT_LAKE_VALOR_2, LakeValor_Drained_EventScript_Grunt6_Intro, LakeValor_Drained_EventScript_Grunt6_Defeat
-	msgbox LakeValor_Drained_EventScript_Grunt6_After, MSGBOX_AUTOCLOSE
+LakeValor_Drained_EventScript_Grunt2::
+	trainerbattle_single TRAINER_GALACTIC_GRUNT_LAKE_VALOR_2, LakeValor_Drained_Text_Grunt2Intro, LakeValor_Drained_Text_Grunt2Defeat
+	msgbox LakeValor_Drained_Text_Grunt2After, MSGBOX_AUTOCLOSE
 	end
 
-LakeValor_Drained_EventScript_Grunt6_Intro:
-	.string "Team Galactic claims this crater!\n"
-	.string "Turn back!$"
+LakeValor_Drained_Text_Grunt2Intro:
+	.string "Nobody walks this mud without a fight.\n"
+	.string "I was posted here for a reason!$"
 
-LakeValor_Drained_EventScript_Grunt6_Defeat:
-	.string "Mission compromised...$"
+LakeValor_Drained_Text_Grunt2Defeat:
+	.string "The basin itself is still ours...$"
 
-LakeValor_Drained_EventScript_Grunt6_After:
-	.string "The Commander is deeper in.\n"
-	.string "You will not stop the plan.$"
+LakeValor_Drained_Text_Grunt2After:
+	.string "Go on, then. The cave mouth isn't a\n"
+	.string "welcome mat.$"
 
-LakeValor_Drained_EventScript_Npc7::
-	msgbox LakeValor_Drained_EventScript_Npc7_Text, MSGBOX_NPC
+LakeValor_Drained_EventScript_Grunt3::
+	trainerbattle_single TRAINER_GALACTIC_GRUNT_LAKE_VALOR_3, LakeValor_Drained_Text_Grunt3Intro, LakeValor_Drained_Text_Grunt3Defeat
+	msgbox LakeValor_Drained_Text_Grunt3After, MSGBOX_AUTOCLOSE
 	end
 
-LakeValor_Drained_EventScript_Npc7_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
+LakeValor_Drained_Text_Grunt3Intro:
+	.string "You climbed down here just to poke\n"
+	.string "at our operation? Fine--try me!$"
 
-LakeValor_Drained_EventScript_Npc8::
-	msgbox LakeValor_Drained_EventScript_Npc8_Text, MSGBOX_NPC
-	end
+LakeValor_Drained_Text_Grunt3Defeat:
+	.string "That's enough... I need air.$"
 
-LakeValor_Drained_EventScript_Npc8_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc9::
-	msgbox LakeValor_Drained_EventScript_Npc9_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc9_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc10::
-	msgbox LakeValor_Drained_EventScript_Npc10_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc10_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc11::
-	msgbox LakeValor_Drained_EventScript_Npc11_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc11_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc12::
-	msgbox LakeValor_Drained_EventScript_Npc12_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc12_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc13::
-	msgbox LakeValor_Drained_EventScript_Npc13_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc13_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc14::
-	msgbox LakeValor_Drained_EventScript_Npc14_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc14_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc15::
-	msgbox LakeValor_Drained_EventScript_Npc15_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc15_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc16::
-	msgbox LakeValor_Drained_EventScript_Npc16_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc16_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc17::
-	msgbox LakeValor_Drained_EventScript_Npc17_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc17_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc18::
-	msgbox LakeValor_Drained_EventScript_Npc18_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc18_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc19::
-	msgbox LakeValor_Drained_EventScript_Npc19_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc19_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc20::
-	msgbox LakeValor_Drained_EventScript_Npc20_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc20_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc21::
-	msgbox LakeValor_Drained_EventScript_Npc21_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc21_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc22::
-	msgbox LakeValor_Drained_EventScript_Npc22_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc22_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc23::
-	msgbox LakeValor_Drained_EventScript_Npc23_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc23_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc24::
-	msgbox LakeValor_Drained_EventScript_Npc24_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc24_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc25::
-	msgbox LakeValor_Drained_EventScript_Npc25_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc25_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc26::
-	msgbox LakeValor_Drained_EventScript_Npc26_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc26_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc27::
-	msgbox LakeValor_Drained_EventScript_Npc27_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc27_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc28::
-	msgbox LakeValor_Drained_EventScript_Npc28_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc28_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
-
-LakeValor_Drained_EventScript_Npc29::
-	msgbox LakeValor_Drained_EventScript_Npc29_Text, MSGBOX_NPC
-	end
-
-LakeValor_Drained_EventScript_Npc29_Text:
-	.string "The water vanished after the blast.\n"
-	.string "Galactic left nothing but mud.$"
+LakeValor_Drained_Text_Grunt3After:
+	.string "The Commander doesn't retreat from\n"
+	.string "a single Trainer.$"
 
 LakeValor_Drained_EventScript_Saturn::
 	lock
 	faceplayer
 	goto_if_set FLAG_DEFEATED_SATURN_LAKE_VALOR, LakeValor_Drained_EventScript_SaturnAfter
-	trainerbattle_single TRAINER_COMMANDER_SATURN_VALOR, LakeValor_Drained_Text_SaturnIntro, LakeValor_Drained_Text_SaturnDefeat, LakeValor_Drained_EventScript_SaturnDefeated
-	release
+	msgbox LakeValor_Drained_Text_SaturnIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_COMMANDER_SATURN_VALOR, LakeValor_Drained_Text_SaturnDefeat
+	goto LakeValor_Drained_EventScript_SaturnDefeated
 	end
 
 LakeValor_Drained_EventScript_SaturnDefeated::
 	setflag FLAG_DEFEATED_SATURN_LAKE_VALOR
-	msgbox LakeValor_Drained_Text_SaturnAfter, MSGBOX_DEFAULT
+	msgbox LakeValor_Drained_Text_SaturnLeave, MSGBOX_DEFAULT
 	closemessage
-	applymovement LOCALID_LAKE_VALOR_SATURN, LakeValor_Drained_Movement_CommanderLeave
-	applymovement LOCALID_LAKE_VALOR_GRUNT1, LakeValor_Drained_Movement_CommanderLeave
-	applymovement LOCALID_LAKE_VALOR_GRUNT2, LakeValor_Drained_Movement_CommanderLeave
-	applymovement LOCALID_LAKE_VALOR_GRUNT3, LakeValor_Drained_Movement_CommanderLeave
-	waitmovement 0
-	removeobject LOCALID_LAKE_VALOR_SATURN
-	removeobject LOCALID_LAKE_VALOR_GRUNT1
-	removeobject LOCALID_LAKE_VALOR_GRUNT2
-	removeobject LOCALID_LAKE_VALOR_GRUNT3
+	fadescreen FADE_TO_BLACK
 	setflag FLAG_HIDE_LAKE_VALOR_SATURN
 	setflag FLAG_HIDE_LAKE_VALOR_GRUNTS
-	@ Platinum: Verity Galactic (Mars/grunts) and Acuity Jupiter unlock after Saturn.
-	clearflag FLAG_HIDE_LAKE_VERITY_TEAM_GALACTIC
-	clearflag FLAG_HIDE_LAKE_ACUITY_JUPITER
+	removeobject LOCALID_LAKE_VALOR_SATURN
+	fadescreen FADE_FROM_BLACK
 	release
 	end
-
-LakeValor_Drained_Movement_CommanderLeave:
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	walk_down
-	step_end
 
 LakeValor_Drained_EventScript_SaturnAfter::
 	msgbox LakeValor_Drained_Text_SaturnAfter, MSGBOX_DEFAULT
@@ -309,13 +123,20 @@ LakeValor_Drained_EventScript_SaturnAfter::
 	end
 
 LakeValor_Drained_Text_SaturnIntro:
-	.string "SATURN: The lake answers our call.\n"
-	.string "You are too late to matter.$"
+	.string "So a Trainer followed the blast.\n"
+	.string "I am Saturn, of Team Galactic.\p"
+	.string "This lake has already served its\n"
+	.string "purpose. You will not undo our work.$"
 
 LakeValor_Drained_Text_SaturnDefeat:
-	.string "A temporary setback...$"
+	.string "A setback... nothing more.$"
+
+LakeValor_Drained_Text_SaturnLeave:
+	.string "The cavern behind me can wait.\n"
+	.string "We already took what we needed.\p"
+	.string "Don't mistake one loss for the end\n"
+	.string "of this plan.$"
 
 LakeValor_Drained_Text_SaturnAfter:
-	.string "SATURN: The other lakes await.\n"
-	.string "Snowpoint's lake will be next on the list.$"
-
+	.string "Saturn is already gone.\n"
+	.string "The cavern stays sealed for now.$"

@@ -10276,7 +10276,7 @@
       "width": 64,
       "height": 64,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Pacifidlog",
+      "secondary_tileset": "gTileset_Mauville",
       "border_filepath": "data/layouts/LakeValor_Drained/border.bin",
       "blockdata_filepath": "data/layouts/LakeValor_Drained/map.bin",
       "layout_version": "emerald"
@@ -11643,6 +11643,17 @@
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/SolaceonRuins_Interior/border.bin",
       "blockdata_filepath": "data/layouts/SolaceonRuins_Interior/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_LAKE_VALOR_NORMAL",
+      "name": "LakeValor_Normal_Layout",
+      "width": 64,
+      "height": 64,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mauville",
+      "border_filepath": "data/layouts/LakeValor_Normal/border.bin",
+      "blockdata_filepath": "data/layouts/LakeValor_Normal/map.bin",
       "layout_version": "emerald"
     }
   ]
