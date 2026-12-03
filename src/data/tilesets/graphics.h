@@ -67,7 +67,7 @@ const u16 gTilesetPalettes_Petalburg[][16] =
 };
 
 
-const u32 gTilesetTiles_SinnohCliffs[] = INCGFX_U32("data/tilesets/secondary/sinnoh_cliffs/tiles.png", ".4bpp.fastSmol", "-num_tiles 263 -Wnum_tiles");
+const u32 gTilesetTiles_SinnohCliffs[] = INCGFX_U32("data/tilesets/secondary/sinnoh_cliffs/tiles.png", ".4bpp.fastSmol", "-num_tiles 267 -Wnum_tiles");
 
 const u16 gTilesetPalettes_SinnohCliffs[][16] =
 {
