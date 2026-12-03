@@ -296,6 +296,7 @@ gStdScripts_End::
 	.include "data/maps/SolaceonTown_NortheastHouse/scripts.inc"
 	.include "data/maps/SolaceonTown_EastHouse/scripts.inc"
 	.include "data/maps/SolaceonRuins_ExteriorGate/scripts.inc"
+	.include "data/maps/SolaceonRuins_Interior/scripts.inc"
 	.include "data/maps/Route210_South/scripts.inc"
 	.include "data/maps/Route210_CafeCabin/scripts.inc"
 	.include "data/maps/Route215/scripts.inc"

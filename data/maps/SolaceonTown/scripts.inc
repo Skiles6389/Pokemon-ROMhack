@@ -75,8 +75,8 @@ SolaceonTown_Text_TownSign:
 	.string "A town of warm hearts and quiet ruins$"
 
 SolaceonTown_Text_DayCareSign:
-	.string "POKéMON DAY CARE\n"
-	.string "Let us raise your partners$"
+	.string "SOLACEON DAY CARE\n"
+	.string "Leave a partner. We handle the rest.$"
 
 SolaceonTown_Text_NewsPressSign:
 	.string "SOLACEON NEWS PRESS\n"

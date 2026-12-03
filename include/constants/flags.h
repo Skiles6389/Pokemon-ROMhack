@@ -783,6 +783,14 @@
 #define FLAG_HIDE_ROUTE_101_BIRCH_STARTERS_BAG                      0x2BC
 #define FLAG_HIDE_APPRENTICE                                        0x2BD
 #define FLAG_HIDE_POKEMON_CENTER_2F_MYSTERY_GIFT_MAN                0x2BE
+#define FLAG_HIDDEN_ITEM_ROUTE209_SUPER_POTION                      0x2BF // m58
+#define FLAG_HIDDEN_ITEM_ROUTE209_REVIVE                            0x2C0 // m58
+#define FLAG_HIDDEN_ITEM_ROUTE209_HONEY                             0x2C1 // m58
+#define FLAG_HIDDEN_ITEM_ROUTE209_HEART_SCALE                       0x2C2 // m58
+#define FLAG_HIDDEN_ITEM_SOLACEON_TOWN_PP_UP                        0x2C3 // m58
+#define FLAG_HIDDEN_ITEM_ROUTE210_SOUTH_GREAT_BALL                  0x2C4 // m58
+#define FLAG_HIDDEN_ITEM_ROUTE210_SOUTH_SUPER_POTION                0x2C5 // m58
+#define FLAG_HIDDEN_ITEM_ROUTE210_SOUTH_FULL_HEAL                   0x2C6 // m58
 #define FLAG_HIDE_BATTLE_TOWER_MULTI_BATTLE_PARTNER_1               0x2C7
 #define FLAG_HIDE_BATTLE_TOWER_MULTI_BATTLE_PARTNER_2               0x2C8
 #define FLAG_HIDE_BATTLE_TOWER_MULTI_BATTLE_PARTNER_3               0x2C9
@@ -1365,7 +1373,7 @@
 #define FLAG_SYS_POKEMON_GET                         (SYSTEM_FLAGS + 0x0) // was FLAG_0x860 at MAX=864
 #define FLAG_SYS_POKEDEX_GET                         (SYSTEM_FLAGS + 0x1)
 #define FLAG_SYS_POKENAV_GET                         (SYSTEM_FLAGS + 0x2)
-#define FLAG_UNUSED_0x863                            (SYSTEM_FLAGS + 0x3) // Unused Flag
+#define FLAG_HIDDEN_ITEM_ROUTE210_SOUTH_ETHER         (SYSTEM_FLAGS + 0x3) // m58 (was FLAG_UNUSED_0x863)
 #define FLAG_SYS_GAME_CLEAR                          (SYSTEM_FLAGS + 0x4)
 #define FLAG_SYS_CHAT_USED                           (SYSTEM_FLAGS + 0x5)
 #define FLAG_UNLOCKED_TRENDY_SAYINGS                 (SYSTEM_FLAGS + 0x6)
@@ -1406,7 +1414,7 @@
 #define FLAG_HIDE_HEARTHOME_CITY_BUNEARY            (SYSTEM_FLAGS + 0x22) // m57: set after Keira scene
 #define FLAG_HIDE_HEARTHOME_CITY_GYM_GUIDE          (SYSTEM_FLAGS + 0x23) // m57: unused unless gym opens
 #define FLAG_HIDE_HEARTHOME_CITY_ROUTE_209_BLOCKADE (SYSTEM_FLAGS + 0x24) // m57: keep shown this milestone
-#define FLAG_UNUSED_0x885                           (SYSTEM_FLAGS + 0x25) // Unused Flag
+#define FLAG_HIDDEN_ITEM_ROUTE210_SOUTH_RARE_CANDY  (SYSTEM_FLAGS + 0x25) // m58 (was FLAG_UNUSED_0x885)
 #define FLAG_UNUSED_0x886                           (SYSTEM_FLAGS + 0x26) // Unused Flag
 #define FLAG_UNUSED_0x887                           (SYSTEM_FLAGS + 0x27) // Unused Flag
 

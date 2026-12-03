@@ -11633,6 +11633,17 @@
       "border_filepath": "data/layouts/AmitySquare/border.bin",
       "blockdata_filepath": "data/layouts/AmitySquare/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SOLACEON_RUINS_INTERIOR",
+      "name": "SolaceonRuins_Interior_Layout",
+      "width": 20,
+      "height": 14,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/SolaceonRuins_Interior/border.bin",
+      "blockdata_filepath": "data/layouts/SolaceonRuins_Interior/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
