@@ -33,35 +33,22 @@
   ],
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_HIKER",
-      "x": 52,
-      "y": 53,
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
+      "x": 43,
+      "y": 46,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "ValorLakefront_EventScript_EastWorker",
-      "flag": "0"
-    },
-    {
-      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
-      "x": 36,
-      "y": 50,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-      "movement_range_x": 2,
-      "movement_range_y": 1,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "ValorLakefront_EventScript_Tourist",
+      "script": "ValorLakefront_EventScript_SuiteWoman",
       "flag": "0"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_MAN_1",
-      "x": 28,
-      "y": 46,
+      "x": 47,
+      "y": 54,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
@@ -72,42 +59,29 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL",
-      "x": 41,
-      "y": 42,
+      "graphics_id": "OBJ_EVENT_GFX_BEAUTY",
+      "x": 52,
+      "y": 52,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
-      "movement_range_x": 2,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "ValorLakefront_EventScript_Kid",
+      "script": "ValorLakefront_EventScript_EastWorker",
       "flag": "0"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_OLD_WOMAN",
-      "x": 20,
-      "y": 52,
+      "x": 51,
+      "y": 41,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "ValorLakefront_EventScript_OldWoman",
-      "flag": "0"
-    },
-    {
-      "graphics_id": "OBJ_EVENT_GFX_COOK",
-      "x": 33,
-      "y": 55,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "ValorLakefront_EventScript_CookOutside",
       "flag": "0"
     },
     {
@@ -120,33 +94,20 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "ValorLakefront_EventScript_PlatNpc0",
+      "script": "ValorLakefront_EventScript_LakeKid",
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_GIRL_1",
+      "graphics_id": "OBJ_EVENT_GFX_CAMERAMAN",
       "x": 46,
       "y": 24,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-      "movement_range_x": 1,
-      "movement_range_y": 1,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "ValorLakefront_EventScript_PlatNpc1",
-      "flag": "0"
-    },
-    {
-      "graphics_id": "OBJ_EVENT_GFX_MAN_2",
-      "x": 47,
-      "y": 54,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-      "movement_range_x": 1,
-      "movement_range_y": 1,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "ValorLakefront_EventScript_PlatNpc3",
+      "script": "ValorLakefront_EventScript_LakeWatcher",
       "flag": "0"
     },
     {
@@ -158,9 +119,9 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_POTION",
+      "trainer_sight_or_berry_tree_id": "ITEM_TM85",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_ITEM_VALORLAKEFRONT_V06_0"
+      "flag": "FLAG_ITEM_VALOR_TM85"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
@@ -171,22 +132,22 @@
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_POTION",
+      "trainer_sight_or_berry_tree_id": "ITEM_ULTRA_BALL",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_ITEM_VALORLAKEFRONT_V06_1"
+      "flag": "FLAG_ITEM_VALOR_ULTRA_BALL"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 40,
-      "y": 44,
+      "x": 38,
+      "y": 42,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_POTION",
+      "trainer_sight_or_berry_tree_id": "ITEM_IRON",
       "script": "Common_EventScript_FindItem",
-      "flag": "FLAG_ITEM_VALORLAKEFRONT_V06_2"
+      "flag": "FLAG_ITEM_VALOR_IRON"
     }
   ],
   "warp_events": [
@@ -247,60 +208,39 @@
       "dest_warp_id": "1"
     }
   ],
-  "coord_events": [
-    {
-      "type": "trigger",
-      "x": 45,
-      "y": 24,
-      "elevation": 0,
-      "var": "VAR_TEMP_0",
-      "var_value": "0",
-      "script": "ValorLakefront_EventScript_LakeComingSoon"
-    },
-    {
-      "type": "trigger",
-      "x": 45,
-      "y": 25,
-      "elevation": 0,
-      "var": "VAR_TEMP_0",
-      "var_value": "0",
-      "script": "ValorLakefront_EventScript_LakeComingSoon"
-    },
-    {
-      "type": "trigger",
-      "x": 44,
-      "y": 24,
-      "elevation": 0,
-      "var": "VAR_TEMP_0",
-      "var_value": "0",
-      "script": "ValorLakefront_EventScript_LakeComingSoon"
-    },
-    {
-      "type": "trigger",
-      "x": 46,
-      "y": 24,
-      "elevation": 0,
-      "var": "VAR_TEMP_0",
-      "var_value": "0",
-      "script": "ValorLakefront_EventScript_LakeComingSoon"
-    }
-  ],
+  "coord_events": [],
   "bg_events": [
     {
       "type": "sign",
-      "x": 30,
-      "y": 48,
-      "elevation": 0,
+      "x": 32,
+      "y": 56,
+      "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "ValorLakefront_EventScript_ResortSign"
     },
     {
-      "type": "sign",
-      "x": 40,
-      "y": 41,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "ValorLakefront_EventScript_HotelSign"
+      "type": "hidden_item",
+      "x": 48,
+      "y": 58,
+      "elevation": 3,
+      "item": "ITEM_PP_UP",
+      "flag": "FLAG_HIDDEN_ITEM_VALOR_PP_UP"
+    },
+    {
+      "type": "hidden_item",
+      "x": 58,
+      "y": 37,
+      "elevation": 3,
+      "item": "ITEM_BIG_MUSHROOM",
+      "flag": "FLAG_HIDDEN_ITEM_VALOR_BIG_MUSHROOM"
+    },
+    {
+      "type": "hidden_item",
+      "x": 44,
+      "y": 9,
+      "elevation": 3,
+      "item": "ITEM_SUN_STONE",
+      "flag": "FLAG_HIDDEN_ITEM_VALOR_SUN_STONE"
     }
   ]
 }

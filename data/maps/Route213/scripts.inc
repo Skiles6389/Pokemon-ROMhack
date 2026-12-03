@@ -232,3 +232,51 @@ Route213_EventScript_PlatNpc9_Text:
 	.string "These roads keep surprising me.\n"
 	.string "Every corner hides another path.$"
 
+
+Route213_EventScript_ArrowSign::
+	msgbox Route213_Text_ArrowSign, MSGBOX_SIGN
+	end
+
+Route213_Text_ArrowSign:
+	.string "ROUTE 213\n"
+	.string "East: Hotel Grand Lake$"
+
+Route213_EventScript_FootstepSign::
+	msgbox Route213_Text_FootstepSign, MSGBOX_SIGN
+	end
+
+Route213_Text_FootstepSign:
+	.string "DR. FOOTSTEP'S HOUSE\n"
+	.string "Show a Pokémon you truly know.$"
+
+Route213_EventScript_BeachWalker::
+	msgbox Route213_Text_BeachWalker, MSGBOX_NPC
+	end
+
+Route213_Text_BeachWalker:
+	.string "Sand, surf, and a hotel up the\n"
+	.string "hill… I could stay a week.$"
+
+Route213_EventScript_CliffWatcher::
+	msgbox Route213_Text_CliffWatcher, MSGBOX_NPC
+	end
+
+Route213_Text_CliffWatcher:
+	.string "Those rocks out on the water look\n"
+	.string "close. They're farther than they seem.$"
+
+Route213_EventScript_VillaKid::
+	msgbox Route213_Text_VillaKid, MSGBOX_NPC
+	end
+
+Route213_Text_VillaKid:
+	.string "Our villa sits above the beach.\n"
+	.string "I can hear the waves from bed!$"
+
+Route213_EventScript_HillKid::
+	msgbox Route213_Text_HillKid, MSGBOX_NPC
+	end
+
+Route213_Text_HillKid:
+	.string "I climbed this hill just to look\n"
+	.string "at the ocean. Worth it!$"

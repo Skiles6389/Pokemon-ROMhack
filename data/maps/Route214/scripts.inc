@@ -233,3 +233,11 @@ Route214_EventScript_PiCarlos_After:
 	.string "I will file this under lessons\n"
 	.string "learned the hard way.$"
 
+
+Route214_EventScript_SouthSign::
+	msgbox Route214_Text_SouthSign, MSGBOX_SIGN
+	end
+
+Route214_Text_SouthSign:
+	.string "ROUTE 214\n"
+	.string "South: Valor Lakefront$"

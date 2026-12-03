@@ -108,3 +108,27 @@ ValorLakefront_EventScript_PlatNpc3_Text:
 	.string "These roads keep surprising me.\n"
 	.string "Every corner hides another path.$"
 
+
+ValorLakefront_EventScript_SuiteWoman::
+	msgbox ValorLakefront_Text_SuiteWoman, MSGBOX_NPC
+	end
+
+ValorLakefront_Text_SuiteWoman:
+	.string "I dropped a key near the hotel.\n"
+	.string "If you spot it, I'll make it up to you.$"
+
+ValorLakefront_EventScript_LakeKid::
+	msgbox ValorLakefront_Text_LakeKid, MSGBOX_NPC
+	end
+
+ValorLakefront_Text_LakeKid:
+	.string "The lake looks smaller than I\n"
+	.string "remember. Did someone drain it?$"
+
+ValorLakefront_EventScript_LakeWatcher::
+	msgbox ValorLakefront_Text_LakeWatcher, MSGBOX_NPC
+	end
+
+ValorLakefront_Text_LakeWatcher:
+	.string "Stay back from the mouth of the\n"
+	.string "lake. Something's going on inside.$"
