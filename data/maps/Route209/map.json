@@ -366,7 +366,7 @@
     {
       "type": "sign",
       "x": 52,
-      "y": 37,
+      "y": 38,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route209_EventScript_TrainerTips"
