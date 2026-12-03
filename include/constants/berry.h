@@ -155,7 +155,7 @@ enum __attribute__((__packed__)) Flavor
 
 // Remainder are unused
 
-#define BERRY_TREES_COUNT 136
+#define BERRY_TREES_COUNT 144
 
 #endif // GUARD_CONSTANTS_BERRY_H
 #define BERRY_TREE_ROUTE_206_1    100
@@ -191,3 +191,16 @@ enum __attribute__((__packed__)) Flavor
 #define BERRY_TREE_ROUTE_211_EAST_2   129
 #define BERRY_TREE_ROUTE_211_EAST_3   130
 #define BERRY_TREE_ROUTE_211_EAST_4   131
+#define BERRY_TREE_ROUTE_212_NORTH_1  132
+#define BERRY_TREE_ROUTE_212_NORTH_2  133
+#define BERRY_TREE_ROUTE_212_NORTH_3  134
+#define BERRY_TREE_ROUTE_212_NORTH_4  135
+#define BERRY_TREE_ROUTE_212_SOUTH_1  136
+#define BERRY_TREE_ROUTE_212_SOUTH_2  137
+#define BERRY_TREE_ROUTE_212_SOUTH_3  138
+#define BERRY_TREE_ROUTE_212_SOUTH_4  139
+#define BERRY_TREE_PASTORIA_1         140
+#define BERRY_TREE_PASTORIA_2         141
+#define BERRY_TREE_PASTORIA_3         142
+#define BERRY_TREE_PASTORIA_4         143
+

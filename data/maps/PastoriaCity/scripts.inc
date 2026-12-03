@@ -261,9 +261,8 @@ PastoriaCity_EventScript_GymSign::
 	end
 
 PastoriaCity_Text_GymSign:
-	.string "PASTORIA CITY POKéMON GYM\n"
-	.string "LEADER: CRASHER WAKE\l"
-	.string "A Man Who Swims with the Tides!$"
+	.string "PASTORIA GYM\n"
+	.string "Leader: Wake, the water ace.$"
 
 PastoriaCity_EventScript_CitySign::
 	msgbox PastoriaCity_Text_CitySign, MSGBOX_SIGN
@@ -271,7 +270,7 @@ PastoriaCity_EventScript_CitySign::
 
 PastoriaCity_Text_CitySign:
 	.string "PASTORIA CITY\n"
-	.string "The moist, marshy city of water$"
+	.string "Canals, mist, and a gate to the marsh.$"
 
 PastoriaCity_EventScript_MarshSign::
 	msgbox PastoriaCity_Text_MarshSign, MSGBOX_SIGN
@@ -280,67 +279,12 @@ PastoriaCity_EventScript_MarshSign::
 PastoriaCity_Text_MarshSign:
 	.string "GREAT MARSH GATE\n"
 	.string "Safari tours temporarily closed$"
-PastoriaCity_EventScript_PlatNpc0::
-	msgbox PastoriaCity_EventScript_PlatNpc0_Text, MSGBOX_NPC
+
+
+PastoriaCity_EventScript_CanalSign::
+	msgbox PastoriaCity_Text_CanalSign, MSGBOX_SIGN
 	end
 
-PastoriaCity_EventScript_PlatNpc0_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-PastoriaCity_EventScript_PlatNpc1::
-	msgbox PastoriaCity_EventScript_PlatNpc1_Text, MSGBOX_NPC
-	end
-
-PastoriaCity_EventScript_PlatNpc1_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-PastoriaCity_EventScript_PlatNpc2::
-	msgbox PastoriaCity_EventScript_PlatNpc2_Text, MSGBOX_NPC
-	end
-
-PastoriaCity_EventScript_PlatNpc2_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-PastoriaCity_EventScript_PlatNpc5::
-	msgbox PastoriaCity_EventScript_PlatNpc5_Text, MSGBOX_NPC
-	end
-
-PastoriaCity_EventScript_PlatNpc5_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-PastoriaCity_EventScript_PlatNpc7::
-	msgbox PastoriaCity_EventScript_PlatNpc7_Text, MSGBOX_NPC
-	end
-
-PastoriaCity_EventScript_PlatNpc7_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-PastoriaCity_EventScript_PlatNpc9::
-	msgbox PastoriaCity_EventScript_PlatNpc9_Text, MSGBOX_NPC
-	end
-
-PastoriaCity_EventScript_PlatNpc9_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-PastoriaCity_EventScript_PlatNpc12::
-	msgbox PastoriaCity_EventScript_PlatNpc12_Text, MSGBOX_NPC
-	end
-
-PastoriaCity_EventScript_PlatNpc12_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
-PastoriaCity_EventScript_PlatNpc13::
-	msgbox PastoriaCity_EventScript_PlatNpc13_Text, MSGBOX_NPC
-	end
-
-PastoriaCity_EventScript_PlatNpc13_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
-
+PastoriaCity_Text_CanalSign:
+	.string "The canal runs toward the great\n"
+	.string "marsh. Boats stay moored in town.$"

@@ -178,13 +178,13 @@ PastoriaCity_Gym_Text_GuideVictory:
 	.string "Great Marsh gate. Worth a look.$"
 
 PastoriaCity_Gym_Text_Statue:
-	.string "PASTORIA CITY POKéMON GYM\n"
-	.string "LEADER: CRASHER WAKE$"
+	.string "PASTORIA GYM\n"
+	.string "Leader: Wake$"
 
 PastoriaCity_Gym_Text_StatueWon:
-	.string "PASTORIA CITY POKéMON GYM\n"
-	.string "LEADER: CRASHER WAKE\p"
-	.string "Certified Trainers:\n"
+	.string "PASTORIA GYM\n"
+	.string "Leader: Wake\p"
+	.string "Trainers who won here:\n"
 	.string "{PLAYER}$"
 
 PastoriaCity_Gym_Text_WakeIntro:
@@ -205,10 +205,10 @@ PastoriaCity_Gym_Text_ReceivedFenBadge:
 	.string "from CRASHER WAKE!$"
 
 PastoriaCity_Gym_Text_FenBadgeInfo:
-	.string "With the FEN BADGE, POKéMON up to\n"
-	.string "Lv. 50 will obey you without fuss.\p"
-	.string "And take this--my favorite rainy-\n"
-	.string "day technique!$"
+	.string "That badge means mid-level POKeMON\n"
+	.string "will listen when you call.\p"
+	.string "And take this rainy-day move.\n"
+	.string "Use it when the fight gets long.$"
 
 PastoriaCity_Gym_Text_ExplainTM:
 	.string "That TM contains BRINE!\p"

@@ -194,226 +194,26 @@ Route212_South_EventScript_ParasolLadySabrina_After:
 	.string "mansion both reward patience.$"
 
 
-Route212_South_EventScript_PlatNpc0::
-	msgbox Route212_South_EventScript_PlatNpc0_Text, MSGBOX_NPC
+Route212_South_EventScript_ArrowSign::
+	msgbox Route212_South_Text_ArrowSign, MSGBOX_SIGN
 	end
 
-Route212_South_EventScript_PlatNpc0_Text:
-	.string "The air here always tastes a little\n"
-	.string "like rain and tall grass.$"
-
-Route212_South_EventScript_PlatNpc1::
-	msgbox Route212_South_EventScript_PlatNpc1_Text, MSGBOX_NPC
+Route212_South_EventScript_BoardSign::
+	msgbox Route212_South_Text_BoardSign, MSGBOX_SIGN
 	end
 
-Route212_South_EventScript_PlatNpc1_Text:
-	.string "The air here always tastes a little\n"
-	.string "like rain and tall grass.$"
-
-Route212_South_EventScript_PlatNpc2::
-	msgbox Route212_South_EventScript_PlatNpc2_Text, MSGBOX_NPC
+Route212_South_EventScript_TipsSign::
+	msgbox Route212_South_Text_TipsSign, MSGBOX_SIGN
 	end
 
-Route212_South_EventScript_PlatNpc2_Text:
-	.string "The air here always tastes a little\n"
-	.string "like rain and tall grass.$"
+Route212_South_Text_ArrowSign:
+	.string "EAST: PASTORIA CITY\n"
+	.string "NORTH: ROUTE 212$"
 
-Route212_South_EventScript_PlatNpc3::
-	msgbox Route212_South_EventScript_PlatNpc3_Text, MSGBOX_NPC
-	end
+Route212_South_Text_BoardSign:
+	.string "A quiet house by the marsh.\n"
+	.string "Please wipe your boots.$"
 
-Route212_South_EventScript_PlatNpc3_Text:
-	.string "The air here always tastes a little\n"
-	.string "like rain and tall grass.$"
-
-Route212_South_EventScript_PlatNpc4::
-	msgbox Route212_South_EventScript_PlatNpc4_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc4_Text:
-	.string "The air here always tastes a little\n"
-	.string "like rain and tall grass.$"
-
-Route212_South_EventScript_PlatNpc5::
-	msgbox Route212_South_EventScript_PlatNpc5_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc5_Text:
-	.string "The air here always tastes a little\n"
-	.string "like rain and tall grass.$"
-
-Route212_South_EventScript_PlatNpc6::
-	msgbox Route212_South_EventScript_PlatNpc6_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc6_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc7::
-	msgbox Route212_South_EventScript_PlatNpc7_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc7_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc8::
-	msgbox Route212_South_EventScript_PlatNpc8_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc8_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc9::
-	msgbox Route212_South_EventScript_PlatNpc9_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc9_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc10::
-	msgbox Route212_South_EventScript_PlatNpc10_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc10_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc11::
-	msgbox Route212_South_EventScript_PlatNpc11_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc11_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc12::
-	msgbox Route212_South_EventScript_PlatNpc12_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc12_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc13::
-	msgbox Route212_South_EventScript_PlatNpc13_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc13_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc14::
-	msgbox Route212_South_EventScript_PlatNpc14_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc14_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc15::
-	msgbox Route212_South_EventScript_PlatNpc15_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc15_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc16::
-	msgbox Route212_South_EventScript_PlatNpc16_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc16_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc17::
-	msgbox Route212_South_EventScript_PlatNpc17_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc17_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc18::
-	msgbox Route212_South_EventScript_PlatNpc18_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc18_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc19::
-	msgbox Route212_South_EventScript_PlatNpc19_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc19_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc20::
-	msgbox Route212_South_EventScript_PlatNpc20_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc20_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc21::
-	msgbox Route212_South_EventScript_PlatNpc21_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc21_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc22::
-	msgbox Route212_South_EventScript_PlatNpc22_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc22_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc23::
-	msgbox Route212_South_EventScript_PlatNpc23_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc23_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc24::
-	msgbox Route212_South_EventScript_PlatNpc24_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc24_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc25::
-	msgbox Route212_South_EventScript_PlatNpc25_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc25_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc26::
-	msgbox Route212_South_EventScript_PlatNpc26_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc26_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
-
-Route212_South_EventScript_PlatNpc27::
-	msgbox Route212_South_EventScript_PlatNpc27_Text, MSGBOX_NPC
-	end
-
-Route212_South_EventScript_PlatNpc27_Text:
-	.string "Routes like this reward a steady\n"
-	.string "pace and a full party.$"
+Route212_South_Text_TipsSign:
+	.string "TIP: Rain makes the boards slick.\n"
+	.string "Cross slowly, and keep to the path.$"
