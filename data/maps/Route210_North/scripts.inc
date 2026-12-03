@@ -2,298 +2,193 @@ Route210_North_MapScripts::
 	.byte 0
 
 Route210_North_EventScript_AceErnest_0::
-	trainerbattle_single TRAINER_ACE_TRAINER_ERNEST, Route210_North_EventScript_AceErnest_0_Intro, Route210_North_EventScript_AceErnest_0_Defeat
-	msgbox Route210_North_EventScript_AceErnest_0_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_ACE_TRAINER_ERNEST, Route210_North_Text_ErnestIntro, Route210_North_Text_ErnestDefeat
+	msgbox Route210_North_Text_ErnestAfter, MSGBOX_AUTOCLOSE
 	end
-
-Route210_North_EventScript_AceErnest_0_Intro:
-	.string "Fog or clear skies, I still want\n"
-	.string "a proper battle.$"
-
-Route210_North_EventScript_AceErnest_0_Defeat:
-	.string "You cut through that cleanly.$"
-
-Route210_North_EventScript_AceErnest_0_After:
-	.string "Celestic is just west of here.\n"
-	.string "Mind the mist on the cliffs.$"
 
 Route210_North_EventScript_AceAlyssa_1::
-	trainerbattle_single TRAINER_ACE_TRAINER_ALYSSA, Route210_North_EventScript_AceAlyssa_1_Intro, Route210_North_EventScript_AceAlyssa_1_Defeat
-	msgbox Route210_North_EventScript_AceAlyssa_1_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_ACE_TRAINER_ALYSSA, Route210_North_Text_AlyssaIntro, Route210_North_Text_AlyssaDefeat
+	msgbox Route210_North_Text_AlyssaAfter, MSGBOX_AUTOCLOSE
 	end
-
-Route210_North_EventScript_AceAlyssa_1_Intro:
-	.string "Fog or clear skies, I still want\n"
-	.string "a proper battle.$"
-
-Route210_North_EventScript_AceAlyssa_1_Defeat:
-	.string "You cut through that cleanly.$"
-
-Route210_North_EventScript_AceAlyssa_1_After:
-	.string "Celestic is just west of here.\n"
-	.string "Mind the mist on the cliffs.$"
 
 Route210_North_EventScript_NinjaBoyJoel_2::
-	trainerbattle_single TRAINER_NINJA_BOY_JOEL, Route210_North_EventScript_NinjaBoyJoel_2_Intro, Route210_North_EventScript_NinjaBoyJoel_2_Defeat
-	msgbox Route210_North_EventScript_NinjaBoyJoel_2_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_NINJA_BOY_JOEL, Route210_North_Text_JoelIntro, Route210_North_Text_JoelDefeat
+	msgbox Route210_North_Text_JoelAfter, MSGBOX_AUTOCLOSE
 	end
-
-Route210_North_EventScript_NinjaBoyJoel_2_Intro:
-	.string "Fog or clear skies, I still want\n"
-	.string "a proper battle.$"
-
-Route210_North_EventScript_NinjaBoyJoel_2_Defeat:
-	.string "You cut through that cleanly.$"
-
-Route210_North_EventScript_NinjaBoyJoel_2_After:
-	.string "Celestic is just west of here.\n"
-	.string "Mind the mist on the cliffs.$"
 
 Route210_North_EventScript_NinjaBoyNathan_3::
-	trainerbattle_single TRAINER_NINJA_BOY_NATHAN, Route210_North_EventScript_NinjaBoyNathan_3_Intro, Route210_North_EventScript_NinjaBoyNathan_3_Defeat
-	msgbox Route210_North_EventScript_NinjaBoyNathan_3_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_NINJA_BOY_NATHAN, Route210_North_Text_NathanIntro, Route210_North_Text_NathanDefeat
+	msgbox Route210_North_Text_NathanAfter, MSGBOX_AUTOCLOSE
 	end
-
-Route210_North_EventScript_NinjaBoyNathan_3_Intro:
-	.string "Fog or clear skies, I still want\n"
-	.string "a proper battle.$"
-
-Route210_North_EventScript_NinjaBoyNathan_3_Defeat:
-	.string "You cut through that cleanly.$"
-
-Route210_North_EventScript_NinjaBoyNathan_3_After:
-	.string "Celestic is just west of here.\n"
-	.string "Mind the mist on the cliffs.$"
 
 Route210_North_EventScript_NinjaBoyDavido_4::
-	trainerbattle_single TRAINER_NINJA_BOY_DAVIDO, Route210_North_EventScript_NinjaBoyDavido_4_Intro, Route210_North_EventScript_NinjaBoyDavido_4_Defeat
-	msgbox Route210_North_EventScript_NinjaBoyDavido_4_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_NINJA_BOY_DAVIDO, Route210_North_Text_DavidoIntro, Route210_North_Text_DavidoDefeat
+	msgbox Route210_North_Text_DavidoAfter, MSGBOX_AUTOCLOSE
 	end
-
-Route210_North_EventScript_NinjaBoyDavido_4_Intro:
-	.string "Fog or clear skies, I still want\n"
-	.string "a proper battle.$"
-
-Route210_North_EventScript_NinjaBoyDavido_4_Defeat:
-	.string "You cut through that cleanly.$"
-
-Route210_North_EventScript_NinjaBoyDavido_4_After:
-	.string "Celestic is just west of here.\n"
-	.string "Mind the mist on the cliffs.$"
 
 Route210_North_EventScript_DragonTamerPatrick_5::
-	trainerbattle_single TRAINER_DRAGON_TAMER_PATRICK, Route210_North_EventScript_DragonTamerPatrick_5_Intro, Route210_North_EventScript_DragonTamerPatrick_5_Defeat
-	msgbox Route210_North_EventScript_DragonTamerPatrick_5_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_DRAGON_TAMER_PATRICK, Route210_North_Text_PatrickIntro, Route210_North_Text_PatrickDefeat
+	msgbox Route210_North_Text_PatrickAfter, MSGBOX_AUTOCLOSE
 	end
-
-Route210_North_EventScript_DragonTamerPatrick_5_Intro:
-	.string "Fog or clear skies, I still want\n"
-	.string "a proper battle.$"
-
-Route210_North_EventScript_DragonTamerPatrick_5_Defeat:
-	.string "You cut through that cleanly.$"
-
-Route210_North_EventScript_DragonTamerPatrick_5_After:
-	.string "Celestic is just west of here.\n"
-	.string "Mind the mist on the cliffs.$"
 
 Route210_North_EventScript_BirdKeeperBrianna_6::
-	trainerbattle_single TRAINER_BIRD_KEEPER_BRIANNA, Route210_North_EventScript_BirdKeeperBrianna_6_Intro, Route210_North_EventScript_BirdKeeperBrianna_6_Defeat
-	msgbox Route210_North_EventScript_BirdKeeperBrianna_6_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_BIRD_KEEPER_BRIANNA, Route210_North_Text_BriannaIntro, Route210_North_Text_BriannaDefeat
+	msgbox Route210_North_Text_BriannaAfter, MSGBOX_AUTOCLOSE
 	end
 
-Route210_North_EventScript_BirdKeeperBrianna_6_Intro:
-	.string "Fog or clear skies, I still want\n"
-	.string "a proper battle.$"
-
-Route210_North_EventScript_BirdKeeperBrianna_6_Defeat:
-	.string "You cut through that cleanly.$"
-
-Route210_North_EventScript_BirdKeeperBrianna_6_After:
-	.string "Celestic is just west of here.\n"
-	.string "Mind the mist on the cliffs.$"
-
-Route210_North_EventScript_DoubleTeamZacAndJen_7::
-	trainerbattle_single TRAINER_DOUBLE_TEAM_ZAC_AND_JEN, Route210_North_EventScript_DoubleTeamZacAndJen_7_Intro, Route210_North_EventScript_DoubleTeamZacAndJen_7_Defeat
-	msgbox Route210_North_EventScript_DoubleTeamZacAndJen_7_After, MSGBOX_AUTOCLOSE
+Route210_North_EventScript_DoubleTeamZacAndJen::
+	trainerbattle_double TRAINER_DOUBLE_TEAM_ZAC_AND_JEN, Route210_North_Text_ZacJenIntro, Route210_North_Text_ZacJenDefeat, Route210_North_Text_ZacJenNotEnough
+	msgbox Route210_North_Text_ZacJenAfter, MSGBOX_AUTOCLOSE
 	end
-
-Route210_North_EventScript_DoubleTeamZacAndJen_7_Intro:
-	.string "Fog or clear skies, I still want\n"
-	.string "a proper battle.$"
-
-Route210_North_EventScript_DoubleTeamZacAndJen_7_Defeat:
-	.string "You cut through that cleanly.$"
-
-Route210_North_EventScript_DoubleTeamZacAndJen_7_After:
-	.string "Celestic is just west of here.\n"
-	.string "Mind the mist on the cliffs.$"
-
-Route210_North_EventScript_DoubleTeamZacAndJen_8::
-	trainerbattle_single TRAINER_DOUBLE_TEAM_ZAC_AND_JEN, Route210_North_EventScript_DoubleTeamZacAndJen_8_Intro, Route210_North_EventScript_DoubleTeamZacAndJen_8_Defeat
-	msgbox Route210_North_EventScript_DoubleTeamZacAndJen_8_After, MSGBOX_AUTOCLOSE
-	end
-
-Route210_North_EventScript_DoubleTeamZacAndJen_8_Intro:
-	.string "Fog or clear skies, I still want\n"
-	.string "a proper battle.$"
-
-Route210_North_EventScript_DoubleTeamZacAndJen_8_Defeat:
-	.string "You cut through that cleanly.$"
-
-Route210_North_EventScript_DoubleTeamZacAndJen_8_After:
-	.string "Celestic is just west of here.\n"
-	.string "Mind the mist on the cliffs.$"
 
 Route210_North_EventScript_VeteranBrian_9::
-	trainerbattle_single TRAINER_VETERAN_BRIAN, Route210_North_EventScript_VeteranBrian_9_Intro, Route210_North_EventScript_VeteranBrian_9_Defeat
-	msgbox Route210_North_EventScript_VeteranBrian_9_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_VETERAN_BRIAN, Route210_North_Text_BrianIntro, Route210_North_Text_BrianDefeat
+	msgbox Route210_North_Text_BrianAfter, MSGBOX_AUTOCLOSE
 	end
-
-Route210_North_EventScript_VeteranBrian_9_Intro:
-	.string "Fog or clear skies, I still want\n"
-	.string "a proper battle.$"
-
-Route210_North_EventScript_VeteranBrian_9_Defeat:
-	.string "You cut through that cleanly.$"
-
-Route210_North_EventScript_VeteranBrian_9_After:
-	.string "Celestic is just west of here.\n"
-	.string "Mind the mist on the cliffs.$"
 
 Route210_North_EventScript_BlackBeltAdam_10::
-	trainerbattle_single TRAINER_BLACK_BELT_ADAM, Route210_North_EventScript_BlackBeltAdam_10_Intro, Route210_North_EventScript_BlackBeltAdam_10_Defeat
-	msgbox Route210_North_EventScript_BlackBeltAdam_10_After, MSGBOX_AUTOCLOSE
+	trainerbattle_single TRAINER_BLACK_BELT_ADAM, Route210_North_Text_AdamIntro, Route210_North_Text_AdamDefeat
+	msgbox Route210_North_Text_AdamAfter, MSGBOX_AUTOCLOSE
 	end
 
-Route210_North_EventScript_BlackBeltAdam_10_Intro:
-	.string "Fog or clear skies, I still want\n"
-	.string "a proper battle.$"
-
-Route210_North_EventScript_BlackBeltAdam_10_Defeat:
-	.string "You cut through that cleanly.$"
-
-Route210_North_EventScript_BlackBeltAdam_10_After:
-	.string "Celestic is just west of here.\n"
-	.string "Mind the mist on the cliffs.$"
-
-Route210_North_EventScript_PlatNpc11::
-	msgbox Route210_North_EventScript_PlatNpc11_Text, MSGBOX_NPC
+Route210_North_EventScript_FogOldMan::
+	msgbox Route210_North_Text_FogOldMan, MSGBOX_NPC
 	end
 
-Route210_North_EventScript_PlatNpc11_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
-
-Route210_North_EventScript_PlatNpc12::
-	msgbox Route210_North_EventScript_PlatNpc12_Text, MSGBOX_NPC
+Route210_North_EventScript_ArrowSign::
+	msgbox Route210_North_Text_ArrowSign, MSGBOX_SIGN
 	end
 
-Route210_North_EventScript_PlatNpc12_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
-
-Route210_North_EventScript_PlatNpc13::
-	msgbox Route210_North_EventScript_PlatNpc13_Text, MSGBOX_NPC
+Route210_North_EventScript_WilmaSign::
+	msgbox Route210_North_Text_WilmaSign, MSGBOX_SIGN
 	end
 
-Route210_North_EventScript_PlatNpc13_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_ErnestIntro:
+	.string "Fog is a poor excuse to let your\n"
+	.string "guard down. Show me your timing.$"
 
-Route210_North_EventScript_PlatNpc14::
-	msgbox Route210_North_EventScript_PlatNpc14_Text, MSGBOX_NPC
-	end
+Route210_North_Text_ErnestDefeat:
+	.string "Clean hits, even in this haze.$"
 
-Route210_North_EventScript_PlatNpc14_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_ErnestAfter:
+	.string "Keep your lantern close. The ridge\n"
+	.string "path twists without warning.$"
 
-Route210_North_EventScript_PlatNpc15::
-	msgbox Route210_North_EventScript_PlatNpc15_Text, MSGBOX_NPC
-	end
+Route210_North_Text_AlyssaIntro:
+	.string "I trained on this slope until the\n"
+	.string "mist felt like a second coat.$"
 
-Route210_North_EventScript_PlatNpc15_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_AlyssaDefeat:
+	.string "You cut through my coverage...$"
 
-Route210_North_EventScript_PlatNpc16::
-	msgbox Route210_North_EventScript_PlatNpc16_Text, MSGBOX_NPC
-	end
+Route210_North_Text_AlyssaAfter:
+	.string "Celestic sits west, if your compass\n"
+	.string "hasn't already given up.$"
 
-Route210_North_EventScript_PlatNpc16_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_JoelIntro:
+	.string "A shadow should never announce\n"
+	.string "itself. You just did.$"
 
-Route210_North_EventScript_PlatNpc17::
-	msgbox Route210_North_EventScript_PlatNpc17_Text, MSGBOX_NPC
-	end
+Route210_North_Text_JoelDefeat:
+	.string "Spotted. How embarrassing.$"
 
-Route210_North_EventScript_PlatNpc17_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_JoelAfter:
+	.string "We drill by the ponds when the fog\n"
+	.string "is thickest. Come back at dusk.$"
 
-Route210_North_EventScript_PlatNpc18::
-	msgbox Route210_North_EventScript_PlatNpc18_Text, MSGBOX_NPC
-	end
+Route210_North_Text_NathanIntro:
+	.string "Leaf, rock, or traveler--if it moves,\n"
+	.string "I am already behind it.$"
 
-Route210_North_EventScript_PlatNpc18_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_NathanDefeat:
+	.string "You moved first. Unfair.$"
 
-Route210_North_EventScript_PlatNpc19::
-	msgbox Route210_North_EventScript_PlatNpc19_Text, MSGBOX_NPC
-	end
+Route210_North_Text_NathanAfter:
+	.string "The old man on the east lawn talks\n"
+	.string "to the fog like it answers him.$"
 
-Route210_North_EventScript_PlatNpc19_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_DavidoIntro:
+	.string "Quiet feet win in weather like this.\n"
+	.string "Yours were a little loud.$"
 
-Route210_North_EventScript_PlatNpc20::
-	msgbox Route210_North_EventScript_PlatNpc20_Text, MSGBOX_NPC
-	end
+Route210_North_Text_DavidoDefeat:
+	.string "Loud, and stronger than I hoped.$"
 
-Route210_North_EventScript_PlatNpc20_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_DavidoAfter:
+	.string "Berries along the north wall grow\n"
+	.string "sweet even in this damp air.$"
 
-Route210_North_EventScript_PlatNpc21::
-	msgbox Route210_North_EventScript_PlatNpc21_Text, MSGBOX_NPC
-	end
+Route210_North_Text_PatrickIntro:
+	.string "Dragons do not fear a little mist.\n"
+	.string "Neither do I.$"
 
-Route210_North_EventScript_PlatNpc21_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_PatrickDefeat:
+	.string "My pride took the worse bruise.$"
 
-Route210_North_EventScript_PlatNpc22::
-	msgbox Route210_North_EventScript_PlatNpc22_Text, MSGBOX_NPC
-	end
+Route210_North_Text_PatrickAfter:
+	.string "Wilma lives on the rise ahead.\n"
+	.string "She has a sharp eye for technique.$"
 
-Route210_North_EventScript_PlatNpc22_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_BriannaIntro:
+	.string "My birds hate flying blind. Let's\n"
+	.string "see if you can use that.$"
 
-Route210_North_EventScript_PlatNpc23::
-	msgbox Route210_North_EventScript_PlatNpc23_Text, MSGBOX_NPC
-	end
+Route210_North_Text_BriannaDefeat:
+	.string "They still found their marks...$"
 
-Route210_North_EventScript_PlatNpc23_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_BriannaAfter:
+	.string "Once the haze lifts, this corridor\n"
+	.string "is a beautiful place to soar.$"
 
-Route210_North_EventScript_PlatNpc24::
-	msgbox Route210_North_EventScript_PlatNpc24_Text, MSGBOX_NPC
-	end
+Route210_North_Text_ZacJenIntro:
+	.string "Two trainers, one plan. Try to\n"
+	.string "keep up with both of us!$"
 
-Route210_North_EventScript_PlatNpc24_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_ZacJenDefeat:
+	.string "We split focus and paid for it.$"
 
-Route210_North_EventScript_PlatNpc25::
-	msgbox Route210_North_EventScript_PlatNpc25_Text, MSGBOX_NPC
-	end
+Route210_North_Text_ZacJenNotEnough:
+	.string "Bring two partners if you want a\n"
+	.string "fair fight against a pair.$"
 
-Route210_North_EventScript_PlatNpc25_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+Route210_North_Text_ZacJenAfter:
+	.string "We practice calls so the fog can't\n"
+	.string "steal our timing from us.$"
 
+Route210_North_Text_BrianIntro:
+	.string "I have walked this fog longer than\n"
+	.string "you've been tying your shoes.$"
+
+Route210_North_Text_BrianDefeat:
+	.string "Youth has a sharper stride today.$"
+
+Route210_North_Text_BrianAfter:
+	.string "Take the west path slowly. The\n"
+	.string "town beyond still keeps old rites.$"
+
+Route210_North_Text_AdamIntro:
+	.string "A good stance cuts fog better than\n"
+	.string "any lamp. Prove yours.$"
+
+Route210_North_Text_AdamDefeat:
+	.string "Solid. I felt that in my heels.$"
+
+Route210_North_Text_AdamAfter:
+	.string "Train here every dawn. The damp\n"
+	.string "makes every step honest.$"
+
+Route210_North_Text_FogOldMan:
+	.string "I stepped off the trail for a\n"
+	.string "minute and the world went white.\p"
+	.string "If you have a partner that can blow\n"
+	.string "this haze aside, the walk is kinder.\p"
+	.string "Until then, follow the dirt and do\n"
+	.string "not chase shapes in the mist.$"
+
+Route210_North_Text_ArrowSign:
+	.string "WEST: Celestic Town\n"
+	.string "SOUTH: Cafe Cabin, Solaceon$"
+
+Route210_North_Text_WilmaSign:
+	.string "WILMA'S HOUSE\n"
+	.string "Visitors with sharp form welcome.$"

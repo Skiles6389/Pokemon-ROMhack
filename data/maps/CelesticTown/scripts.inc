@@ -60,6 +60,52 @@ CelesticTown_Movement_CynthiaLeave:
 	walk_down
 	step_end
 
+CelesticTown_EventScript_Historian::
+	msgbox CelesticTown_Text_Historian, MSGBOX_NPC
+	end
+
+CelesticTown_EventScript_KidFog::
+	msgbox CelesticTown_Text_KidFog, MSGBOX_NPC
+	end
+
+CelesticTown_EventScript_NorthWoman::
+	msgbox CelesticTown_Text_NorthWoman, MSGBOX_NPC
+	end
+
+CelesticTown_EventScript_GrandmaSurf::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_HM_SURF, CelesticTown_EventScript_GrandmaAfter
+	goto_if_unset FLAG_GOT_PASTORIA_HM_DEFOG, CelesticTown_EventScript_GrandmaWait
+	msgbox CelesticTown_Text_GrandmaOffer, MSGBOX_DEFAULT
+	giveitem ITEM_HM_SURF
+	setflag FLAG_RECEIVED_HM_SURF
+	msgbox CelesticTown_Text_GrandmaExplain, MSGBOX_DEFAULT
+	release
+	end
+
+CelesticTown_EventScript_GrandmaWait::
+	msgbox CelesticTown_Text_GrandmaWait, MSGBOX_DEFAULT
+	release
+	end
+
+CelesticTown_EventScript_GrandmaAfter::
+	msgbox CelesticTown_Text_GrandmaAfter, MSGBOX_DEFAULT
+	release
+	end
+
+CelesticTown_EventScript_TownSign::
+	msgbox CelesticTown_Text_TownSign, MSGBOX_SIGN
+	end
+
+CelesticTown_EventScript_ShrineLeft::
+	msgbox CelesticTown_Text_ShrineLeft, MSGBOX_SIGN
+	end
+
+CelesticTown_EventScript_ShrineRight::
+	msgbox CelesticTown_Text_ShrineRight, MSGBOX_SIGN
+	end
+
 CelesticTown_Text_GruntChallenge:
 	.string "TEAM GALACTIC: These ruins are ours.\n"
 	.string "You looking for a beating?$"
@@ -85,121 +131,44 @@ CelesticTown_Text_CynthiaRuins:
 	.string "I'll study the cave etchings next.\n"
 	.string "Meet me again when the lakes stir.$"
 
-CelesticTown_EventScript_PlatNpc0::
-	msgbox CelesticTown_EventScript_PlatNpc0_Text, MSGBOX_NPC
-	end
+CelesticTown_Text_Historian:
+	.string "Every family here keeps a fragment\n"
+	.string "of the mural story in its house.\p"
+	.string "If you listen politely, the elder\n"
+	.string "will tell you the longer version.$"
 
-CelesticTown_EventScript_PlatNpc0_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
+CelesticTown_Text_KidFog:
+	.string "The hike from the cafe is spooky,\n"
+	.string "but the pond here is great for skips.$"
 
-CelesticTown_EventScript_PlatNpc1::
-	msgbox CelesticTown_EventScript_PlatNpc1_Text, MSGBOX_NPC
-	end
-
-CelesticTown_EventScript_PlatNpc1_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
-
-CelesticTown_EventScript_PlatNpc2::
-	msgbox CelesticTown_EventScript_PlatNpc2_Text, MSGBOX_NPC
-	end
-
-CelesticTown_EventScript_PlatNpc2_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
-
-CelesticTown_EventScript_PlatNpc3::
-	msgbox CelesticTown_EventScript_PlatNpc3_Text, MSGBOX_NPC
-	end
-
-CelesticTown_EventScript_PlatNpc3_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
-
-CelesticTown_EventScript_PlatNpc4::
-	msgbox CelesticTown_EventScript_PlatNpc4_Text, MSGBOX_NPC
-	end
-
-CelesticTown_EventScript_PlatNpc4_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
-
-CelesticTown_EventScript_PlatNpc5::
-	msgbox CelesticTown_EventScript_PlatNpc5_Text, MSGBOX_NPC
-	end
-
-CelesticTown_EventScript_PlatNpc5_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
-
-CelesticTown_EventScript_PlatNpc6::
-	msgbox CelesticTown_EventScript_PlatNpc6_Text, MSGBOX_NPC
-	end
-
-CelesticTown_EventScript_PlatNpc6_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
-
-CelesticTown_EventScript_PlatNpc7::
-	msgbox CelesticTown_EventScript_PlatNpc7_Text, MSGBOX_NPC
-	end
-
-CelesticTown_EventScript_PlatNpc7_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
-
-CelesticTown_EventScript_PlatNpc8::
-	msgbox CelesticTown_EventScript_PlatNpc8_Text, MSGBOX_NPC
-	end
-
-CelesticTown_EventScript_PlatNpc8_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
-
-CelesticTown_EventScript_PlatNpc9::
-	msgbox CelesticTown_EventScript_PlatNpc9_Text, MSGBOX_NPC
-	end
-
-CelesticTown_EventScript_PlatNpc9_Text:
-	.string "This fog used to scare me.\n"
-	.string "A strong gust from a POK-MON helps.$"
-
-CelesticTown_EventScript_GrandmaSurf::
-	lock
-	faceplayer
-	goto_if_set FLAG_RECEIVED_HM_SURF, CelesticTown_EventScript_GrandmaAfter
-	goto_if_unset FLAG_GOT_PASTORIA_HM_DEFOG, CelesticTown_EventScript_GrandmaWait
-	msgbox CelesticTown_Text_GrandmaOffer, MSGBOX_DEFAULT
-	giveitem ITEM_HM_SURF
-	setflag FLAG_RECEIVED_HM_SURF
-	msgbox CelesticTown_Text_GrandmaExplain, MSGBOX_DEFAULT
-	release
-	end
-
-CelesticTown_EventScript_GrandmaWait::
-	msgbox CelesticTown_Text_GrandmaWait, MSGBOX_DEFAULT
-	release
-	end
-
-CelesticTown_EventScript_GrandmaAfter::
-	msgbox CelesticTown_Text_GrandmaAfter, MSGBOX_DEFAULT
-	release
-	end
+CelesticTown_Text_NorthWoman:
+	.string "My cousin left for the coast years\n"
+	.string "ago. She still writes about myths.$"
 
 CelesticTown_Text_GrandmaOffer:
-	.string "You cleared the fog to reach us.\n"
-	.string "Take this-the water roads open next.$"
+	.string "You found your way through the mist.\n"
+	.string "Take this--the water roads open next.$"
 
 CelesticTown_Text_GrandmaExplain:
-	.string "HM03 Surf lets a POK-MON ferry you\n"
+	.string "HM03 Surf lets a partner ferry you\n"
 	.string "across deep water. Use it wisely.$"
 
 CelesticTown_Text_GrandmaWait:
-	.string "The cliffs stay misty until someone\n"
-	.string "brings a proper Defog from Pastoria.$"
+	.string "Come back once the sea-town gym has\n"
+	.string "trusted you with its hidden art.$"
 
 CelesticTown_Text_GrandmaAfter:
 	.string "Canalave lies west across the water.\n"
 	.string "Iron Island waits beyond the harbor.$"
 
+CelesticTown_Text_TownSign:
+	.string "CELESTIC TOWN\n"
+	.string "The past lives in the present.$"
+
+CelesticTown_Text_ShrineLeft:
+	.string "A carved plate. Time's flow is\n"
+	.string "drawn as a turning ring.$"
+
+CelesticTown_Text_ShrineRight:
+	.string "A carved plate. Space sits wide,\n"
+	.string "with a gap where a third mark was.$"

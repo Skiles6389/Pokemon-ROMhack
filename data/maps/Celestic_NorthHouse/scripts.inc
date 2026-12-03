@@ -6,4 +6,7 @@ Celestic_NorthHouse_EventScript_Npc::
 	end
 
 Celestic_NorthHouse_EventScript_Npc_Text:
-	.string "Our murals tell older stories than\nany guidebook."
+	.string "I keep the shrine stories for the\n"
+	.string "children, and for travelers who ask.\p"
+	.string "Two titans, time and space, were\n"
+	.string "painted here long before our doors.$"
