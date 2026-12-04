@@ -11868,8 +11868,8 @@
     {
       "id": "LAYOUT_HALL_OF_ORIGIN",
       "name": "HallOfOrigin_Layout",
-      "width": 64,
-      "height": 64,
+      "width": 36,
+      "height": 52,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_SpearPillar",
       "border_filepath": "data/layouts/HallOfOrigin/border.bin",
