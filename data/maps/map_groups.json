@@ -1444,7 +1444,8 @@
     "LakeValor_Drained",
     "ValorCavern",
     "WaywardCave_B1F",
-    "MtCoronet_3F"
+    "MtCoronet_3F",
+    "MtCoronet_OutsideSouth"
   ],
   "gMapGroup_IndoorM21": [
     "PokemonMansion_Stub",

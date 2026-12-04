@@ -11919,6 +11919,17 @@
       "border_filepath": "data/layouts/MtCoronet_3F/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_3F/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_CORONET_OUTSIDE_SOUTH",
+      "name": "MtCoronet_OutsideSouth_Layout",
+      "width": 64,
+      "height": 46,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Rustboro",
+      "border_filepath": "data/layouts/MtCoronet_OutsideSouth/border.bin",
+      "blockdata_filepath": "data/layouts/MtCoronet_OutsideSouth/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

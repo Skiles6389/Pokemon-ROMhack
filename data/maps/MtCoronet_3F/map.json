@@ -56,6 +56,13 @@
       "elevation": 3,
       "dest_map": "MAP_MT_CORONET_2F_STUB",
       "dest_warp_id": "5"
+    },
+    {
+      "x": 3,
+      "y": 29,
+      "elevation": 5,
+      "dest_map": "MAP_MT_CORONET_OUTSIDE_SOUTH",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
