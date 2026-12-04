@@ -11930,6 +11930,17 @@
       "border_filepath": "data/layouts/MtCoronet_OutsideSouth/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_OutsideSouth/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_CORONET_4F_ROOMS12",
+      "name": "MtCoronet_4F_Rooms12_Layout",
+      "width": 64,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/MtCoronet_4F_Rooms12/border.bin",
+      "blockdata_filepath": "data/layouts/MtCoronet_4F_Rooms12/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
