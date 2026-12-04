@@ -104,7 +104,8 @@
     "gMapGroup_IndoorM35Temple",
     "gMapGroup_IndoorM36IronIsland",
     "gMapGroup_IndoorM37Canalave",
-    "gMapGroup_IndoorM38FrontierGate"
+    "gMapGroup_IndoorM38FrontierGate",
+    "gMapGroup_IndoorM39PalPark"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -168,6 +169,10 @@
     "Route201",
     "LakeVerity",
     "SandgemTown",
+    "Route219",
+    "Route220",
+    "Route221",
+    "PalPark",
     "Route202",
     "JubilifeCity",
     "Route203",
@@ -1589,5 +1594,9 @@
   ],
   "gMapGroup_IndoorM38FrontierGate": [
     "BattleFrontier_Gate_Sinnoh"
+  ],
+  "gMapGroup_IndoorM39PalPark": [
+    "Route221_House",
+    "PalPark_Lobby"
   ]
 }

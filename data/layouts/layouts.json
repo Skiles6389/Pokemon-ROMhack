@@ -11721,6 +11721,50 @@
       "border_filepath": "data/layouts/PokemonLeague_Mart/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_Mart/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE219",
+      "name": "Route219_Layout",
+      "width": 32,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/Route219/border.bin",
+      "blockdata_filepath": "data/layouts/Route219/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE220",
+      "name": "Route220_Layout",
+      "width": 64,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/Route220/border.bin",
+      "blockdata_filepath": "data/layouts/Route220/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE221",
+      "name": "Route221_Layout",
+      "width": 96,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/Route221/border.bin",
+      "blockdata_filepath": "data/layouts/Route221/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_PAL_PARK",
+      "name": "PalPark_Layout",
+      "width": 32,
+      "height": 56,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/PalPark/border.bin",
+      "blockdata_filepath": "data/layouts/PalPark/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

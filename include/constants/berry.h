@@ -219,4 +219,9 @@ enum __attribute__((__packed__)) Flavor
 #define BERRY_TREE_ROUTE_218_2        157
 #define BERRY_TREE_ROUTE_218_3        158
 #define BERRY_TREE_ROUTE_218_4        159
+// m72: alias unused Hoenn soil slots (save block is full; Hoenn Route 104 is not on the Sinnoh path)
+#define BERRY_TREE_ROUTE_221_1        BERRY_TREE_ROUTE_104_SOIL_1
+#define BERRY_TREE_ROUTE_221_2        BERRY_TREE_ROUTE_104_SOIL_2
+#define BERRY_TREE_ROUTE_221_3        BERRY_TREE_ROUTE_104_SOIL_3
+#define BERRY_TREE_ROUTE_221_4        BERRY_TREE_ROUTE_104_SOIL_4
 

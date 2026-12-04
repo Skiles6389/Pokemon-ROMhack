@@ -1449,7 +1449,24 @@
 #define TRAINER_GALACTIC_GRUNT_CORONET_E              1091 // m69 Mt. Coronet Peak
 #define TRAINER_GALACTIC_GRUNT_CORONET_F              1092 // m69 Mt. Coronet Peak
 
-#define TRAINERS_COUNT_EMERALD     1093
+
+#define TRAINER_TUBER_TRENTON                     1093 // m72 Route 219
+#define TRAINER_TUBER_MARIEL                      1094 // m72 Route 219
+#define TRAINER_SWIMMER_ERIK                      1095 // m72 Route 220
+#define TRAINER_SWIMMER_VINCENT                   1096 // m72 Route 220
+#define TRAINER_SWIMMER_JESSICA                   1097 // m72 Route 220
+#define TRAINER_SWIMMER_ERICA                     1098 // m72 Route 220
+#define TRAINER_SWIMMER_ADRIAN                    1099 // m72 Route 220
+#define TRAINER_SWIMMER_KATELYN                   1100 // m72 Route 220
+#define TRAINER_SWIMMER_CLAIRE                    1101 // m72 Route 220
+#define TRAINER_SWIMMER_DILLON                    1102 // m72 Route 221
+#define TRAINER_SWIMMER_VANESSA                   1103 // m72 Route 221
+#define TRAINER_FISHERMAN_CORY                    1104 // m72 Route 221
+#define TRAINER_COLLECTOR_IVAN                    1105 // m72 Route 221
+#define TRAINER_ACE_TRAINER_JAKE                  1106 // m72 Route 221
+#define TRAINER_ACE_TRAINER_SHANNON               1107 // m72 Route 221
+
+#define TRAINERS_COUNT_EMERALD     1108
 #define MAX_TRAINERS_COUNT_EMERALD 1024
 
 #if IS_FRLG
