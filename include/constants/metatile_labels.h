@@ -287,6 +287,13 @@
 #define METATILE_General_RoughDeepWater        0x14F
 #define METATILE_General_RoughWater            0x14E
 #define METATILE_General_SandPit_Center        0x121
+#define METATILE_General_LakeValor_Mud           0x1E3
+#define METATILE_General_LakeValor_MudWater_E    0x05C
+#define METATILE_General_LakeValor_MudWater_N    0x02A
+#define METATILE_General_LakeValor_MudWater_NE   0x1A2
+#define METATILE_General_LakeValor_MudWater_NW   0x1B6
+#define METATILE_General_LakeValor_MudWater_S    0x135
+#define METATILE_General_LakeValor_MudWater_W    0x13F
 #define METATILE_General_SecretBase_TreeLeft   0x026
 #define METATILE_General_SecretBase_TreeRight  0x027
 #define METATILE_General_SecretBase_VineLeft   0x036
@@ -364,6 +371,8 @@
 // gTileset_Mauville
 #define METATILE_Mauville_DeepSand_BottomMid  0x259
 #define METATILE_Mauville_DeepSand_Center     0x251
+#define METATILE_Mauville_LakeValor_MudWater_SE  0x3FE
+#define METATILE_Mauville_LakeValor_MudWater_SW  0x3FF
 #define METATILE_Mauville_Door                0x2AC
 #define METATILE_Mauville_Door_BattleTent     0x3D4
 #define METATILE_Mauville_Door_CyclingRoad    0x289
