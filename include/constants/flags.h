@@ -1672,6 +1672,17 @@
 #define FLAG_HIDDEN_ITEM_CANALAVE_BIG_PEARL       (SYSTEM_FLAGS + 0x103) // m64
 #define FLAG_HIDDEN_ITEM_IRON_ISLAND_MAX_POTION   (SYSTEM_FLAGS + 0x104) // m64
 #define FLAG_HIDDEN_ITEM_LAKE_VALOR_HP_UP         (SYSTEM_FLAGS + 0x105) // m65
+#define FLAG_HIDDEN_ITEM_ROUTE216_PP_UP           (SYSTEM_FLAGS + 0x106) // m66
+#define FLAG_HIDDEN_ITEM_ROUTE217_IRON            (SYSTEM_FLAGS + 0x107) // m66
+#define FLAG_HIDDEN_ITEM_ROUTE217_MAX_REVIVE      (SYSTEM_FLAGS + 0x108) // m66
+#define FLAG_HIDDEN_ITEM_ROUTE217_ULTRA_BALL_W    (SYSTEM_FLAGS + 0x109) // m66
+#define FLAG_HIDDEN_ITEM_ROUTE217_ULTRA_BALL_E    (SYSTEM_FLAGS + 0x10A) // m66
+#define FLAG_HIDDEN_ITEM_ROUTE217_REVIVAL_HERB    (SYSTEM_FLAGS + 0x10B) // m66
+#define FLAG_HIDDEN_ITEM_ROUTE217_MAX_REPEL       (SYSTEM_FLAGS + 0x10C) // m66
+#define FLAG_HIDDEN_ITEM_ROUTE217_PROTEIN         (SYSTEM_FLAGS + 0x10D) // m66
+#define FLAG_HIDDEN_ITEM_ROUTE217_MAX_POTION      (SYSTEM_FLAGS + 0x10E) // m66
+#define FLAG_HIDDEN_ITEM_ROUTE217_FULL_HEAL       (SYSTEM_FLAGS + 0x10F) // m66
+#define FLAG_HIDDEN_ITEM_ROUTE217_NUGGET          (SYSTEM_FLAGS + 0x110) // m66
 
 #define FLAG_ITEM_VEILSTONE_FULL_INCENSE          FLAG_ITEM_VEILSTONECITY_V06_0
 #define FLAG_ITEM_VEILSTONE_STAR_PIECE            FLAG_ITEM_VEILSTONECITY_V06_1
@@ -1686,6 +1697,21 @@
 #define FLAG_ITEM_ROUTE218_HYPER_POTION            0x1F7 // m64
 #define FLAG_ITEM_LAKE_VALOR_TM25                  0x1F8 // m65
 #define FLAG_LAKE_VALOR_BOMB_SEEN                  0x1F9 // m65: first enter of drained lake
+
+#define FLAG_ITEM_ROUTE216_TM13                       0x1FA // m66
+#define FLAG_ITEM_ROUTE216_FULL_HEAL                  0x1FB // m66
+#define FLAG_ITEM_ROUTE216_MENTAL_HERB                0x1FC // m66
+#define FLAG_ITEM_ROUTE216_HP_UP                      0x1FD // m66
+#define FLAG_ITEM_ROUTE216_MAX_POTION                 0x1FE // m66
+#define FLAG_ITEM_ROUTE216_REVIVE                     0x1FF // m66
+#define FLAG_ITEM_ROUTE217_NEVER_MELT_ICE             0x200 // m66 (HM08 slot; HM08 is Dive here)
+#define FLAG_ITEM_ROUTE217_IRON                       0x201 // m66
+#define FLAG_ITEM_ROUTE217_TM07                       0x202 // m66
+#define FLAG_ITEM_ROUTE217_BLUE_SHARD                 0x203 // m66
+#define FLAG_ITEM_ROUTE217_ULTRA_BALL                 0x204 // m66
+#define FLAG_ITEM_ROUTE217_RARE_CANDY                 0x205 // m66
+#define FLAG_ITEM_ACUITY_LAKEFRONT_ULTRA_BALL         0x206 // m66
+#define FLAG_ITEM_ACUITY_LAKEFRONT_REAPER_CLOTH       0x207 // m66
 
 #define FLAG_ITEM_ROUTE213_TM40                   FLAG_ITEM_ROUTE213_V06_0
 #define FLAG_ITEM_ROUTE213_YELLOW_SHARD           FLAG_ITEM_ROUTE213_V06_1
@@ -1704,7 +1730,7 @@
 // Daily Flags
 // These flags are cleared once per day
 // The start and end are byte-aligned because the flags are cleared in byte increments
-#define DAILY_FLAGS_START                           (FLAG_HIDDEN_ITEM_LAKE_VALOR_HP_UP + (8 - FLAG_HIDDEN_ITEM_LAKE_VALOR_HP_UP % 8))
+#define DAILY_FLAGS_START                           (FLAG_HIDDEN_ITEM_ROUTE217_NUGGET + (8 - FLAG_HIDDEN_ITEM_ROUTE217_NUGGET % 8))
 #define FLAG_UNUSED_0x920                           (DAILY_FLAGS_START + 0x0)  // Unused Flag
 #define FLAG_DAILY_CONTEST_LOBBY_RECEIVED_BERRY     (DAILY_FLAGS_START + 0x1)
 #define FLAG_DAILY_SECRET_BASE                      (DAILY_FLAGS_START + 0x2)

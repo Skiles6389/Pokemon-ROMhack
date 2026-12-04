@@ -4,7 +4,7 @@
   "layout": "LAYOUT_ACUITY_LAKEFRONT",
   "music": "MUS_PL_ROUTE203",
   "region": "REGION_HOENN",
-  "region_map_section": "MAPSEC_ROUTE_210",
+  "region_map_section": "MAPSEC_ACUITY_LAKEFRONT",
   "requires_flash": false,
   "weather": "WEATHER_SNOW",
   "map_type": "MAP_TYPE_ROUTE",
@@ -15,6 +15,11 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
+      "map": "MAP_ROUTE217",
+      "offset": 0,
+      "direction": "down"
+    },
+    {
       "map": "MAP_SNOWPOINT_CITY",
       "offset": 0,
       "direction": "right"
@@ -22,56 +27,30 @@
   ],
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_GIRL_1",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 52,
       "y": 38,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "AcuityLakefront_EventScript_PlatNpc0",
-      "flag": "0"
+      "script": "AcuityLakefront_EventScript_ItemUltraBall",
+      "flag": "FLAG_ITEM_ACUITY_LAKEFRONT_ULTRA_BALL"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_GIRL_1",
-      "x": 21,
-      "y": 50,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "AcuityLakefront_EventScript_PlatNpc1",
-      "flag": "0"
-    },
-    {
-      "graphics_id": "OBJ_EVENT_GFX_GIRL_1",
-      "x": 22,
-      "y": 45,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "AcuityLakefront_EventScript_PlatNpc2",
-      "flag": "0"
-    },
-    {
-      "graphics_id": "OBJ_EVENT_GFX_GIRL_1",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
       "x": 35,
       "y": 43,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_type": "MOVEMENT_TYPE_NONE",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "AcuityLakefront_EventScript_PlatNpc3",
-      "flag": "0"
+      "script": "AcuityLakefront_EventScript_ItemReaperCloth",
+      "flag": "FLAG_ITEM_ACUITY_LAKEFRONT_REAPER_CLOTH"
     }
   ],
   "warp_events": [
@@ -88,22 +67,17 @@
       "elevation": 0,
       "dest_map": "MAP_LAKE_ACUITY",
       "dest_warp_id": "0"
-    },
-    {
-      "x": 20,
-      "y": 37,
-      "elevation": 0,
-      "dest_map": "MAP_LAKE_ACUITY",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 21,
-      "y": 37,
-      "elevation": 0,
-      "dest_map": "MAP_LAKE_ACUITY",
-      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 21,
+      "y": 50,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "AcuityLakefront_EventScript_LakeSign"
+    }
+  ]
 }

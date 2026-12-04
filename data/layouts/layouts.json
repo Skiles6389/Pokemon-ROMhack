@@ -10232,7 +10232,7 @@
       "width": 96,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Fallarbor",
+      "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/Route216/border.bin",
       "blockdata_filepath": "data/layouts/Route216/map.bin",
       "layout_version": "emerald"
@@ -10254,7 +10254,7 @@
       "width": 32,
       "height": 128,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Fallarbor",
+      "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/Route217/border.bin",
       "blockdata_filepath": "data/layouts/Route217/map.bin",
       "layout_version": "emerald"
@@ -10298,7 +10298,7 @@
       "width": 64,
       "height": 64,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Fallarbor",
+      "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/AcuityLakefront/border.bin",
       "blockdata_filepath": "data/layouts/AcuityLakefront/map.bin",
       "layout_version": "emerald"

@@ -591,7 +591,16 @@
 
 // gTileset_Rustboro
 #define METATILE_Rustboro_Door_Gray  0x21F
+#define METATILE_Rustboro_Door_Gray  0x21F
 #define METATILE_Rustboro_Door_Tan   0x22F
+#define METATILE_Rustboro_Snow_Ground  0x372
+#define METATILE_Rustboro_Snow_Path    0x373
+#define METATILE_Rustboro_Snow_Deep    0x374
+#define METATILE_Rustboro_Snow_TreeTL  0x375
+#define METATILE_Rustboro_Snow_TreeTR  0x376
+#define METATILE_Rustboro_Snow_TreeBL  0x377
+#define METATILE_Rustboro_Snow_TreeBR  0x378
+#define METATILE_Rustboro_Snow_Shrub   0x379
 
 // gTileset_SSAnne
 #define METATILE_SSAnne_Door  0x281
