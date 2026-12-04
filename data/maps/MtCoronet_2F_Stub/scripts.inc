@@ -6,6 +6,6 @@ MtCoronet_2F_Stub_EventScript_Attendant::
 	end
 
 MtCoronet_2F_Stub_Text_Attendant:
-	.string "This spot is still settling in.\n"
+	.string "The mid-climb above is still sealed.\n"
 	.string "The door you used will take you\l"
-	.string "straight back outside.$"
+	.string "straight back down.$"

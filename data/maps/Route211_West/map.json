@@ -93,15 +93,15 @@
       "x": 28,
       "y": 20,
       "elevation": 0,
-      "dest_map": "MAP_MT_CORONET_ROUTE211_WEST",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_MT_CORONET_1F_NORTH",
+      "dest_warp_id": "2"
     },
     {
       "x": 28,
       "y": 21,
       "elevation": 0,
-      "dest_map": "MAP_MT_CORONET_ROUTE211_WEST",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_MT_CORONET_1F_NORTH",
+      "dest_warp_id": "3"
     }
   ],
   "bg_events": [

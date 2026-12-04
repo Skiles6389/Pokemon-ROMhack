@@ -1,3 +1,5 @@
+@ TODO Distortion World: do not live-warp to SpearPillar_Distorted,
+@ Dialga, Palkia, or the Hall of Origin until that floor is built.
 SpearPillar_MapScripts::
 	.byte 0
 

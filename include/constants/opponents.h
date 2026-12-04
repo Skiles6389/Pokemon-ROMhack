@@ -1442,7 +1442,14 @@
 
 #define TRAINER_ACE_TRAINER_BRENDA_II                    1086 // Sinnoh Iron Island
 
-#define TRAINERS_COUNT_EMERALD     1087
+#define TRAINER_GALACTIC_GRUNT_CORONET_A              1087 // m69 Mt. Coronet 1F North
+#define TRAINER_GALACTIC_GRUNT_CORONET_B              1088 // m69 Mt. Coronet 1F North
+#define TRAINER_GALACTIC_GRUNT_CORONET_C              1089 // m69 Mt. Coronet Tunnel
+#define TRAINER_GALACTIC_GRUNT_CORONET_D              1090 // m69 Mt. Coronet Tunnel
+#define TRAINER_GALACTIC_GRUNT_CORONET_E              1091 // m69 Mt. Coronet Peak
+#define TRAINER_GALACTIC_GRUNT_CORONET_F              1092 // m69 Mt. Coronet Peak
+
+#define TRAINERS_COUNT_EMERALD     1093
 #define MAX_TRAINERS_COUNT_EMERALD 1024
 
 #if IS_FRLG

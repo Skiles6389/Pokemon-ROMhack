@@ -222,15 +222,15 @@
       "x": 87,
       "y": 19,
       "elevation": 0,
-      "dest_map": "MAP_MT_CORONET_UPPER_STUB",
+      "dest_map": "MAP_MT_CORONET_1F_NORTH",
       "dest_warp_id": "0"
     },
     {
       "x": 88,
       "y": 19,
       "elevation": 0,
-      "dest_map": "MAP_MT_CORONET_UPPER_STUB",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_MT_CORONET_1F_NORTH",
+      "dest_warp_id": "1"
     },
     {
       "x": 15,

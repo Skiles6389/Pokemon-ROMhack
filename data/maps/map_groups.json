@@ -574,6 +574,10 @@
     "OreburghMine_B2F",
     "RavagedPath",
     "MtCoronet_1F_South",
+    "MtCoronet_1F_North",
+    "MtCoronet_Tunnel",
+    "MtCoronet_Summit",
+    "MtCoronet_Peak",
     "MtCoronet_Route211West"
   ],
   "gMapGroup_IndoorDynamic": [

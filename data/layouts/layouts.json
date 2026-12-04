@@ -10419,7 +10419,7 @@
       "width": 64,
       "height": 64,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Fortree",
+      "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/SpearPillar/border.bin",
       "blockdata_filepath": "data/layouts/SpearPillar/map.bin",
       "layout_version": "emerald"
@@ -11665,6 +11665,50 @@
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/ValorCavern/border.bin",
       "blockdata_filepath": "data/layouts/ValorCavern/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_CORONET_1F_NORTH",
+      "name": "MtCoronet_1F_North_Layout",
+      "width": 32,
+      "height": 64,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/MtCoronet_1F_North/border.bin",
+      "blockdata_filepath": "data/layouts/MtCoronet_1F_North/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_CORONET_TUNNEL",
+      "name": "MtCoronet_Tunnel_Layout",
+      "width": 32,
+      "height": 64,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/MtCoronet_Tunnel/border.bin",
+      "blockdata_filepath": "data/layouts/MtCoronet_Tunnel/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_CORONET_SUMMIT",
+      "name": "MtCoronet_Summit_Layout",
+      "width": 64,
+      "height": 64,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Rustboro",
+      "border_filepath": "data/layouts/MtCoronet_Summit/border.bin",
+      "blockdata_filepath": "data/layouts/MtCoronet_Summit/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_CORONET_PEAK",
+      "name": "MtCoronet_Peak_Layout",
+      "width": 32,
+      "height": 64,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/MtCoronet_Peak/border.bin",
+      "blockdata_filepath": "data/layouts/MtCoronet_Peak/map.bin",
       "layout_version": "emerald"
     }
   ]
