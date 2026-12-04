@@ -11908,6 +11908,17 @@
       "border_filepath": "data/layouts/MtCoronet_2F/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_2F/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_CORONET_3F",
+      "name": "MtCoronet_3F_Layout",
+      "width": 32,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/MtCoronet_3F/border.bin",
+      "blockdata_filepath": "data/layouts/MtCoronet_3F/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

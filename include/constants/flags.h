@@ -1930,7 +1930,8 @@
 #define FLAG_ITEM_MTCORONET_2F_ESCAPE_ROPE                   (DAILY_FLAGS_END + 29)
 #define FLAG_HIDDEN_ITEM_MTCORONET_2F_STAR_PIECE             (DAILY_FLAGS_END + 30)
 #define FLAG_HIDDEN_ITEM_MTCORONET_2F_RED_SHARD              (DAILY_FLAGS_END + 31)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 32)
+#define FLAG_HIDDEN_ITEM_MTCORONET_3F_MAX_REPEL              (DAILY_FLAGS_END + 32)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 33)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000

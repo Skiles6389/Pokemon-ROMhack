@@ -1443,7 +1443,8 @@
     "LakeValor_Normal",
     "LakeValor_Drained",
     "ValorCavern",
-    "WaywardCave_B1F"
+    "WaywardCave_B1F",
+    "MtCoronet_3F"
   ],
   "gMapGroup_IndoorM21": [
     "PokemonMansion_Stub",

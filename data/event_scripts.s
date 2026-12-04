@@ -356,6 +356,7 @@ gStdScripts_End::
 	.include "data/maps/WaywardCave_1F/scripts.inc"
 	.include "data/maps/WaywardCave_B1F/scripts.inc"
 	.include "data/maps/MtCoronet_2F_Stub/scripts.inc"
+	.include "data/maps/MtCoronet_3F/scripts.inc"
 	.include "data/maps/RuinManiacCave/scripts.inc"
 	.include "data/maps/ManiacTunnel/scripts.inc"
 	.include "data/maps/RuinManiacCave_Long/scripts.inc"
