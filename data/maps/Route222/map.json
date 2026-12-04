@@ -258,7 +258,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_BREAKABLE_ROCK",
       "x": 68,
-      "y": 24,
+      "y": 23,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 0,
@@ -362,7 +362,7 @@
     {
       "type": "hidden_item",
       "x": 70,
-      "y": 24,
+      "y": 23,
       "elevation": 0,
       "item": "ITEM_FULL_RESTORE",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE222_FULL_RESTORE",
