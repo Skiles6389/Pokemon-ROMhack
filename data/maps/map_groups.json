@@ -108,7 +108,8 @@
     "gMapGroup_IndoorM39PalPark",
     "gMapGroup_IndoorM40Fuego",
     "gMapGroup_IndoorM41Turnback",
-    "gMapGroup_HallOfOrigin"
+    "gMapGroup_HallOfOrigin",
+    "gMapGroup_PostgameOutdoor"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -238,10 +239,7 @@
     "Route226",
     "Route227",
     "Route228",
-    "Route229",
-    "Route230",
-    "ResortArea",
-    "StarkMountain_Outside"
+    "Route229"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -1617,5 +1615,10 @@
   ],
   "gMapGroup_HallOfOrigin": [
     "HallOfOrigin"
+  ],
+  "gMapGroup_PostgameOutdoor": [
+    "Route230",
+    "ResortArea",
+    "StarkMountain_Outside"
   ]
 }

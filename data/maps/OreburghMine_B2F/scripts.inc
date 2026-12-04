@@ -73,19 +73,32 @@ OreburghMine_B2F_Text_MasonAfter:
 OreburghMine_B2F_Text_Worker:
 	.string "We're digging a new tunnel this\n"
 	.string "way. Mind the loose rocks!$"
-OreburghMine_B2F_EventScript_PlatNpc2::
-	msgbox OreburghMine_B2F_EventScript_PlatNpc2_Text, MSGBOX_NPC
+OreburghMine_B2F_EventScript_Machop1::
+	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
+	msgbox OreburghMine_B2F_Text_Machop1, MSGBOX_NPC
+	waitmoncry
+	release
 	end
 
-OreburghMine_B2F_EventScript_PlatNpc2_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
+OreburghMine_B2F_Text_Machop1:
+	.string "Machop! Macho-chop!$"
 
-OreburghMine_B2F_EventScript_PlatNpc4::
-	msgbox OreburghMine_B2F_EventScript_PlatNpc4_Text, MSGBOX_NPC
+OreburghMine_B2F_EventScript_Machop2::
+	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
+	msgbox OreburghMine_B2F_Text_Machop2, MSGBOX_NPC
+	waitmoncry
+	release
 	end
 
-OreburghMine_B2F_EventScript_PlatNpc4_Text:
-	.string "These roads keep surprising me.\n"
-	.string "Every corner hides another path.$"
+OreburghMine_B2F_Text_Machop2:
+	.string "Maaacho! It flexes its little arms.$"
 
+OreburghMine_B2F_EventScript_Machop3::
+	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
+	msgbox OreburghMine_B2F_Text_Machop3, MSGBOX_NPC
+	waitmoncry
+	release
+	end
+
+OreburghMine_B2F_Text_Machop3:
+	.string "Chop, chop! It is busy pushing a cart.$"
