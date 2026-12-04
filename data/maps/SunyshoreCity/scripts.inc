@@ -1,173 +1,69 @@
 SunyshoreCity_MapScripts::
 	.byte 0
 
-SunyshoreCity_EventScript_Npc0::
-	msgbox SunyshoreCity_EventScript_Npc0_Text, MSGBOX_NPC
+SunyshoreCity_EventScript_Sailor1::
+	msgbox SunyshoreCity_Text_Sailor1, MSGBOX_NPC
 	end
 
-SunyshoreCity_EventScript_Npc0_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
+SunyshoreCity_Text_Sailor1:
+	.string "Those raised walks are solar decks.\n"
+	.string "They stay warm even after sunset.$"
 
-SunyshoreCity_EventScript_Npc1::
-	msgbox SunyshoreCity_EventScript_Npc1_Text, MSGBOX_NPC
+SunyshoreCity_EventScript_PokefanF::
+	msgbox SunyshoreCity_Text_PokefanF, MSGBOX_NPC
 	end
 
-SunyshoreCity_EventScript_Npc1_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
+SunyshoreCity_Text_PokefanF:
+	.string "I send my team to the CENTER first.\n"
+	.string "The GYM is a maze of live circuits.$"
 
-SunyshoreCity_EventScript_Npc2::
-	msgbox SunyshoreCity_EventScript_Npc2_Text, MSGBOX_NPC
+SunyshoreCity_EventScript_BreederF::
+	msgbox SunyshoreCity_Text_BreederF, MSGBOX_NPC
 	end
 
-SunyshoreCity_EventScript_Npc2_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
+SunyshoreCity_Text_BreederF:
+	.string "The MARKET sells fresh bait and wire.\n"
+	.string "Only in Sunyshore would that share a shelf.$"
 
-SunyshoreCity_EventScript_Npc3::
-	msgbox SunyshoreCity_EventScript_Npc3_Text, MSGBOX_NPC
+SunyshoreCity_EventScript_Worker::
+	msgbox SunyshoreCity_Text_Worker, MSGBOX_NPC
 	end
 
-SunyshoreCity_EventScript_Npc3_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
+SunyshoreCity_Text_Worker:
+	.string "I oil the lighthouse lift at dawn.\n"
+	.string "If the lamp dies, every boat starts shouting.$"
 
-SunyshoreCity_EventScript_Npc4::
-	msgbox SunyshoreCity_EventScript_Npc4_Text, MSGBOX_NPC
+SunyshoreCity_EventScript_Sailor2::
+	msgbox SunyshoreCity_Text_Sailor2, MSGBOX_NPC
 	end
 
-SunyshoreCity_EventScript_Npc4_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
+SunyshoreCity_Text_Sailor2:
+	.string "The League dock is north, past the pier.\n"
+	.string "The current on Route 223 is not a rumor.$"
 
-SunyshoreCity_EventScript_Npc5::
-	msgbox SunyshoreCity_EventScript_Npc5_Text, MSGBOX_NPC
+SunyshoreCity_EventScript_Jasmine::
+	msgbox SunyshoreCity_Text_Jasmine, MSGBOX_NPC
 	end
 
-SunyshoreCity_EventScript_Npc5_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
+SunyshoreCity_Text_Jasmine:
+	.string "The lamp in Vista Lighthouse is older\n"
+	.string "than the panels, but it still does the hard work.$"
 
-SunyshoreCity_EventScript_Npc6::
-	msgbox SunyshoreCity_EventScript_Npc6_Text, MSGBOX_NPC
+SunyshoreCity_EventScript_Flint::
+	msgbox SunyshoreCity_Text_Flint, MSGBOX_NPC
 	end
 
-SunyshoreCity_EventScript_Npc6_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
+SunyshoreCity_Text_Flint:
+	.string "VOLKNER is in the GYM when the mood hits.\n"
+	.string "If the lights are on, go pick a fight.$"
 
-SunyshoreCity_EventScript_Npc7::
-	msgbox SunyshoreCity_EventScript_Npc7_Text, MSGBOX_NPC
+SunyshoreCity_EventScript_Barry::
+	msgbox SunyshoreCity_Text_Barry, MSGBOX_NPC
 	end
 
-SunyshoreCity_EventScript_Npc7_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc8::
-	msgbox SunyshoreCity_EventScript_Npc8_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc8_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc9::
-	msgbox SunyshoreCity_EventScript_Npc9_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc9_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc10::
-	msgbox SunyshoreCity_EventScript_Npc10_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc10_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc11::
-	msgbox SunyshoreCity_EventScript_Npc11_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc11_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc12::
-	msgbox SunyshoreCity_EventScript_Npc12_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc12_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc13::
-	msgbox SunyshoreCity_EventScript_Npc13_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc13_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc14::
-	msgbox SunyshoreCity_EventScript_Npc14_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc14_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc15::
-	msgbox SunyshoreCity_EventScript_Npc15_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc15_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc16::
-	msgbox SunyshoreCity_EventScript_Npc16_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc16_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc17::
-	msgbox SunyshoreCity_EventScript_Npc17_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc17_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc18::
-	msgbox SunyshoreCity_EventScript_Npc18_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc18_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc19::
-	msgbox SunyshoreCity_EventScript_Npc19_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc19_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
-
-SunyshoreCity_EventScript_Npc20::
-	msgbox SunyshoreCity_EventScript_Npc20_Text, MSGBOX_NPC
-	end
-
-SunyshoreCity_EventScript_Npc20_Text:
-	.string "Sunyshore never sleeps.\n"
-	.string "The lighthouse keeps the tide honest.$"
+SunyshoreCity_Text_Barry:
+	.string "I already checked the dock!\n"
+	.string "We are not sailing until you have that badge.$"
 
 SunyshoreCity_EventScript_Route223Closed::
 	lock
@@ -183,10 +79,64 @@ SunyshoreCity_EventScript_Route223Hint::
 	end
 
 SunyshoreCity_Text_NeedBadge:
-	.string "Route 223's current is rough.\n"
-	.string "Earn the Beacon Badge before surfing north.$"
+	.string "The pier north of here is closed.\n"
+	.string "Come back with the Beacon Badge and a dry bag.$"
 
 SunyshoreCity_Text_OpenSoon:
-	.string "With the Beacon Badge, Victory Road\n"
-	.string "opens past Route 223. Pack plenty of Repels.$"
+	.string "You have the badge, but Route 223 is still\n"
+	.string "being cleared. The League will have to wait.$"
 
+SunyshoreCity_EventScript_SignMarket::
+	msgbox SunyshoreCity_Text_SignMarket, MSGBOX_SIGN
+	end
+
+SunyshoreCity_Text_SignMarket:
+	.string "Sunyshore Market\n"
+	.string "Bait, bolts, and boxed lunches.$"
+
+SunyshoreCity_EventScript_MapSign::
+	msgbox SunyshoreCity_Text_MapSign, MSGBOX_SIGN
+	end
+
+SunyshoreCity_Text_MapSign:
+	.string "SUNYSHORE CITY\n"
+	.string "The city that bottles sunlight.$"
+
+SunyshoreCity_EventScript_GymSign::
+	msgbox SunyshoreCity_Text_GymSign, MSGBOX_SIGN
+	end
+
+SunyshoreCity_Text_GymSign:
+	.string "Sunyshore City POKEMON GYM\n"
+	.string "Leader: VOLKNER  The sharp circuit.$"
+
+SunyshoreCity_EventScript_SignLighthouse::
+	msgbox SunyshoreCity_Text_SignLighthouse, MSGBOX_SIGN
+	end
+
+SunyshoreCity_Text_SignLighthouse:
+	.string "Vista Lighthouse\n"
+	.string "Please keep the stairs clear.$"
+
+SunyshoreCity_EventScript_SignJulia::
+	msgbox SunyshoreCity_Text_SignJulia, MSGBOX_SIGN
+	end
+
+SunyshoreCity_Text_SignJulia:
+	.string "A quiet house on the north terrace.$"
+
+SunyshoreCity_EventScript_SignRock::
+	msgbox SunyshoreCity_Text_SignRock, MSGBOX_SIGN
+	end
+
+SunyshoreCity_Text_SignRock:
+	.string "POKEMON Rock Stage\n"
+	.string "Amps off after nine.$"
+
+SunyshoreCity_EventScript_SignBlank::
+	msgbox SunyshoreCity_Text_SignBlank, MSGBOX_SIGN
+	end
+
+SunyshoreCity_Text_SignBlank:
+	.string "Solar Walk\n"
+	.string "Stay on the panels. The drop is real.$"

@@ -152,6 +152,17 @@ const struct Tileset gTileset_Lilycove =
     .callback = InitTilesetAnim_Lilycove,
 };
 
+const struct Tileset gTileset_Sunyshore =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Sunyshore,
+    .palettes = gTilesetPalettes_Sunyshore,
+    .metatiles = gMetatiles_Sunyshore,
+    .metatileAttributes = gMetatileAttributes_Sunyshore,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_Mossdeep =
 {
     .isCompressed = TRUE,

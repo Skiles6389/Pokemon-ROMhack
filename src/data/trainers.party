@@ -19522,22 +19522,34 @@ AI: Basic Trainer
 Raichu
 Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Thunderbolt
+- Quick Attack
+- Thunder Wave
+- Slam
 
 Ambipom
 Level: 47
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Fake Out
+- Swift
+- Shock Wave
+- Slam
 
 Octillery
 Level: 47
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Bubble Beam
+- Aurora Beam
+- Shock Wave
+- Psybeam
 
 Luxray
 Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Thunder Fang
+- Crunch
+- Spark
+- Thunder
 
 === TRAINER_GUITARIST_SUNY_A ===
 Name: Jerry

@@ -1224,7 +1224,7 @@
     },
     {
       "id": "MAPSEC_THREE_ISLE_PORT",
-      "name": "THREE ISLE PORT",
+      "name": "SUNYSHORE CITY",
       "x": 18,
       "y": 13,
       "width": 2,
@@ -1248,7 +1248,7 @@
     },
     {
       "id": "MAPSEC_FIVE_ISLE_MEADOW",
-      "name": "FIVE ISLE MEADOW",
+      "name": "ROUTE 222",
       "x": 17,
       "y": 10,
       "width": 1,
@@ -1320,7 +1320,7 @@
     },
     {
       "id": "MAPSEC_TANOBY_RUINS",
-      "name": "TANOBY RUINS",
+      "name": "ROUTE 223",
       "x": 3,
       "y": 12,
       "width": 7,

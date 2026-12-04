@@ -15,11 +15,6 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
-      "map": "MAP_SUNYSHORE_CITY",
-      "offset": 0,
-      "direction": "down"
-    },
-    {
       "map": "MAP_POKEMON_LEAGUE_EXTERIOR",
       "offset": 0,
       "direction": "up"

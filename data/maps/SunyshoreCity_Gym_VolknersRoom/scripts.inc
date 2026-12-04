@@ -53,8 +53,8 @@ SunyshoreCity_Gym_Text_VolknerAfter:
 	.string "Victory Road waits beyond the surf.$"
 
 SunyshoreCity_Gym_Text_ReceivedBeaconBadge:
-	.string "{PLAYER} received the BEACON BADGE\n"
-	.string "from VOLKNER.$"
+	.string "VOLKNER pressed Sunyshore's badge\n"
+	.string "into {PLAYER}'s hand.$"
 
 SunyshoreCity_Gym_Text_BeaconBadgeInfo:
 	.string "With the BEACON BADGE, every machine\n"
