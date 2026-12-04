@@ -17,8 +17,8 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 16,
-      "y": 14,
+      "x": 19,
+      "y": 13,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -30,8 +30,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_MAXIE",
-      "x": 14,
-      "y": 19,
+      "x": 16,
+      "y": 28,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -45,8 +45,8 @@
   ],
   "warp_events": [
     {
-      "x": 14,
-      "y": 28,
+      "x": 19,
+      "y": 32,
       "elevation": 0,
       "dest_map": "MAP_LAKE_VALOR_NORMAL",
       "dest_warp_id": "1"
@@ -55,27 +55,27 @@
   "coord_events": [
     {
       "type": "trigger",
-      "x": 13,
-      "y": 29,
-      "elevation": 3,
+      "x": 18,
+      "y": 33,
+      "elevation": 0,
       "var": "VAR_TEMP_1",
       "var_value": "0",
       "script": "ValorCavern_EventScript_Exit"
     },
     {
       "type": "trigger",
-      "x": 14,
-      "y": 29,
-      "elevation": 3,
+      "x": 19,
+      "y": 33,
+      "elevation": 0,
       "var": "VAR_TEMP_1",
       "var_value": "0",
       "script": "ValorCavern_EventScript_Exit"
     },
     {
       "type": "trigger",
-      "x": 15,
-      "y": 29,
-      "elevation": 3,
+      "x": 20,
+      "y": 33,
+      "elevation": 0,
       "var": "VAR_TEMP_1",
       "var_value": "0",
       "script": "ValorCavern_EventScript_Exit"

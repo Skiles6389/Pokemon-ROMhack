@@ -12,6 +12,13 @@ LakeAcuity_OnTransition::
 LakeAcuity_OnTransition_Done::
 	end
 
+LakeAcuity_EventScript_EnterCavern::
+	lock
+	warp MAP_ACUITY_CAVERN, 14, 28
+	waitstate
+	release
+	end
+
 LakeAcuity_EventScript_Jupiter::
 	lock
 	faceplayer

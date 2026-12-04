@@ -1,6 +1,13 @@
 AcuityCavern_MapScripts::
 	.byte 0
 
+AcuityCavern_EventScript_Exit::
+	lock
+	warp MAP_LAKE_ACUITY, 32, 33
+	waitstate
+	release
+	end
+
 @ TODO(m68): Officially Uxie returns here after Galactic releases the lake spirits.
 
 AcuityCavern_EventScript_Uxie::
