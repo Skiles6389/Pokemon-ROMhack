@@ -1448,7 +1448,8 @@
     "MtCoronet_OutsideSouth",
     "MtCoronet_4F_Rooms12",
     "OldChateau_SideRoomsWest",
-    "OldChateau_SideRoomsEast"
+    "OldChateau_SideRoomsEast",
+    "OldChateau_DiningArea"
   ],
   "gMapGroup_IndoorM21": [
     "PokemonMansion_Stub",
