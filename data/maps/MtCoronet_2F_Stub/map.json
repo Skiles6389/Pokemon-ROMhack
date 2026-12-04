@@ -1,11 +1,11 @@
 {
   "id": "MAP_MT_CORONET_2F_STUB",
   "name": "MtCoronet_2F_Stub",
-  "layout": "LAYOUT_GRANITE_CAVE_1F",
-  "music": "MUS_PL_JUBILIFE",
+  "layout": "LAYOUT_MT_CORONET_2F",
+  "music": "MUS_PL_OREBURGH_GATE",
   "night_music": "MUS_PL_JUBILIFE_NIGHT",
   "region": "REGION_HOENN",
-  "region_map_section": "MAPSEC_ROUTE_207",
+  "region_map_section": "MAPSEC_MT_CORONET",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_UNDERGROUND",
@@ -17,35 +17,143 @@
   "connections": null,
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_MAN_2",
-      "x": 18,
-      "y": 8,
-      "elevation": 3,
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 3,
+      "y": 31,
+      "elevation": 4,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "MtCoronet_2F_Stub_EventScript_Attendant",
+      "script": "MtCoronet_2F_Stub_EventScript_ItemMaxRevive",
+      "flag": "FLAG_ITEM_MTCORONET_2F_MAX_REVIVE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 23,
+      "y": 37,
+      "elevation": 5,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MtCoronet_2F_Stub_EventScript_ItemMaxRepel",
+      "flag": "FLAG_ITEM_MTCORONET_2F_MAX_REPEL"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 3,
+      "y": 55,
+      "elevation": 4,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MtCoronet_2F_Stub_EventScript_ItemTM80",
+      "flag": "FLAG_ITEM_MTCORONET_2F_TM80"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 13,
+      "y": 60,
+      "elevation": 4,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MtCoronet_2F_Stub_EventScript_ItemEscapeRope",
+      "flag": "FLAG_ITEM_MTCORONET_2F_ESCAPE_ROPE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SCIENTIST_1",
+      "x": 10,
+      "y": 26,
+      "elevation": 4,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MtCoronet_2F_Stub_EventScript_Looker",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+      "x": 14,
+      "y": 45,
+      "elevation": 4,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_StrengthBoulder",
+      "flag": "FLAG_TEMP_11"
     }
   ],
   "warp_events": [
     {
-      "x": 20,
-      "y": 13,
-      "elevation": 0,
+      "x": 27,
+      "y": 48,
+      "elevation": 4,
       "dest_map": "MAP_MT_CORONET_1F_SOUTH",
       "dest_warp_id": "2"
     },
     {
-      "x": 21,
-      "y": 13,
-      "elevation": 0,
-      "dest_map": "MAP_MT_CORONET_1F_SOUTH",
+      "x": 2,
+      "y": 59,
+      "elevation": 5,
+      "dest_map": "MAP_ROUTE207",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 7,
+      "y": 23,
+      "elevation": 4,
+      "dest_map": "MAP_MT_CORONET_2F_STUB",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 7,
+      "y": 12,
+      "elevation": 3,
+      "dest_map": "MAP_MT_CORONET_2F_STUB",
       "dest_warp_id": "2"
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 25,
+      "y": 11,
+      "elevation": 0,
+      "item": "ITEM_STAR_PIECE",
+      "flag": "FLAG_HIDDEN_ITEM_MTCORONET_2F_STAR_PIECE",
+      "quantity": 1,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 16,
+      "y": 35,
+      "elevation": 0,
+      "item": "ITEM_RED_SHARD",
+      "flag": "FLAG_HIDDEN_ITEM_MTCORONET_2F_RED_SHARD",
+      "quantity": 1,
+      "underfoot": false
+    },
+    {
+      "type": "sign",
+      "x": 7,
+      "y": 22,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "MtCoronet_2F_Stub_EventScript_CavePainting"
+    }
+  ]
 }

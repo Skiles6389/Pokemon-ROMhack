@@ -11897,6 +11897,17 @@
       "border_filepath": "data/layouts/WaywardCave_B1F/border.bin",
       "blockdata_filepath": "data/layouts/WaywardCave_B1F/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_CORONET_2F",
+      "name": "MtCoronet_2F_Layout",
+      "width": 32,
+      "height": 64,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/MtCoronet_2F/border.bin",
+      "blockdata_filepath": "data/layouts/MtCoronet_2F/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
