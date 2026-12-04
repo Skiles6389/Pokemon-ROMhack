@@ -10416,10 +10416,10 @@
     {
       "id": "LAYOUT_SPEAR_PILLAR",
       "name": "SpearPillar_Layout",
-      "width": 64,
-      "height": 64,
+      "width": 30,
+      "height": 40,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_SpearPillar",
       "border_filepath": "data/layouts/SpearPillar/border.bin",
       "blockdata_filepath": "data/layouts/SpearPillar/map.bin",
       "layout_version": "emerald"
@@ -11692,8 +11692,8 @@
     {
       "id": "LAYOUT_MT_CORONET_SUMMIT",
       "name": "MtCoronet_Summit_Layout",
-      "width": 64,
-      "height": 64,
+      "width": 32,
+      "height": 22,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/MtCoronet_Summit/border.bin",

@@ -17,29 +17,29 @@
   "object_events": [],
   "warp_events": [
     {
-      "x": 45,
-      "y": 28,
+      "x": 5,
+      "y": 18,
       "elevation": 0,
       "dest_map": "MAP_MT_CORONET_TUNNEL",
       "dest_warp_id": "2"
     },
     {
-      "x": 44,
-      "y": 28,
+      "x": 5,
+      "y": 19,
       "elevation": 0,
       "dest_map": "MAP_MT_CORONET_TUNNEL",
       "dest_warp_id": "3"
     },
     {
-      "x": 13,
-      "y": 19,
+      "x": 15,
+      "y": 5,
       "elevation": 0,
       "dest_map": "MAP_MT_CORONET_PEAK",
       "dest_warp_id": "2"
     },
     {
-      "x": 14,
-      "y": 19,
+      "x": 16,
+      "y": 5,
       "elevation": 0,
       "dest_map": "MAP_MT_CORONET_PEAK",
       "dest_warp_id": "3"
@@ -49,8 +49,8 @@
   "bg_events": [
     {
       "type": "hidden_item",
-      "x": 32,
-      "y": 9,
+      "x": 10,
+      "y": 7,
       "elevation": 0,
       "item": "ITEM_STARDUST",
       "flag": "FLAG_HIDDEN_ITEM_MTCORONET_SUMMIT_STARDUST",
@@ -59,8 +59,8 @@
     },
     {
       "type": "hidden_item",
-      "x": 19,
-      "y": 12,
+      "x": 20,
+      "y": 11,
       "elevation": 0,
       "item": "ITEM_FULL_RESTORE",
       "flag": "FLAG_HIDDEN_ITEM_MTCORONET_SUMMIT_FULL_RESTORE",
@@ -69,8 +69,8 @@
     },
     {
       "type": "hidden_item",
-      "x": 36,
-      "y": 17,
+      "x": 12,
+      "y": 15,
       "elevation": 0,
       "item": "ITEM_MOON_STONE",
       "flag": "FLAG_HIDDEN_ITEM_MTCORONET_SUMMIT_MOON_STONE",
@@ -79,8 +79,8 @@
     },
     {
       "type": "hidden_item",
-      "x": 10,
-      "y": 16,
+      "x": 18,
+      "y": 19,
       "elevation": 0,
       "item": "ITEM_ENERGY_ROOT",
       "flag": "FLAG_HIDDEN_ITEM_MTCORONET_SUMMIT_ENERGY_ROOT",
