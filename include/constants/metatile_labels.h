@@ -601,6 +601,12 @@
 #define METATILE_Rustboro_Snow_TreeBL  0x377
 #define METATILE_Rustboro_Snow_TreeBR  0x378
 #define METATILE_Rustboro_Snow_Shrub   0x379
+#define METATILE_Rustboro_Snow_LipL    0x37A
+#define METATILE_Rustboro_Snow_LipC    0x37B
+#define METATILE_Rustboro_Snow_LipR    0x37C
+#define METATILE_Rustboro_Snow_Boulder 0x37D
+#define METATILE_Rustboro_Snow_FaceL   0x37E
+#define METATILE_Rustboro_Snow_FaceR   0x37F
 
 // gTileset_SSAnne
 #define METATILE_SSAnne_Door  0x281
