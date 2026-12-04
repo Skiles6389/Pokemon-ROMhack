@@ -107,7 +107,8 @@
     "gMapGroup_IndoorM38FrontierGate",
     "gMapGroup_IndoorM39PalPark",
     "gMapGroup_IndoorM40Fuego",
-    "gMapGroup_IndoorM41Turnback"
+    "gMapGroup_IndoorM41Turnback",
+    "gMapGroup_HallOfOrigin"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -240,8 +241,7 @@
     "Route229",
     "Route230",
     "ResortArea",
-    "StarkMountain_Outside",
-    "HallOfOrigin"
+    "StarkMountain_Outside"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -1614,5 +1614,8 @@
     "TurnbackCave_Pillar2",
     "TurnbackCave_Pillar3",
     "TurnbackCave_Giratina"
+  ],
+  "gMapGroup_HallOfOrigin": [
+    "HallOfOrigin"
   ]
 }
