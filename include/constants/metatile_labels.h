@@ -618,6 +618,15 @@
 #define METATILE_Rustboro_Ice_EaveL   0x388
 #define METATILE_Rustboro_Ice_EaveC   0x389
 #define METATILE_Rustboro_Ice_EaveR   0x38A
+#define METATILE_Rustboro_Ice_WallL   0x38B
+#define METATILE_Rustboro_Ice_Wall    0x38C
+#define METATILE_Rustboro_Ice_Window  0x38D
+#define METATILE_Rustboro_Ice_WallR   0x38E
+#define METATILE_Rustboro_Ice_BaseL   0x38F
+#define METATILE_Rustboro_Ice_Base    0x390
+#define METATILE_Rustboro_Ice_BaseR   0x391
+#define METATILE_Rustboro_Ice_TopWin  0x392
+#define METATILE_Rustboro_Ice_RoofR2  0x393
 
 // gTileset_SSAnne
 #define METATILE_SSAnne_Door  0x281
