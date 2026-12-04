@@ -69,6 +69,7 @@ def main() -> int:
             cmd += ["--only", *[n for n in only if n != "LakeVerity"]]
         rc |= run(cmd)
 
+    rc |= run([sys.executable, str(HERE / "map_id_s8_check.py")])
     rc |= run([sys.executable, str(HERE / "auto_review.py"), "--out", str(args.out / "auto_review.json")])
     rc |= run([sys.executable, str(HERE / "story_battle_audit.py"), "--out", str(args.out / "story_battle_audit.json")])
     rc |= run([sys.executable, str(HERE / "early_game_playtest.py"), "--out", str(args.out / "playtest")])
@@ -131,7 +132,7 @@ def main() -> int:
     print(json.dumps({k: summary[k] for k in (
         "auto_review_fail", "playtest_fail", "playtest_pass"
     )}, indent=2))
-    return 1 if summary["auto_review_fail"] or summary["playtest_fail"] else 0
+    return 1 if rc or summary["auto_review_fail"] or summary["playtest_fail"] else 0
 
 
 if __name__ == "__main__":

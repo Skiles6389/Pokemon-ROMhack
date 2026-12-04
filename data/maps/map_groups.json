@@ -1442,7 +1442,8 @@
     "ManiacTunnel",
     "LakeValor_Normal",
     "LakeValor_Drained",
-    "ValorCavern"
+    "ValorCavern",
+    "WaywardCave_B1F"
   ],
   "gMapGroup_IndoorM21": [
     "PokemonMansion_Stub",

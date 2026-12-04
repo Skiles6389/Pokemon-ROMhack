@@ -11875,6 +11875,28 @@
       "border_filepath": "data/layouts/HallOfOrigin/border.bin",
       "blockdata_filepath": "data/layouts/HallOfOrigin/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_WAYWARD_CAVE_1F",
+      "name": "WaywardCave_1F_Layout",
+      "width": 96,
+      "height": 64,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/WaywardCave_1F/border.bin",
+      "blockdata_filepath": "data/layouts/WaywardCave_1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_WAYWARD_CAVE_B1F",
+      "name": "WaywardCave_B1F_Layout",
+      "width": 64,
+      "height": 64,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/WaywardCave_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/WaywardCave_B1F/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

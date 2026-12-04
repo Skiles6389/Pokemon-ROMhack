@@ -354,6 +354,7 @@ gStdScripts_End::
 	.include "data/maps/OreburghCity_NorthHouse/scripts.inc"
 	.include "data/maps/OreburghCity_SouthHouse/scripts.inc"
 	.include "data/maps/WaywardCave_1F/scripts.inc"
+	.include "data/maps/WaywardCave_B1F/scripts.inc"
 	.include "data/maps/MtCoronet_2F_Stub/scripts.inc"
 	.include "data/maps/RuinManiacCave/scripts.inc"
 	.include "data/maps/ManiacTunnel/scripts.inc"
