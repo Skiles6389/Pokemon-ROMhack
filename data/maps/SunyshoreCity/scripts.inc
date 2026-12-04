@@ -66,25 +66,14 @@ SunyshoreCity_Text_Barry:
 	.string "We are not sailing until you have that badge.$"
 
 SunyshoreCity_EventScript_Route223Closed::
-	lock
-	faceplayer
-	goto_if_set FLAG_BADGE08_GET, SunyshoreCity_EventScript_Route223Hint
-	msgbox SunyshoreCity_Text_NeedBadge, MSGBOX_DEFAULT
-	release
+	msgbox SunyshoreCity_Text_Route223Open, MSGBOX_NPC
 	end
 
-SunyshoreCity_EventScript_Route223Hint::
-	msgbox SunyshoreCity_Text_OpenSoon, MSGBOX_DEFAULT
-	release
-	end
-
-SunyshoreCity_Text_NeedBadge:
-	.string "The pier north of here is closed.\n"
-	.string "Come back with the Beacon Badge and a dry bag.$"
-
-SunyshoreCity_Text_OpenSoon:
-	.string "You have the badge, but Route 223 is still\n"
-	.string "being cleared. The League will have to wait.$"
+SunyshoreCity_Text_Route223Open:
+	.string "Route 223 is open water from this dock\n"
+	.string "all the way to the League falls.\p"
+	.string "Surf north when you are ready. I will\n"
+	.string "keep the pier lights on.$"
 
 SunyshoreCity_EventScript_SignMarket::
 	msgbox SunyshoreCity_Text_SignMarket, MSGBOX_SIGN

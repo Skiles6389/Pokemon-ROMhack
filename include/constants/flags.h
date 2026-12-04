@@ -1754,6 +1754,38 @@
 #define FLAG_HIDDEN_ITEM_SUNYSHORE_CARBOS         0x22D // m70
 #define FLAG_HIDDEN_ITEM_SUNYSHORE_ZAP_PLATE      0x22E // m70
 
+#define FLAG_ITEM_ROUTE223_TM18                   0x22F // m71
+#define FLAG_ITEM_ROUTE223_ULTRA_BALL             0x230 // m71
+#define FLAG_ITEM_ROUTE223_DIVE_BALL              0x231 // m71
+#define FLAG_ITEM_ROUTE223_RARE_CANDY             0x232 // m71
+#define FLAG_HIDDEN_ITEM_ROUTE223_HEART_SCALE_1   0x233 // m71
+#define FLAG_HIDDEN_ITEM_ROUTE223_HEART_SCALE_2   0x234 // m71
+#define FLAG_HIDDEN_ITEM_LEAGUE_SKY_PLATE         0x235 // m71
+#define FLAG_ITEM_VR_1F_RARE_CANDY                0x236 // m71
+#define FLAG_ITEM_VR_1F_MAX_REPEL                 0x237 // m71
+#define FLAG_ITEM_VR_1F_TM41                      0x238 // m71
+#define FLAG_ITEM_VR_1F_RAZOR_CLAW                0x239 // m71
+#define FLAG_ITEM_VR_1F_ZINC                      0x23A // m71
+#define FLAG_HIDDEN_ITEM_VR_1F_ULTRA_BALL         0x23B // m71
+#define FLAG_HIDDEN_ITEM_VR_1F_MAX_REVIVE         0x23C // m71
+#define FLAG_HIDDEN_ITEM_VR_1F_NUGGET             0x23D // m71
+#define FLAG_ITEM_VR_2F_TM79                      0x23E // m71
+#define FLAG_ITEM_VR_2F_MAX_ELIXIR                0x23F // m71
+#define FLAG_ITEM_VR_2F_FULL_RESTORE              0x240 // m71
+#define FLAG_ITEM_VR_2F_TM71                      0x241 // m71
+#define FLAG_HIDDEN_ITEM_VR_2F_FULL_RESTORE       0x242 // m71
+#define FLAG_HIDDEN_ITEM_VR_2F_RARE_CANDY         0x243 // m71
+#define FLAG_ITEM_VR_B1F_TM59                     0x244 // m71
+#define FLAG_ITEM_VR_B1F_ULTRA_BALL               0x245 // m71
+#define FLAG_ITEM_VR_B1F_CALCIUM                  0x246 // m71
+#define FLAG_HIDDEN_ITEM_VR_B1F_HEART_SCALE       0x247 // m71
+#define FLAG_HIDDEN_ITEM_VR_B1F_MAX_ELIXIR        0x248 // m71
+#define FLAG_ITEM_VR_BACK_NUGGET                  0x249 // m71
+#define FLAG_ITEM_VR_BACK_FULL_RESTORE            0x24A // m71
+#define FLAG_ITEM_VR_BACK_DUSK_STONE              0x24B // m71
+#define FLAG_ITEM_VR_BACK_LEFTOVERS               0x24C // m71
+
+
 #define FLAG_ITEM_ROUTE213_TM40                   FLAG_ITEM_ROUTE213_V06_0
 #define FLAG_ITEM_ROUTE213_YELLOW_SHARD           FLAG_ITEM_ROUTE213_V06_1
 #define FLAG_ITEM_ROUTE213_MAX_REVIVE             FLAG_ITEM_ROUTE213_V06_2

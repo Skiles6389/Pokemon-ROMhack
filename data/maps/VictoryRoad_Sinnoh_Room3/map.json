@@ -4,7 +4,7 @@
   "layout": "LAYOUT_VICTORY_ROAD_SINNOH_ROOM3",
   "music": "MUS_VICTORY_ROAD",
   "region": "REGION_HOENN",
-  "region_map_section": "MAPSEC_ROUTE_213",
+  "region_map_section": "MAPSEC_VICTORY_ROAD",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_UNDERGROUND",
@@ -21,13 +21,6 @@
       "y": 16,
       "elevation": 0,
       "dest_map": "MAP_VICTORY_ROAD_SINNOH_ROOM2",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 29,
-      "y": 16,
-      "elevation": 0,
-      "dest_map": "MAP_ROUTE224",
       "dest_warp_id": "0"
     }
   ],

@@ -10760,7 +10760,7 @@
       "width": 32,
       "height": 128,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Dewford",
+      "secondary_tileset": "gTileset_Sunyshore",
       "border_filepath": "data/layouts/Route223/border.bin",
       "blockdata_filepath": "data/layouts/Route223/map.bin",
       "layout_version": "emerald"
@@ -10771,7 +10771,7 @@
       "width": 32,
       "height": 64,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Rustboro",
+      "secondary_tileset": "gTileset_Sunyshore",
       "border_filepath": "data/layouts/PokemonLeague_Exterior/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_Exterior/map.bin",
       "layout_version": "emerald"
@@ -10779,10 +10779,10 @@
     {
       "id": "LAYOUT_POKEMON_LEAGUE_SOUTH_P_C",
       "name": "PokemonLeague_SouthPC_Layout",
-      "width": 10,
-      "height": 8,
+      "width": 14,
+      "height": 9,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_GenericBuilding",
+      "secondary_tileset": "gTileset_PokemonCenter",
       "border_filepath": "data/layouts/PokemonLeague_SouthPC/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_SouthPC/map.bin",
       "layout_version": "emerald"
@@ -10790,10 +10790,10 @@
     {
       "id": "LAYOUT_POKEMON_LEAGUE_NORTH_P_C",
       "name": "PokemonLeague_NorthPC_Layout",
-      "width": 10,
-      "height": 8,
+      "width": 14,
+      "height": 9,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_GenericBuilding",
+      "secondary_tileset": "gTileset_PokemonCenter",
       "border_filepath": "data/layouts/PokemonLeague_NorthPC/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_NorthPC/map.bin",
       "layout_version": "emerald"
@@ -10856,10 +10856,10 @@
     {
       "id": "LAYOUT_POKEMON_LEAGUE_AARONS_ROOM",
       "name": "PokemonLeague_AaronsRoom_Layout",
-      "width": 32,
-      "height": 32,
+      "width": 13,
+      "height": 14,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_EliteFour",
       "border_filepath": "data/layouts/PokemonLeague_AaronsRoom/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_AaronsRoom/map.bin",
       "layout_version": "emerald"
@@ -10867,10 +10867,10 @@
     {
       "id": "LAYOUT_POKEMON_LEAGUE_BERTHAS_ROOM",
       "name": "PokemonLeague_BerthasRoom_Layout",
-      "width": 32,
-      "height": 32,
+      "width": 13,
+      "height": 14,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_EliteFour",
       "border_filepath": "data/layouts/PokemonLeague_BerthasRoom/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_BerthasRoom/map.bin",
       "layout_version": "emerald"
@@ -10878,10 +10878,10 @@
     {
       "id": "LAYOUT_POKEMON_LEAGUE_FLINTS_ROOM",
       "name": "PokemonLeague_FlintsRoom_Layout",
-      "width": 32,
-      "height": 32,
+      "width": 13,
+      "height": 14,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_EliteFour",
       "border_filepath": "data/layouts/PokemonLeague_FlintsRoom/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_FlintsRoom/map.bin",
       "layout_version": "emerald"
@@ -10889,10 +10889,10 @@
     {
       "id": "LAYOUT_POKEMON_LEAGUE_LUCIANS_ROOM",
       "name": "PokemonLeague_LuciansRoom_Layout",
-      "width": 32,
-      "height": 32,
+      "width": 13,
+      "height": 14,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_EliteFour",
       "border_filepath": "data/layouts/PokemonLeague_LuciansRoom/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_LuciansRoom/map.bin",
       "layout_version": "emerald"
@@ -10955,10 +10955,10 @@
     {
       "id": "LAYOUT_POKEMON_LEAGUE_SINNOH_CYNTHIAS_ROOM",
       "name": "PokemonLeague_Sinnoh_CynthiasRoom_Layout",
-      "width": 32,
-      "height": 32,
+      "width": 13,
+      "height": 13,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_EliteFour",
       "border_filepath": "data/layouts/PokemonLeague_Sinnoh_CynthiasRoom/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_Sinnoh_CynthiasRoom/map.bin",
       "layout_version": "emerald"
@@ -11709,6 +11709,17 @@
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/MtCoronet_Peak/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_Peak/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_POKEMON_LEAGUE_MART",
+      "name": "PokemonLeague_Mart_Layout",
+      "width": 11,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Shop",
+      "border_filepath": "data/layouts/PokemonLeague_Mart/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonLeague_Mart/map.bin",
       "layout_version": "emerald"
     }
   ]

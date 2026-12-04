@@ -1,158 +1,78 @@
 VictoryRoad_Sinnoh_2F_MapScripts::
 	.byte 0
 
-VictoryRoad_Sinnoh_2F_EventScript_Npc0::
-	finditem ITEM_ULTRA_BALL
+VictoryRoad_Sinnoh_2F_EventScript_Omar::
+	trainerbattle_single TRAINER_ACE_TRAINER_OMAR, VictoryRoad_Sinnoh_2F_Text_Omar_Intro, VictoryRoad_Sinnoh_2F_Text_Omar_Defeat
+	msgbox VictoryRoad_Sinnoh_2F_Text_Omar_After, MSGBOX_AUTOCLOSE
 	end
 
-VictoryRoad_Sinnoh_2F_EventScript_Npc1::
-	finditem ITEM_ULTRA_BALL
+VictoryRoad_Sinnoh_2F_Text_Omar_Intro:
+	.string "Second floor, second chance to prove\nyou packed the right TMs!$"
+
+VictoryRoad_Sinnoh_2F_Text_Omar_Defeat:
+	.string "Those TMs sang.$"
+
+VictoryRoad_Sinnoh_2F_Text_Omar_After:
+	.string "A few boulders still block the pretty\nledges. Strength if you have it.$"
+
+VictoryRoad_Sinnoh_2F_EventScript_Sydney::
+	trainerbattle_single TRAINER_ACE_TRAINER_SYDNEY, VictoryRoad_Sinnoh_2F_Text_Sydney_Intro, VictoryRoad_Sinnoh_2F_Text_Sydney_Defeat
+	msgbox VictoryRoad_Sinnoh_2F_Text_Sydney_After, MSGBOX_AUTOCLOSE
 	end
 
-VictoryRoad_Sinnoh_2F_EventScript_Npc2::
-	finditem ITEM_ULTRA_BALL
+VictoryRoad_Sinnoh_2F_Text_Sydney_Intro:
+	.string "I trained under this ceiling until my\nteam stopped flinching at echoes.$"
+
+VictoryRoad_Sinnoh_2F_Text_Sydney_Defeat:
+	.string "You did not flinch.$"
+
+VictoryRoad_Sinnoh_2F_Text_Sydney_After:
+	.string "Full Restores hide in corners people\nrush past. I would know.$"
+
+VictoryRoad_Sinnoh_2F_EventScript_Clayton::
+	trainerbattle_single TRAINER_VETERAN_CLAYTON, VictoryRoad_Sinnoh_2F_Text_Clayton_Intro, VictoryRoad_Sinnoh_2F_Text_Clayton_Defeat
+	msgbox VictoryRoad_Sinnoh_2F_Text_Clayton_After, MSGBOX_AUTOCLOSE
 	end
 
-VictoryRoad_Sinnoh_2F_EventScript_Npc3::
-	finditem ITEM_ULTRA_BALL
+VictoryRoad_Sinnoh_2F_Text_Clayton_Intro:
+	.string "Veterans hold the upper path. Come\nborrow a scar or two!$"
+
+VictoryRoad_Sinnoh_2F_Text_Clayton_Defeat:
+	.string "A clean scar.$"
+
+VictoryRoad_Sinnoh_2F_Text_Clayton_After:
+	.string "Al and Kay wait on the east ledge.\nThey only battle as a pair.$"
+
+VictoryRoad_Sinnoh_2F_EventScript_Al::
+	trainerbattle_double TRAINER_DOUBLE_TEAM_AL_AND_KAY, VictoryRoad_Sinnoh_2F_Text_Al_Intro, VictoryRoad_Sinnoh_2F_Text_Al_Defeat, VictoryRoad_Sinnoh_2F_Text_Al_NotEnough
+	msgbox VictoryRoad_Sinnoh_2F_Text_Al_After, MSGBOX_AUTOCLOSE
 	end
 
-VictoryRoad_Sinnoh_2F_EventScript_Tr4::
-	trainerbattle_single TRAINER_ACE_TRAINER_OMAR, VictoryRoad_Sinnoh_2F_EventScript_Tr4_Intro, VictoryRoad_Sinnoh_2F_EventScript_Tr4_Defeat
-	msgbox VictoryRoad_Sinnoh_2F_EventScript_Tr4_After, MSGBOX_AUTOCLOSE
+VictoryRoad_Sinnoh_2F_Text_Al_Intro:
+	.string "Al: Two on two, or not at all!\nKay is already counting to three!$"
+
+VictoryRoad_Sinnoh_2F_Text_Al_Defeat:
+	.string "Al: We dropped the count.$"
+
+VictoryRoad_Sinnoh_2F_Text_Al_After:
+	.string "Al: Kay still wants a rematch. I want\nlunch. Guess who wins.$"
+
+VictoryRoad_Sinnoh_2F_Text_Al_NotEnough:
+	.string "I need two Pokemon in fighting shape.$"
+
+VictoryRoad_Sinnoh_2F_EventScript_Kay::
+	trainerbattle_double TRAINER_DOUBLE_TEAM_AL_AND_KAY, VictoryRoad_Sinnoh_2F_Text_Kay_Intro, VictoryRoad_Sinnoh_2F_Text_Kay_Defeat, VictoryRoad_Sinnoh_2F_Text_Kay_NotEnough
+	msgbox VictoryRoad_Sinnoh_2F_Text_Kay_After, MSGBOX_AUTOCLOSE
 	end
 
-VictoryRoad_Sinnoh_2F_EventScript_Tr4_Intro:
-	.string "Show me your League spirit!$"
+VictoryRoad_Sinnoh_2F_Text_Kay_Intro:
+	.string "Kay: I take the left, Al takes the right.\nYou take the middle -- and the loss!$"
 
-VictoryRoad_Sinnoh_2F_EventScript_Tr4_Defeat:
-	.string "Crushed.$"
+VictoryRoad_Sinnoh_2F_Text_Kay_Defeat:
+	.string "Kay: Midfield collapsed.$"
 
-VictoryRoad_Sinnoh_2F_EventScript_Tr4_After:
-	.string "The door of the League is close.$"
+VictoryRoad_Sinnoh_2F_Text_Kay_After:
+	.string "Kay: Bring two partners next time.\nThis ledge is a duet.$"
 
-VictoryRoad_Sinnoh_2F_EventScript_Tr5::
-	trainerbattle_single TRAINER_ACE_TRAINER_SYDNEY, VictoryRoad_Sinnoh_2F_EventScript_Tr5_Intro, VictoryRoad_Sinnoh_2F_EventScript_Tr5_Defeat
-	msgbox VictoryRoad_Sinnoh_2F_EventScript_Tr5_After, MSGBOX_AUTOCLOSE
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr5_Intro:
-	.string "Show me your League spirit!$"
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr5_Defeat:
-	.string "Crushed.$"
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr5_After:
-	.string "The door of the League is close.$"
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr6::
-	trainerbattle_single TRAINER_VETERAN_CLAYTON, VictoryRoad_Sinnoh_2F_EventScript_Tr6_Intro, VictoryRoad_Sinnoh_2F_EventScript_Tr6_Defeat
-	msgbox VictoryRoad_Sinnoh_2F_EventScript_Tr6_After, MSGBOX_AUTOCLOSE
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr6_Intro:
-	.string "Show me your League spirit!$"
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr6_Defeat:
-	.string "Crushed.$"
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr6_After:
-	.string "The door of the League is close.$"
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr7::
-	trainerbattle_single TRAINER_DOUBLE_TEAM_AL_AND_KAY, VictoryRoad_Sinnoh_2F_EventScript_Tr7_Intro, VictoryRoad_Sinnoh_2F_EventScript_Tr7_Defeat
-	msgbox VictoryRoad_Sinnoh_2F_EventScript_Tr7_After, MSGBOX_AUTOCLOSE
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr7_Intro:
-	.string "Show me your League spirit!$"
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr7_Defeat:
-	.string "Crushed.$"
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr7_After:
-	.string "The door of the League is close.$"
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr8::
-	trainerbattle_single TRAINER_DOUBLE_TEAM_AL_AND_KAY, VictoryRoad_Sinnoh_2F_EventScript_Tr8_Intro, VictoryRoad_Sinnoh_2F_EventScript_Tr8_Defeat
-	msgbox VictoryRoad_Sinnoh_2F_EventScript_Tr8_After, MSGBOX_AUTOCLOSE
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr8_Intro:
-	.string "Show me your League spirit!$"
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr8_Defeat:
-	.string "Crushed.$"
-
-VictoryRoad_Sinnoh_2F_EventScript_Tr8_After:
-	.string "The door of the League is close.$"
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc9::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc10::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc11::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc12::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc13::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc14::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc15::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc16::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc17::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc18::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc19::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc20::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc21::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc22::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc23::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc24::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc25::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc26::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc27::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc28::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc29::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc30::
-	end
-
-VictoryRoad_Sinnoh_2F_EventScript_Npc31::
-	end
-
+VictoryRoad_Sinnoh_2F_Text_Kay_NotEnough:
+	.string "I need two Pokemon in fighting shape.$"

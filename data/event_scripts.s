@@ -2009,6 +2009,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/VictoryRoad_Sinnoh_2F/scripts.inc"
 	.include "data/maps/VictoryRoad_Sinnoh_B1F/scripts.inc"
 	.include "data/maps/PokemonLeague_SouthPC/scripts.inc"
+	.include "data/maps/PokemonLeague_Mart/scripts.inc"
 	.include "data/maps/PokemonLeague_NorthPC/scripts.inc"
 	.include "data/maps/VictoryRoad_Sinnoh_Room1/scripts.inc"
 	.include "data/maps/PokemonLeague_Elevator_ToAaron/scripts.inc"
