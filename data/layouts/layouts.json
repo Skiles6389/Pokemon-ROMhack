@@ -11765,6 +11765,105 @@
       "border_filepath": "data/layouts/PalPark/border.bin",
       "blockdata_filepath": "data/layouts/PalPark/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FUEGO_IRONWORKS",
+      "name": "FuegoIronworks_Layout",
+      "width": 32,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/FuegoIronworks/border.bin",
+      "blockdata_filepath": "data/layouts/FuegoIronworks/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FUEGO_IRONWORKS_BUILDING",
+      "name": "FuegoIronworks_Building_Layout",
+      "width": 56,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/FuegoIronworks_Building/border.bin",
+      "blockdata_filepath": "data/layouts/FuegoIronworks_Building/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SPRING_PATH",
+      "name": "SpringPath_Layout",
+      "width": 64,
+      "height": 64,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/SpringPath/border.bin",
+      "blockdata_filepath": "data/layouts/SpringPath/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_SENDOFF_SPRING",
+      "name": "SendoffSpring_Layout",
+      "width": 48,
+      "height": 64,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/SendoffSpring/border.bin",
+      "blockdata_filepath": "data/layouts/SendoffSpring/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TURNBACK_CAVE_ENTRANCE",
+      "name": "TurnbackCave_Entrance_Layout",
+      "width": 24,
+      "height": 24,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/TurnbackCave_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/TurnbackCave_Entrance/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TURNBACK_CAVE_PILLAR1",
+      "name": "TurnbackCave_Pillar1_Layout",
+      "width": 32,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/TurnbackCave_Pillar1/border.bin",
+      "blockdata_filepath": "data/layouts/TurnbackCave_Pillar1/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TURNBACK_CAVE_PILLAR2",
+      "name": "TurnbackCave_Pillar2_Layout",
+      "width": 32,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/TurnbackCave_Pillar2/border.bin",
+      "blockdata_filepath": "data/layouts/TurnbackCave_Pillar2/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TURNBACK_CAVE_PILLAR3",
+      "name": "TurnbackCave_Pillar3_Layout",
+      "width": 32,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/TurnbackCave_Pillar3/border.bin",
+      "blockdata_filepath": "data/layouts/TurnbackCave_Pillar3/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TURNBACK_CAVE_GIRATINA",
+      "name": "TurnbackCave_Giratina_Layout",
+      "width": 24,
+      "height": 24,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/TurnbackCave_Giratina/border.bin",
+      "blockdata_filepath": "data/layouts/TurnbackCave_Giratina/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

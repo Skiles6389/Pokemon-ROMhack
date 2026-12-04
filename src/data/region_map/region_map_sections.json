@@ -586,7 +586,7 @@
     },
     {
       "id": "MAPSEC_SOUTHERN_ISLAND",
-      "name": "SOUTHERN ISLAND",
+      "name": "FUEGO IRONWORKS",
       "x": 12,
       "y": 14,
       "width": 1,
@@ -626,7 +626,7 @@
     },
     {
       "id": "MAPSEC_SEALED_CHAMBER",
-      "name": "SEALED CHAMBER",
+      "name": "TURNBACK CAVE",
       "x": 11,
       "y": 10,
       "width": 1,
@@ -1577,7 +1577,7 @@
     },
     {
       "id": "MAPSEC_MARINE_CAVE",
-      "name": "MARINE CAVE"
+      "name": "SPRING PATH"
     },
     {
       "id": "MAPSEC_UNDERWATER_MARINE_CAVE",
@@ -1585,7 +1585,7 @@
     },
     {
       "id": "MAPSEC_TERRA_CAVE",
-      "name": "TERRA CAVE"
+      "name": "SENDOFF SPRING"
     },
     {
       "id": "MAPSEC_UNDERWATER_105",

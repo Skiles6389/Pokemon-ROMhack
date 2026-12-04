@@ -105,7 +105,9 @@
     "gMapGroup_IndoorM36IronIsland",
     "gMapGroup_IndoorM37Canalave",
     "gMapGroup_IndoorM38FrontierGate",
-    "gMapGroup_IndoorM39PalPark"
+    "gMapGroup_IndoorM39PalPark",
+    "gMapGroup_IndoorM40Fuego",
+    "gMapGroup_IndoorM41Turnback"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -182,6 +184,7 @@
     "Route204_North",
     "FloaromaTown",
     "Route205_South",
+    "FuegoIronworks",
     "ValleyWindworks_Exterior",
     "FloaromaMeadow",
     "EternaForest",
@@ -198,6 +201,8 @@
     "Route215",
     "VeilstoneCity",
     "Route214",
+    "SpringPath",
+    "SendoffSpring",
     "ValorLakefront",
     "Route213",
     "PastoriaCity",
@@ -1598,5 +1603,15 @@
   "gMapGroup_IndoorM39PalPark": [
     "Route221_House",
     "PalPark_Lobby"
+  ],
+  "gMapGroup_IndoorM40Fuego": [
+    "FuegoIronworks_Building"
+  ],
+  "gMapGroup_IndoorM41Turnback": [
+    "TurnbackCave_Entrance",
+    "TurnbackCave_Pillar1",
+    "TurnbackCave_Pillar2",
+    "TurnbackCave_Pillar3",
+    "TurnbackCave_Giratina"
   ]
 }

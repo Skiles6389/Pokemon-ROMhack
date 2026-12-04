@@ -22256,3 +22256,60 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Aqua Jet
 - Swift
+
+=== TRAINER_WORKER_DILLAN ===
+Name: DILLAN
+Class: Worker
+Pic: Engineer Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+Machoke
+Level: 32
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Karate Chop
+- Seismic Toss
+
+Graveler
+Level: 32
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rock Tomb
+- Magnitude
+
+=== TRAINER_WORKER_HOLDEN ===
+Name: HOLDEN
+Class: Worker
+Pic: Engineer Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+Magneton
+Level: 34
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Spark
+- Sonic Boom
+
+=== TRAINER_WORKER_CONRAD ===
+Name: CONRAD
+Class: Worker
+Pic: Engineer Frlg
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+Machoke
+Level: 33
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Karate Chop
+- Brick Break
+
+Graveler
+Level: 31
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rock Tomb
+- Self-Destruct

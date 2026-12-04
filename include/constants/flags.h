@@ -1802,6 +1802,12 @@
 #define FLAG_HIDDEN_ITEM_ROUTE221_MAX_REVIVE      0x25B // m72
 #define FLAG_HIDE_ROUTE_221_WORKER_WEST           0x25C // m72
 #define FLAG_HIDE_ROUTE_221_WORKER_EAST           0x25D // m72
+#define FLAG_ITEM_FUEGO_TM35                     0x25E // m73
+#define FLAG_ITEM_FUEGO_CALCIUM                  0x25F // m73
+#define FLAG_ITEM_FUEGO_ROCK_INCENSE             0x260 // m73
+#define FLAG_ITEM_FUEGO_FIRE_STONE               0x261 // m73
+#define FLAG_ITEM_FUEGO_BLUE_SHARD               0x262 // m73
+#define FLAG_ITEM_FUEGO_RED_SHARD                0x263 // m73
 
 
 
@@ -1891,7 +1897,16 @@
 #define DAILY_FLAGS_END                             (FLAG_UNUSED_0x95F + (7 - FLAG_UNUSED_0x95F % 8))
 #define NUM_DAILY_FLAGS                             (DAILY_FLAGS_END - DAILY_FLAGS_START + 1)
 
-#define FLAGS_COUNT (DAILY_FLAGS_END + 1)
+// m73: extra persistent flags after the daily block so earlier IDs stay put.
+#define FLAG_ITEM_FUEGO_GREEN_SHARD              (DAILY_FLAGS_END + 1)
+#define FLAG_ITEM_FUEGO_YELLOW_SHARD             (DAILY_FLAGS_END + 2)
+#define FLAG_HIDDEN_ITEM_FUEGO_STAR_PIECE        (DAILY_FLAGS_END + 3)
+#define FLAG_HIDDEN_ITEM_FUEGO_PROTEIN           (DAILY_FLAGS_END + 4)
+#define FLAG_HIDDEN_ITEM_FUEGO_ULTRA_BALL        (DAILY_FLAGS_END + 5)
+#define FLAG_HIDDEN_ITEM_FUEGO_BIG_MUSHROOM      (DAILY_FLAGS_END + 6)
+#define FLAG_ITEM_TURNBACK_REAPER_CLOTH          (DAILY_FLAGS_END + 7)
+#define FLAG_UNUSED_M73_PAD                      (DAILY_FLAGS_END + 8)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 9)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000
