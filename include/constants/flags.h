@@ -1715,6 +1715,9 @@
 #define FLAG_ITEM_ACUITY_LAKEFRONT_REAPER_CLOTH       0x207 // m66
 #define FLAG_ITEM_SNOWPOINT_CITY_ULTRA_BALL           0x208 // m67
 #define FLAG_HIDE_SNOWPOINT_TEMPLE_GUARD              0x209 // m67: hidden after badge 7
+#define FLAG_ITEM_LAKE_ACUITY_TM14                     0x20A // m68: Platinum TM14
+#define FLAG_HIDE_LAKE_ACUITY_RIVAL                     0x20B // m68: Barry at Lake Acuity
+#define FLAG_DEFEATED_AZELF_VALOR                       0x20C // m68: Azelf stub in Valor Cavern
 
 #define FLAG_ITEM_ROUTE213_TM40                   FLAG_ITEM_ROUTE213_V06_0
 #define FLAG_ITEM_ROUTE213_YELLOW_SHARD           FLAG_ITEM_ROUTE213_V06_1

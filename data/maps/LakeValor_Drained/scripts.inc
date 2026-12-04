@@ -45,7 +45,7 @@ LakeValor_Drained_EventScript_GruntNpcEast::
 	end
 
 LakeValor_Drained_Text_GruntNpcEast:
-	.string "The Commander is at the cave mouth.\n"
+	.string "The Commander is inside the cavern.\n"
 	.string "He doesn't like uninvited guests.$"
 
 LakeValor_Drained_EventScript_Grunt1::
@@ -77,8 +77,8 @@ LakeValor_Drained_Text_Grunt2Defeat:
 	.string "The basin itself is still ours...$"
 
 LakeValor_Drained_Text_Grunt2After:
-	.string "Go on, then. The cave mouth isn't a\n"
-	.string "welcome mat.$"
+	.string "Go on, then. I am not following you\n"
+	.string "into that cavern.$"
 
 LakeValor_Drained_EventScript_Grunt3::
 	trainerbattle_single TRAINER_GALACTIC_GRUNT_LAKE_VALOR_3, LakeValor_Drained_Text_Grunt3Intro, LakeValor_Drained_Text_Grunt3Defeat
@@ -96,47 +96,9 @@ LakeValor_Drained_Text_Grunt3After:
 	.string "The Commander doesn't retreat from\n"
 	.string "a single Trainer.$"
 
-LakeValor_Drained_EventScript_Saturn::
+LakeValor_Drained_EventScript_EnterCavern::
 	lock
-	faceplayer
-	goto_if_set FLAG_DEFEATED_SATURN_LAKE_VALOR, LakeValor_Drained_EventScript_SaturnAfter
-	msgbox LakeValor_Drained_Text_SaturnIntro, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_COMMANDER_SATURN_VALOR, LakeValor_Drained_Text_SaturnDefeat
-	goto LakeValor_Drained_EventScript_SaturnDefeated
-	end
-
-LakeValor_Drained_EventScript_SaturnDefeated::
-	setflag FLAG_DEFEATED_SATURN_LAKE_VALOR
-	msgbox LakeValor_Drained_Text_SaturnLeave, MSGBOX_DEFAULT
-	closemessage
-	fadescreen FADE_TO_BLACK
-	setflag FLAG_HIDE_LAKE_VALOR_SATURN
-	setflag FLAG_HIDE_LAKE_VALOR_GRUNTS
-	removeobject LOCALID_LAKE_VALOR_SATURN
-	fadescreen FADE_FROM_BLACK
+	warp MAP_VALOR_CAVERN, 14, 28
+	waitstate
 	release
 	end
-
-LakeValor_Drained_EventScript_SaturnAfter::
-	msgbox LakeValor_Drained_Text_SaturnAfter, MSGBOX_DEFAULT
-	release
-	end
-
-LakeValor_Drained_Text_SaturnIntro:
-	.string "So a Trainer followed the blast.\n"
-	.string "I am Saturn, of Team Galactic.\p"
-	.string "This lake has already served its\n"
-	.string "purpose. You will not undo our work.$"
-
-LakeValor_Drained_Text_SaturnDefeat:
-	.string "A setback... nothing more.$"
-
-LakeValor_Drained_Text_SaturnLeave:
-	.string "The cavern behind me can wait.\n"
-	.string "We already took what we needed.\p"
-	.string "Don't mistake one loss for the end\n"
-	.string "of this plan.$"
-
-LakeValor_Drained_Text_SaturnAfter:
-	.string "Saturn is already gone.\n"
-	.string "The cavern stays sealed for now.$"

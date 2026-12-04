@@ -1,6 +1,7 @@
 AcuityCavern_MapScripts::
 	.byte 0
 
+@ TODO(m68): Officially Uxie returns here after Galactic releases the lake spirits.
 
 AcuityCavern_EventScript_Uxie::
 	lock
@@ -10,6 +11,7 @@ AcuityCavern_EventScript_Uxie::
 	setwildbattle SPECIES_UXIE, 50
 	dowildbattle
 	setflag FLAG_DEFEATED_UXIE_ACUITY
+	removeobject VAR_LAST_TALKED
 	release
 	end
 
@@ -19,8 +21,9 @@ AcuityCavern_EventScript_Uxie_Gone::
 	end
 
 AcuityCavern_EventScript_Uxie_Text:
-	.string "A knowing gaze pierces the dark...\n"
-	.string "Uxie appears!$"
+	.string "A calm light gathers in the chamber.\n"
+	.string "Uxie is watching you.$"
 
 AcuityCavern_EventScript_Uxie_GoneText:
-	.string "Only ripples remain on the cavern floor.$"
+	.string "The chamber is quiet now.\n"
+	.string "Only the stone remembers.$"

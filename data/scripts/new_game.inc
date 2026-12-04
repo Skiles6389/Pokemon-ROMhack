@@ -341,6 +341,8 @@ EventScript_ResetAllMapFlags::
 	setflag FLAG_HIDE_LAKE_VERITY_TEAM_GALACTIC
 	@ Jupiter at Lake Acuity appears after the lakes arc unlocks (cleared after Saturn).
 	setflag FLAG_HIDE_LAKE_ACUITY_JUPITER
+	setflag FLAG_HIDE_LAKE_ACUITY_RIVAL
+	setflag FLAG_HIDE_LAKE_VALOR_SATURN
 	setflag FLAG_HIDE_SANDGEM_BARRY
 	setflag FLAG_HIDE_SANDGEM_LAB_ASSISTANT
 	setflag FLAG_HIDE_JUBILIFE_BARRY

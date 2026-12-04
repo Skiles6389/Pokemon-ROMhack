@@ -356,6 +356,7 @@ gStdScripts_End::
 	.include "data/maps/RuinManiacCave_Long/scripts.inc"
 	.include "data/maps/LakeValor_Stub/scripts.inc"
 	.include "data/maps/LakeValor_Drained/scripts.inc"
+	.include "data/maps/ValorCavern/scripts.inc"
 	.include "data/maps/LakeValor_Normal/scripts.inc"
 	.include "data/maps/Route213_PastoriaGate/scripts.inc"
 	.include "data/maps/Route213_EastHouse/scripts.inc"

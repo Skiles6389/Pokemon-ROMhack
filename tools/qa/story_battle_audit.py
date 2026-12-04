@@ -55,7 +55,7 @@ STORY_NO_INTRO = [
     ("PokemonLeague_Sinnoh_CynthiasRoom", r"TRAINER_CHAMPION_CYNTHIA", None),
     ("ValleyWindworks_Interior", r"TRAINER_COMMANDER_MARS", None),
     ("TeamGalacticEternaBuilding_4F", r"TRAINER_COMMANDER_JUPITER", None),
-    ("LakeValor_Drained", r"TRAINER_COMMANDER_SATURN", None),
+    ("ValorCavern", r"TRAINER_COMMANDER_SATURN", None),
     ("LakeAcuity", r"TRAINER_COMMANDER_JUPITER_ACUITY", None),
 ]
 

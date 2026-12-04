@@ -10309,7 +10309,7 @@
       "width": 64,
       "height": 64,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Pacifidlog",
+      "secondary_tileset": "gTileset_Rustboro",
       "border_filepath": "data/layouts/LakeAcuity/border.bin",
       "blockdata_filepath": "data/layouts/LakeAcuity/map.bin",
       "layout_version": "emerald"
@@ -11654,6 +11654,17 @@
       "secondary_tileset": "gTileset_Mauville",
       "border_filepath": "data/layouts/LakeValor_Normal/border.bin",
       "blockdata_filepath": "data/layouts/LakeValor_Normal/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VALOR_CAVERN",
+      "name": "ValorCavern_Layout",
+      "width": 32,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ValorCavern/border.bin",
+      "blockdata_filepath": "data/layouts/ValorCavern/map.bin",
       "layout_version": "emerald"
     }
   ]
