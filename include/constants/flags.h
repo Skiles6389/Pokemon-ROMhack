@@ -1906,7 +1906,9 @@
 #define FLAG_HIDDEN_ITEM_FUEGO_BIG_MUSHROOM      (DAILY_FLAGS_END + 6)
 #define FLAG_ITEM_TURNBACK_REAPER_CLOTH          (DAILY_FLAGS_END + 7)
 #define FLAG_UNUSED_M73_PAD                      (DAILY_FLAGS_END + 8)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 9)
+#define FLAG_HALL_OF_ORIGIN_ARCEUS_READY         (DAILY_FLAGS_END + 9)
+#define FLAG_DEFEATED_ARCEUS                     (DAILY_FLAGS_END + 10)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 11)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000

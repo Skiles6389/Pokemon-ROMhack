@@ -1974,6 +1974,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/VeilstoneCity_GalacticHQ_Cyrus/scripts.inc"
 	.include "data/maps/MtCoronet_UpperStub/scripts.inc"
 	.include "data/maps/SpearPillar_Distorted/scripts.inc"
+	.include "data/maps/HallOfOrigin/scripts.inc"
 	.include "data/maps/DistortionWorld_1F/scripts.inc"
 	.include "data/maps/DistortionWorld_B1F/scripts.inc"
 	.include "data/maps/DistortionWorld_B2F/scripts.inc"

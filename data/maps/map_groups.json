@@ -240,7 +240,8 @@
     "Route229",
     "Route230",
     "ResortArea",
-    "StarkMountain_Outside"
+    "StarkMountain_Outside",
+    "HallOfOrigin"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
