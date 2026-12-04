@@ -11952,6 +11952,17 @@
       "border_filepath": "data/layouts/OldChateau_SideRoomsWest/border.bin",
       "blockdata_filepath": "data/layouts/OldChateau_SideRoomsWest/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_OLD_CHATEAU_SIDE_ROOMS_EAST",
+      "name": "OldChateau_SideRoomsEast_Layout",
+      "width": 9,
+      "height": 10,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/OldChateau_SideRoomsEast/border.bin",
+      "blockdata_filepath": "data/layouts/OldChateau_SideRoomsEast/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
