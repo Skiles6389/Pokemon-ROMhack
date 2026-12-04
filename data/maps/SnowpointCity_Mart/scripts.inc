@@ -2,8 +2,22 @@ SnowpointCity_Mart_MapScripts::
 	.byte 0
 
 SnowpointCity_Mart_EventScript_Clerk::
-	msgbox SnowpointCity_Mart_EventScript_Clerk_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart SnowpointCity_Mart_Items
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
 
-SnowpointCity_Mart_EventScript_Clerk_Text:
-	.string "Stock healing items before Lake Acuity.\nGalactic still prowls the shoreline.$"
+	.align 2
+SnowpointCity_Mart_Items:
+	.2byte ITEM_ULTRA_BALL
+	.2byte ITEM_HYPER_POTION
+	.2byte ITEM_FULL_HEAL
+	.2byte ITEM_REVIVE
+	.2byte ITEM_ICE_HEAL
+	.2byte ITEM_ESCAPE_ROPE
+	.2byte ITEM_SUPER_REPEL
+	pokemartlistend

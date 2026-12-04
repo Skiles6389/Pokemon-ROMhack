@@ -431,6 +431,14 @@
       "y": 16,
       "respawn_map": "MAP_PASTORIA_CITY_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_PASTORIA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SNOWPOINT_CITY",
+      "map": "MAP_SNOWPOINT_CITY",
+      "x": 27,
+      "y": 42,
+      "respawn_map": "MAP_SNOWPOINT_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_SNOWPOINT_NURSE"
     }
   ]
 }

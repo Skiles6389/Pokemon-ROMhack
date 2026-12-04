@@ -16,6 +16,7 @@ SnowpointCity_Gym_EventScript_CandiceDefeated::
 	call Common_EventScript_PlayGymBadgeFanfare
 	msgbox SnowpointCity_Gym_Text_IcicleBadgeInfo, MSGBOX_DEFAULT
 	setflag FLAG_BADGE07_GET
+	setflag FLAG_HIDE_SNOWPOINT_TEMPLE_GUARD
 	goto SnowpointCity_Gym_EventScript_GiveTM
 	end
 
@@ -75,8 +76,8 @@ SnowpointCity_Gym_Text_CandiceAfter:
 	.string "Stay sharp out there.$"
 
 SnowpointCity_Gym_Text_ReceivedIcicleBadge:
-	.string "{PLAYER} received the ICICLE BADGE\n"
-	.string "from CANDICE.$"
+	.string "{PLAYER} was handed a frost badge\n"
+	.string "by CANDICE.$"
 
 SnowpointCity_Gym_Text_IcicleBadgeInfo:
 	.string "With the ICICLE BADGE, more machines\n"

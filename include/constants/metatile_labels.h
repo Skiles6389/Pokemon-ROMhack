@@ -607,6 +607,17 @@
 #define METATILE_Rustboro_Snow_Boulder 0x37D
 #define METATILE_Rustboro_Snow_FaceL   0x37E
 #define METATILE_Rustboro_Snow_FaceR   0x37F
+#define METATILE_Rustboro_Ice_RidgeL  0x380
+#define METATILE_Rustboro_Ice_RidgeC  0x381
+#define METATILE_Rustboro_Ice_RidgeCL 0x382
+#define METATILE_Rustboro_Ice_RidgeR  0x383
+#define METATILE_Rustboro_Ice_RoofL   0x384
+#define METATILE_Rustboro_Ice_RoofC   0x385
+#define METATILE_Rustboro_Ice_RoofCR  0x386
+#define METATILE_Rustboro_Ice_RoofR   0x387
+#define METATILE_Rustboro_Ice_EaveL   0x388
+#define METATILE_Rustboro_Ice_EaveC   0x389
+#define METATILE_Rustboro_Ice_EaveR   0x38A
 
 // gTileset_SSAnne
 #define METATILE_SSAnne_Door  0x281
