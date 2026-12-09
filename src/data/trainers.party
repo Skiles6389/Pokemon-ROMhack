@@ -19153,7 +19153,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
-=== TRAINER_GALACTIC_HQ_GRUNT_A ===
+=== TRAINER_GALACTIC_WAREHOUSE_GRUNT_1 ===
 Name: Grunt
 Class: Team Aqua
 Pic: Aqua Grunt M
@@ -19162,12 +19162,11 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Golbat
-Level: 37
+Glameow (F)
+Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
 
-=== TRAINER_GALACTIC_HQ_GRUNT_B ===
+=== TRAINER_GALACTIC_WAREHOUSE_GRUNT_2 ===
 Name: Grunt
 Class: Team Aqua
 Pic: Aqua Grunt F
@@ -19176,36 +19175,52 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Toxicroak
+Glameow (F)
+Level: 37
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Murkrow (M)
 Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
 
-=== TRAINER_COMMANDER_MARS_HQ ===
-Name: Mars
+Croagunk (M)
+Level: 39
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_COMMANDER_SATURN_HQ ===
+Name: Saturn
 Class: Team Aqua
-Pic: Aqua Admin F
+Pic: Aqua Admin M
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Purugly
-Level: 40
+Golbat (F)
+Level: 42
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Bite
+- Air Cutter
+- Poison Fang
+- Confuse Ray
 
 Bronzor
-Level: 40
+Level: 42
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Extrasensory
+- Gyro Ball
+- Confuse Ray
+- Shadow Ball
 
-Golbat
-Level: 41
+Toxicroak (F) @ Sitrus Berry
+Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Brick Break
+- Feint Attack
+- X-Scissor
+- Poison Jab
 
-=== TRAINER_GALACTIC_HQ_GRUNT_C ===
+=== TRAINER_GALACTIC_HQ_1F_GRUNT_1 ===
 Name: Grunt
 Class: Team Aqua
 Pic: Aqua Grunt M
@@ -19214,10 +19229,9 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Bronzor
-Level: 39
+Stunky (M)
+Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
 
 === TRAINER_LEADER_CYRUS_HQ ===
 Name: Cyrus
@@ -19228,20 +19242,29 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Honchkrow
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-
-Gyarados
-Level: 42
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-
-Weavile
+Sneasel (M)
 Level: 44
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Screech
+- Ice Punch
+- Slash
+- Quick Attack
+
+Crobat (M)
+Level: 44
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Air Cutter
+- Poison Fang
+- Supersonic
+- Bite
+
+Honchkrow (M) @ Sitrus Berry
+Level: 46
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Night Shade
+- Feint Attack
+- Drill Peck
+- Astonish
 
 === TRAINER_LEADER_CYRUS_SPEAR ===
 Name: Cyrus
@@ -22534,3 +22557,122 @@ Houndour
 Level: 40
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
+
+=== TRAINER_SCIENTIST_FREDRICK_HQ ===
+Name: Fredrick
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Kirlia (M)
+Level: 40
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Kadabra (M)
+Level: 40
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_GALACTIC_HQ_2F_GRUNT_1 ===
+Name: Grunt
+Class: Team Aqua
+Pic: Aqua Grunt M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Golbat (M)
+Level: 40
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Golbat (M)
+Level: 38
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_GALACTIC_HQ_2F_GRUNT_2 ===
+Name: Grunt
+Class: Team Aqua
+Pic: Aqua Grunt F
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Golbat (F)
+Level: 39
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Houndour (F)
+Level: 39
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_SCIENTIST_DARRIUS_HQ ===
+Name: Darrius
+Class: Scientist Frlg
+Pic: Scientist Frlg
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Porygon2
+Level: 42
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_GALACTIC_HQ_3F_GRUNT_1 ===
+Name: Grunt
+Class: Team Aqua
+Pic: Aqua Grunt M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Stunky (M)
+Level: 38
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Croagunk (M)
+Level: 40
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_GALACTIC_HQ_3F_GRUNT_2 ===
+Name: Grunt
+Class: Team Aqua
+Pic: Aqua Grunt F
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Croagunk (F)
+Level: 38
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Stunky (F)
+Level: 38
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Glameow (F)
+Level: 38
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_GALACTIC_HQ_3F_GRUNT_3 ===
+Name: Grunt
+Class: Team Aqua
+Pic: Aqua Grunt M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Murkrow (M)
+Level: 39
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+Stunky (M)
+Level: 39
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe

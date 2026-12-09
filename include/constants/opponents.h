@@ -1166,15 +1166,15 @@
 
 #define TRAINER_ACE_SNOWPOINT_B                    948 // Sinnoh M25
 
-#define TRAINER_GALACTIC_HQ_GRUNT_A                    949 // Sinnoh M26
+#define TRAINER_GALACTIC_WAREHOUSE_GRUNT_1           949 // Sinnoh M79 warehouse B1F
 
-#define TRAINER_GALACTIC_HQ_GRUNT_B                    950 // Sinnoh M26
+#define TRAINER_GALACTIC_WAREHOUSE_GRUNT_2           950 // Sinnoh M79 warehouse B1F
 
-#define TRAINER_COMMANDER_MARS_HQ                    951 // Sinnoh M26
+#define TRAINER_COMMANDER_SATURN_HQ                  951 // Sinnoh M79 HQ lab
 
-#define TRAINER_GALACTIC_HQ_GRUNT_C                    952 // Sinnoh M26
+#define TRAINER_GALACTIC_HQ_1F_GRUNT_1               952 // Sinnoh M79 HQ 1F
 
-#define TRAINER_LEADER_CYRUS_HQ                    953 // Sinnoh M26
+#define TRAINER_LEADER_CYRUS_HQ                      953 // Sinnoh M79 HQ office
 
 #define TRAINER_LEADER_CYRUS_SPEAR                    954 // Sinnoh M26
 
@@ -1483,7 +1483,14 @@
 #define TRAINER_GALACTIC_GRUNT_CORONET_3F_2 1122 // m76 Mt. Coronet 3F
 #define TRAINER_GALACTIC_GRUNT_CORONET_4F_1 1123 // m77 Mt. Coronet 4F Rooms 1&2
 #define TRAINER_GALACTIC_GRUNT_CORONET_4F_2 1124 // m77 Mt. Coronet 4F Rooms 1&2
-#define TRAINERS_COUNT_EMERALD     1125
+#define TRAINER_SCIENTIST_FREDRICK_HQ                1125 // Sinnoh M79 HQ 1F
+#define TRAINER_GALACTIC_HQ_2F_GRUNT_1               1126 // Sinnoh M79 HQ 2F
+#define TRAINER_GALACTIC_HQ_2F_GRUNT_2               1127 // Sinnoh M79 HQ 2F
+#define TRAINER_SCIENTIST_DARRIUS_HQ                 1128 // Sinnoh M79 HQ 2F
+#define TRAINER_GALACTIC_HQ_3F_GRUNT_1               1129 // Sinnoh M79 HQ 3F
+#define TRAINER_GALACTIC_HQ_3F_GRUNT_2               1130 // Sinnoh M79 HQ 3F
+#define TRAINER_GALACTIC_HQ_3F_GRUNT_3               1131 // Sinnoh M79 HQ 3F
+#define TRAINERS_COUNT_EMERALD     1132
 #define MAX_TRAINERS_COUNT_EMERALD 1024
 
 #if IS_FRLG

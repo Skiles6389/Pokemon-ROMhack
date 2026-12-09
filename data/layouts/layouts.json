@@ -9899,9 +9899,9 @@
     {
       "id": "LAYOUT_VEILSTONE_CITY_GALACTIC_WAREHOUSE",
       "name": "VeilstoneCity_GalacticWarehouse_Layout",
-      "width": 16,
-      "height": 14,
-      "primary_tileset": "gTileset_General",
+      "width": 17,
+      "height": 13,
+      "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_Facility",
       "border_filepath": "data/layouts/VeilstoneCity_GalacticWarehouse/border.bin",
       "blockdata_filepath": "data/layouts/VeilstoneCity_GalacticWarehouse/map.bin",
@@ -12039,6 +12039,17 @@
       "secondary_tileset": "gTileset_Facility",
       "border_filepath": "data/layouts/OldChateau_Bedroom5/border.bin",
       "blockdata_filepath": "data/layouts/OldChateau_Bedroom5/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VEILSTONE_CITY_GALACTIC_WAREHOUSE_B1F",
+      "name": "VeilstoneCity_GalacticWarehouse_B1F_Layout",
+      "width": 85,
+      "height": 21,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/VeilstoneCity_GalacticWarehouse_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/VeilstoneCity_GalacticWarehouse_B1F/map.bin",
       "layout_version": "emerald"
     }
   ]

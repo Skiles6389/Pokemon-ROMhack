@@ -1954,7 +1954,13 @@
 #define FLAG_OLD_CHATEAU_ROTOM_TV_STUB                             (DAILY_FLAGS_END + 53)
 #define FLAG_HIDE_OLD_CHATEAU_BEDROOM_4_GHOST_TWIN                 (DAILY_FLAGS_END + 54)
 #define FLAG_ITEM_OLD_CHATEAU_BEDROOM_5_TM90                       (DAILY_FLAGS_END + 55)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 56)
+#define FLAG_ITEM_GALACTIC_WAREHOUSE_DUSK_STONE                    (DAILY_FLAGS_END + 56)
+#define FLAG_VEILSTONE_WAREHOUSE_UNLOCKED                          (DAILY_FLAGS_END + 57)
+#define FLAG_ITEM_GALACTIC_WAREHOUSE_GALACTIC_KEY                  (DAILY_FLAGS_END + 58)
+#define FLAG_GOT_GALACTIC_KEY                                      (DAILY_FLAGS_END + 59)
+#define FLAG_ITEM_GALACTIC_WAREHOUSE_TM36                          (DAILY_FLAGS_END + 60)
+#define FLAG_ITEM_GALACTIC_WAREHOUSE_ZINC                          (DAILY_FLAGS_END + 61)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 61)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000
