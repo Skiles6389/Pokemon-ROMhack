@@ -12051,6 +12051,17 @@
       "border_filepath": "data/layouts/VeilstoneCity_GalacticWarehouse_B1F/border.bin",
       "blockdata_filepath": "data/layouts/VeilstoneCity_GalacticWarehouse_B1F/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VEILSTONE_CITY_GALACTIC_WAREHOUSE_B2F",
+      "name": "VeilstoneCity_GalacticWarehouse_B2F_Layout",
+      "width": 14,
+      "height": 11,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/VeilstoneCity_GalacticWarehouse_B2F/border.bin",
+      "blockdata_filepath": "data/layouts/VeilstoneCity_GalacticWarehouse_B2F/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

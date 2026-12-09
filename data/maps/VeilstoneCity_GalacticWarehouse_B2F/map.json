@@ -1,0 +1,43 @@
+{
+  "id": "MAP_VEILSTONE_CITY_GALACTIC_WAREHOUSE_B2F",
+  "name": "VeilstoneCity_GalacticWarehouse_B2F",
+  "layout": "LAYOUT_VEILSTONE_CITY_GALACTIC_WAREHOUSE_B2F",
+  "music": "MUS_PL_ENCOUNTER_GALACTIC",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_GALACTIC_WAREHOUSE",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_M",
+      "x": 4,
+      "y": 7,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "VeilstoneCity_GalacticWarehouse_B2F_EventScript_Grunt",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 1,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_WAREHOUSE_B1F",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

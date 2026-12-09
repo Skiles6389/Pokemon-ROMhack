@@ -64,6 +64,9 @@ HM_GATED_WARPS = {
     "EternaForest": {(74, 15)},
 }
 
+# Steel-shutter metatiles that scripts swap for floor (Galactic Warehouse / HQ).
+STORY_SHUTTER_METATILES = {0x2db, 0x2dc}
+
 # Behaviours that require Surf (not puddles / shallow water).
 SURF_BEHAVIORS = {
     0x10,  # MB_POND_WATER
@@ -215,6 +218,10 @@ def check_map(name: str) -> dict:
             if foot_walkable(layout, mt, coll):
                 foot.add((x, y))
 
+    # Story shutters (script-opened steel shutters, metatiles 0x2db/0x2dc) are
+    # solid in the static map but open via setmetatile once their flag is set.
+    shutter_pos = {(x, y) for y in range(h) for x in range(w) if cells[y][x][0] in STORY_SHUTTER_METATILES}
+
     for wr in gated_warps:
         notes.append(f"warp#{wr['i']} {wr['pos']} is an HM-gated optional branch (Cut)")
 
@@ -325,6 +332,10 @@ def check_map(name: str) -> dict:
             return "ok"
         if pos in reach_sm:
             return "smash_gated"
+        if shutter_pos:
+            story = flood([wr["pos"] for wr in warps if wr["pos"] in foot], foot | shutter_pos)
+            if pos in story:
+                return "story_gated"
         # reachable from a warp if we also allow surf
         both = flood([wr["pos"] for wr in warps if wr["pos"] in foot | surf], foot | surf)
         both_sm = flood([wr["pos"] for wr in warps if wr["pos"] in foot | surf], (foot - rock_pos) | surf | rock_pos)
@@ -341,6 +352,8 @@ def check_map(name: str) -> dict:
             issues.append(f"item {label} {it['pos']} not on standable floor")
         elif st == "unreachable":
             issues.append(f"item {label} {it['pos']} unreachable even with Rock Smash")
+        elif st == "story_gated":
+            notes.append(f"item {label} {it['pos']} sits behind a story shutter (opened by script flag)")
         elif st == "smash_gated":
             notes.append(f"item {label} {it['pos']} requires an HM (Rock Smash/Cut)")
         elif st == "surf_gated":
@@ -354,6 +367,8 @@ def check_map(name: str) -> dict:
             issues.append(f"trainer {tr['script']} {tr['pos']} not on standable floor")
         elif st in ("unreachable", "surf_gated"):
             issues.append(f"trainer {tr['script']} {tr['pos']} not reachable on foot ({st})")
+        elif st == "story_gated":
+            notes.append(f"trainer {tr['script']} {tr['pos']} sits behind a story shutter (opened by script flag)")
         elif st == "smash_gated":
             notes.append(f"trainer {tr['script']} {tr['pos']} requires Rock Smash")
 
