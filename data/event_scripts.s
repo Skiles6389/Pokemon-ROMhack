@@ -377,6 +377,7 @@ gStdScripts_End::
 	.include "data/maps/OldChateau_DiningArea/scripts.inc"
 	.include "data/maps/OldChateau_Corridor/scripts.inc"
 	.include "data/maps/OldChateau_Bedroom1/scripts.inc"
+	.include "data/maps/OldChateau_Bedroom2/scripts.inc"
 	.include "data/maps/HearthomeCity_SoutheastHouse/scripts.inc"
 	.include "data/maps/HearthomeCity_NortheastHouse/scripts.inc"
 	.include "data/maps/VeilstoneCity_GalacticHQ_Stub/scripts.inc"

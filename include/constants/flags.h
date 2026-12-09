@@ -1951,7 +1951,8 @@
 #define FLAG_HIDDEN_ITEM_OLD_CHATEAU_DINING_AREA_HONEY         (DAILY_FLAGS_END + 50)
 #define FLAG_HIDE_OLD_CHATEAU_DINING_AREA_OLD_MAN              (DAILY_FLAGS_END + 51)
 #define FLAG_ITEM_OLD_CHATEAU_BEDROOM_1_DREAD_PLATE                (DAILY_FLAGS_END + 52)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 53)
+#define FLAG_OLD_CHATEAU_ROTOM_TV_STUB                             (DAILY_FLAGS_END + 53)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 54)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000

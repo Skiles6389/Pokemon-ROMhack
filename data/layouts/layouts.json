@@ -11996,6 +11996,17 @@
       "border_filepath": "data/layouts/OldChateau_Bedroom1/border.bin",
       "blockdata_filepath": "data/layouts/OldChateau_Bedroom1/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_OLD_CHATEAU_BEDROOM_2",
+      "name": "OldChateau_Bedroom2_Layout",
+      "width": 8,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/OldChateau_Bedroom2/border.bin",
+      "blockdata_filepath": "data/layouts/OldChateau_Bedroom2/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

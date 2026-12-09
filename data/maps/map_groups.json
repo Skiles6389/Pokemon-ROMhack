@@ -1451,7 +1451,8 @@
     "OldChateau_SideRoomsEast",
     "OldChateau_DiningArea",
     "OldChateau_Corridor",
-    "OldChateau_Bedroom1"
+    "OldChateau_Bedroom1",
+    "OldChateau_Bedroom2"
   ],
   "gMapGroup_IndoorM21": [
     "PokemonMansion_Stub",
