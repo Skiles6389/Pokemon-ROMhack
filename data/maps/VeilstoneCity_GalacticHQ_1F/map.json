@@ -117,6 +117,27 @@
       "dest_warp_id": "16"
     },
     {
+      "x": 4,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_2F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 19,
+      "y": 13,
+      "elevation": 0,
+      "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_2F",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 27,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_2F",
+      "dest_warp_id": "1"
+    },
+    {
       "x": 11,
       "y": 2,
       "elevation": 0,
@@ -135,42 +156,42 @@
       "y": 21,
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_1F",
-      "dest_warp_id": "6"
+      "dest_warp_id": "9"
     },
     {
       "x": 41,
       "y": 3,
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_1F",
-      "dest_warp_id": "5"
+      "dest_warp_id": "8"
     },
     {
       "x": 39,
       "y": 3,
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_1F",
-      "dest_warp_id": "8"
+      "dest_warp_id": "11"
     },
     {
       "x": 32,
       "y": 3,
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_1F",
-      "dest_warp_id": "7"
+      "dest_warp_id": "10"
     },
     {
       "x": 36,
       "y": 8,
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_1F",
-      "dest_warp_id": "10"
+      "dest_warp_id": "13"
     },
     {
       "x": 1,
       "y": 8,
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_1F",
-      "dest_warp_id": "9"
+      "dest_warp_id": "12"
     }
   ],
   "coord_events": [],

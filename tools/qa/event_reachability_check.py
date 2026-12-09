@@ -274,15 +274,19 @@ def check_map(name: str) -> dict:
         warp_components.append(("no_smash", comp))
         assigned |= {q for q in (ww["pos"] for ww in warps) if q in comp}
 
+    # Warps only need to connect once story shutters are open (they are
+    # opened by script flags), so the warp-connectivity pass treats them as floor.
+    ns_warp = no_smash | shutter_pos
+    reach_ns_warp = flood(ns_seeds + [wr["pos"] for wr in warps if wr["pos"] in ns_warp], ns_warp)
     if len(warps) >= 2:
         # On a cave / interior (no connections) every warp must share a
         # no-smash foot component so the player cannot get stuck mid-map.
         # On a connected outdoor map, each warp only needs to be reachable
         # from a connection edge or another warp (disjoint seams are OK).
         has_conn = bool(meta.get("connections"))
-        ns_ok = all(wr["pos"] in reach_ns for wr in warps)
+        ns_ok = all(wr["pos"] in reach_ns_warp for wr in warps)
         if not ns_ok:
-            missing = [f"#{wr['i']}{wr['pos']}" for wr in warps if wr["pos"] not in reach_ns]
+            missing = [f"#{wr['i']}{wr['pos']}" for wr in warps if wr["pos"] not in reach_ns_warp]
             issues.append(f"warps not reachable without Rock Smash/Surf: {', '.join(missing)}")
         elif not has_conn:
             # Still require all warps to share one component (Ravaged Path).
@@ -290,9 +294,9 @@ def check_map(name: str) -> dict:
             seen = set()
             for wr in warps:
                 p = wr["pos"]
-                if p in seen or p not in no_smash:
+                if p in seen or p not in ns_warp:
                     continue
-                comp = flood([p], no_smash)
+                comp = flood([p], ns_warp)
                 comps.append(comp)
                 seen |= {ww["pos"] for ww in warps if ww["pos"] in comp}
             if len(comps) > 1:
@@ -314,7 +318,7 @@ def check_map(name: str) -> dict:
                 dest_comps: dict[str, list[int]] = {}
                 for wr in warps:
                     dest = wr.get("dest")
-                    if not dest or wr["pos"] not in no_smash:
+                    if not dest or wr["pos"] not in ns_warp:
                         continue
                     cid = next(id(c) for c in comps if wr["pos"] in c)
                     dest_comps.setdefault(dest, []).append(cid)
@@ -326,7 +330,7 @@ def check_map(name: str) -> dict:
                 self_id = meta.get("id")
                 all_w = [wr for wr in warps]
                 for wr in all_w:
-                    if wr.get("dest") != self_id or wr["pos"] not in no_smash:
+                    if wr.get("dest") != self_id or wr["pos"] not in ns_warp:
                         continue
                     try:
                         tgt = meta["warp_events"][int(wr["dest_id"])]

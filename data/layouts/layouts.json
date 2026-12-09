@@ -10383,8 +10383,8 @@
     {
       "id": "LAYOUT_VEILSTONE_CITY_GALACTIC_HQ_2F",
       "name": "VeilstoneCity_GalacticHQ_2F_Layout",
-      "width": 16,
-      "height": 12,
+      "width": 54,
+      "height": 24,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_Facility",
       "border_filepath": "data/layouts/VeilstoneCity_GalacticHQ_2F/border.bin",
