@@ -11974,6 +11974,17 @@
       "border_filepath": "data/layouts/OldChateau_DiningArea/border.bin",
       "blockdata_filepath": "data/layouts/OldChateau_DiningArea/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_OLD_CHATEAU_CORRIDOR",
+      "name": "OldChateau_Corridor_Layout",
+      "width": 39,
+      "height": 7,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/OldChateau_Corridor/border.bin",
+      "blockdata_filepath": "data/layouts/OldChateau_Corridor/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

@@ -51,6 +51,13 @@
       "elevation": 0,
       "dest_map": "MAP_OLD_CHATEAU_DINING_AREA",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 9,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_OLD_CHATEAU_CORRIDOR",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
