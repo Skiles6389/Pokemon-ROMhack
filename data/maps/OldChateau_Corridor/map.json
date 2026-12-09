@@ -51,6 +51,13 @@
       "elevation": 0,
       "dest_map": "MAP_OLD_CHATEAU_BEDROOM_4",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 34,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_OLD_CHATEAU_BEDROOM_5",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
