@@ -109,11 +109,18 @@
   ],
   "warp_events": [
     {
+      "x": 50,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_1F",
+      "dest_warp_id": "3"
+    },
+    {
       "x": 81,
       "y": 2,
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_WAREHOUSE_B2F",
-      "dest_warp_id": "0"
+      "dest_warp_id": "1"
     },
     {
       "x": 3,

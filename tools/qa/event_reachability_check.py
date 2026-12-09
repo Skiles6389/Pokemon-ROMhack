@@ -321,6 +321,22 @@ def check_map(name: str) -> dict:
                 for ids in dest_comps.values():
                     for x in ids[1:]:
                         union(ids[0], x)
+                # Intra-map warp pads: a warp whose destination is another warp
+                # of this same map links the two components directly.
+                self_id = meta.get("id")
+                all_w = [wr for wr in warps]
+                for wr in all_w:
+                    if wr.get("dest") != self_id or wr["pos"] not in no_smash:
+                        continue
+                    try:
+                        tgt = meta["warp_events"][int(wr["dest_id"])]
+                    except (KeyError, ValueError, IndexError):
+                        continue
+                    tp = (int(tgt["x"]), int(tgt["y"]))
+                    a = next((id(c) for c in comps if wr["pos"] in c), None)
+                    b = next((id(c) for c in comps if tp in c), None)
+                    if a is not None and b is not None:
+                        union(a, b)
                 nlink = len({find(id(c)) for c in comps})
                 if nlink > 1:
                     issues.append(f"warps sit in {nlink} disconnected no-smash components")
