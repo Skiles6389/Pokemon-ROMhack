@@ -1995,7 +1995,15 @@
 #define FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_NORTH_MOON_STONE        (DAILY_FLAGS_END + 95)
 #define FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_NORTH_REVIVAL_HERB      (DAILY_FLAGS_END + 96)
 #define FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_NORTH_ENERGY_ROOT       (DAILY_FLAGS_END + 97)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 97)
+#define FLAG_DW_MESPRIT_SIGHTED                                    (DAILY_FLAGS_END + 98)
+#define FLAG_DW_CYRUS_B3F_SCENE                                    (DAILY_FLAGS_END + 99)
+#define FLAG_DW_CYRUS_B4F_SCENE                                    (DAILY_FLAGS_END + 100)
+#define FLAG_DW_BOULDER_MESPRIT                                    (DAILY_FLAGS_END + 101)
+#define FLAG_DW_BOULDER_AZELF                                      (DAILY_FLAGS_END + 102)
+#define FLAG_DW_BOULDER_UXIE                                       (DAILY_FLAGS_END + 103)
+#define FLAG_DEFEATED_CYRUS_DISTORTION                             (DAILY_FLAGS_END + 104)
+#define FLAG_ITEM_DW_GRISEOUS_ORB                                  (DAILY_FLAGS_END + 105)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 105)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000
