@@ -22767,3 +22767,219 @@ Magmortar
 Level: 55
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
+
+=== TRAINER_ROUTE_225_RODOLFO ===
+Name: RODOLFO
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Starmie
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Water Pulse
+- Recover
+- Psychic
+- Swift
+
+Vibrava
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dragon Breath
+- Earthquake
+- Feint Attack
+- Screech
+
+=== TRAINER_ROUTE_225_ASHLEE ===
+Name: ASHLEE
+Class: Pkmn Ranger
+Pic: Pokemon Ranger F
+Gender: Female
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Linoone
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Covet
+- Slash
+- Rest
+- Belly Drum
+
+Arbok
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Spit Up
+- Mud Bomb
+- Gastro Acid
+- Haze
+
+=== TRAINER_ROUTE_225_AUDREY ===
+Name: AUDREY
+Class: Bird Keeper
+Pic: Bird Keeper
+Gender: Female
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Taillow
+Level: 51
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Double Team
+- Endeavor
+- Aerial Ace
+- Agility
+
+Farfetch'd
+Level: 53
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Night Slash
+- Air Slash
+- Feint
+- False Swipe
+
+Pidgeot
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Agility
+- Wing Attack
+- Roost
+- Tailwind
+
+=== TRAINER_ROUTE_225_DAISY ===
+Name: DAISY
+Class: Psychic
+Pic: Psychic F
+Gender: Female
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Slowpoke
+Level: 52
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Zen Headbutt
+- Slack Off
+- Amnesia
+- Psychic
+
+Slowbro
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Withdraw
+- Slack Off
+- Amnesia
+- Psychic
+
+=== TRAINER_ROUTE_225_GEOFFREY ===
+Name: GEOFFREY
+Class: Dragon Tamer
+Pic: Dragon Tamer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Gabite
+Level: 53
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Slash
+- Dragon Claw
+- Dig
+- Dragon Rush
+
+Altaria
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dragon Breath
+- Dragon Dance
+- Refresh
+- Dragon Pulse
+
+=== TRAINER_ROUTE_225_DEANNA ===
+Name: DEANNA
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Flaaffy
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Discharge
+- Power Gem
+- Signal Beam
+- Light Screen
+
+Tropius
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Solar Beam
+- Air Slash
+- Synthesis
+- Sunny Day
+
+=== TRAINER_ROUTE_225_DWAYNE ===
+Name: DWAYNE
+Class: Pkmn Ranger
+Pic: Pokemon Ranger M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Skarmory
+Level: 54
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Steel Wing
+- Air Slash
+- Slash
+- Night Slash
+
+Golduck
+Level: 54
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Screech
+- Psych Up
+- Zen Headbutt
+- Amnesia
+
+Donphan
+Level: 54
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Assurance
+- Scary Face
+- Earthquake
+- Giga Impact
+
+=== TRAINER_ROUTE_225_QUINN ===
+Name: QUINN
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Pinsir
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Superpower
+- X-Scissor
+- Swords Dance
+- Rock Tomb
+
+Lanturn
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Discharge
+- Signal Beam
+- Surf
+- Confuse Ray

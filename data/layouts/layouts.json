@@ -11010,7 +11010,7 @@
     {
       "id": "LAYOUT_ROUTE225",
       "name": "Route225_Layout",
-      "width": 64,
+      "width": 32,
       "height": 96,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Petalburg",

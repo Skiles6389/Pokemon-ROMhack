@@ -1492,7 +1492,15 @@
 #define TRAINER_GALACTIC_HQ_3F_GRUNT_3               1131 // Sinnoh M79 HQ 3F
 #define TRAINER_LEADER_VOLKNER_FIGHT_AREA            1132 // Sinnoh Fight Area
 #define TRAINER_ELITE_FOUR_FLINT_FIGHT_AREA          1133 // Sinnoh Fight Area
-#define TRAINERS_COUNT_EMERALD     1134
+#define TRAINER_ROUTE_225_RODOLFO                    1134 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_ASHLEE                     1135 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_AUDREY                     1136 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_DAISY                      1137 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_GEOFFREY                   1138 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_DEANNA                     1139 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_DWAYNE                     1140 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_QUINN                      1141 // Sinnoh Battle Zone
+#define TRAINERS_COUNT_EMERALD     1142
 #define MAX_TRAINERS_COUNT_EMERALD 1024
 
 #if IS_FRLG
