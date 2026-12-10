@@ -10526,8 +10526,8 @@
     {
       "id": "LAYOUT_DISTORTION_WORLD_GIRATINA_ROOM",
       "name": "DistortionWorld_GiratinaRoom_Layout",
-      "width": 32,
-      "height": 32,
+      "width": 27,
+      "height": 29,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/DistortionWorld_GiratinaRoom/border.bin",
