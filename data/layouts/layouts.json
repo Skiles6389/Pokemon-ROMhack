@@ -11142,8 +11142,8 @@
     {
       "id": "LAYOUT_ROUTE226",
       "name": "Route226_Layout",
-      "width": 64,
-      "height": 64,
+      "width": 96,
+      "height": 32,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/Route226/border.bin",

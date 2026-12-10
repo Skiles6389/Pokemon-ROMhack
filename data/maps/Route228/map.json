@@ -15,11 +15,6 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
-      "map": "MAP_ROUTE226",
-      "offset": 0,
-      "direction": "left"
-    },
-    {
       "map": "MAP_ROUTE229",
       "offset": 0,
       "direction": "down"

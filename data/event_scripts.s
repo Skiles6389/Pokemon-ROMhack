@@ -2062,6 +2062,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/PokemonLeague_Sinnoh_HallOfFame/scripts.inc"
 	.include "data/maps/Route224/scripts.inc"
 	.include "data/maps/Route225/scripts.inc"
+	.include "data/maps/Route228_Gate_ToRoute226/scripts.inc"
 	.include "data/maps/Route225_Gate_ToFightArea/scripts.inc"
 	.include "data/maps/FightArea/scripts.inc"
 	.include "data/maps/VictoryRoad_Sinnoh_Room2/scripts.inc"

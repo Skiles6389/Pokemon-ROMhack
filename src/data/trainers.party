@@ -22983,3 +22983,144 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Signal Beam
 - Surf
 - Confuse Ray
+
+=== TRAINER_ROUTE_226_GRAHAM ===
+Name: GRAHAM
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Tyrogue
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Helping Hand
+- Fake Out
+- Foresight
+
+Hitmonchan
+Level: 59
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Mega Punch
+- Detect
+- Counter
+- Close Combat
+
+=== TRAINER_ROUTE_226_GENEVA ===
+Name: GENEVA
+Class: Bird Keeper
+Pic: Bird Keeper
+Gender: Female
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Fearow
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Agility
+- Assurance
+- Roost
+- Drill Peck
+
+Xatu
+Level: 57
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Future Sight
+- Ominous Wind
+- Power Swap
+- Guard Swap
+
+=== TRAINER_ROUTE_226_STANLEY ===
+Name: STANLEY
+Class: Dragon Tamer
+Pic: Dragon Tamer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Dratini
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Safeguard
+- Dragon Dance
+- Outrage
+- Hyper Beam
+
+Altaria
+Level: 57
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dragon Breath
+- Dragon Dance
+- Refresh
+- Dragon Pulse
+
+=== TRAINER_ROUTE_226_LYDIA ===
+Name: LYDIA
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Marill
+Level: 54
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Double-Edge
+- Rain Dance
+- Aqua Tail
+- Hydro Pump
+
+Spheal
+Level: 54
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Rest
+- Snore
+- Blizzard
+- Sheer Cold
+
+Wailmer
+Level: 54
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Amnesia
+- Dive
+- Bounce
+- Hydro Pump
+
+=== TRAINER_ROUTE_226_WADE ===
+Name: WADE
+Class: Swimmer M
+Pic: Swimmer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Carvanha
+Level: 53
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Crunch
+- Aqua Jet
+- Agility
+- Take Down
+
+Carvanha
+Level: 53
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Crunch
+- Aqua Jet
+- Agility
+- Take Down
+
+Sharpedo
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Taunt
+- Agility
+- Skull Bash
+- Night Slash

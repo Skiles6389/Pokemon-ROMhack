@@ -1500,7 +1500,12 @@
 #define TRAINER_ROUTE_225_DEANNA                     1139 // Sinnoh Battle Zone
 #define TRAINER_ROUTE_225_DWAYNE                     1140 // Sinnoh Battle Zone
 #define TRAINER_ROUTE_225_QUINN                      1141 // Sinnoh Battle Zone
-#define TRAINERS_COUNT_EMERALD     1142
+#define TRAINER_ROUTE_226_GRAHAM                     1142 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_226_GENEVA                     1143 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_226_STANLEY                    1144 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_226_LYDIA                      1145 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_226_WADE                       1146 // Sinnoh Battle Zone
+#define TRAINERS_COUNT_EMERALD     1147
 #define MAX_TRAINERS_COUNT_EMERALD 1024
 
 #if IS_FRLG

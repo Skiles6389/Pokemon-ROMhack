@@ -1640,6 +1640,7 @@
     "Route230",
     "ResortArea",
     "StarkMountain_Outside",
-    "Route225_Gate_ToFightArea"
+    "Route225_Gate_ToFightArea",
+    "Route228_Gate_ToRoute226"
   ]
 }

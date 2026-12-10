@@ -2024,7 +2024,15 @@
 #define FLAG_HIDDEN_ITEM_SURVIVAL_AREA_PP_UP                       (DAILY_FLAGS_END + 124)
 #define FLAG_HIDE_SURVIVAL_AREA_BUCK                               (DAILY_FLAGS_END + 125)
 #define FLAG_HIDE_SURVIVAL_AREA_RIVAL                              (DAILY_FLAGS_END + 126)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 126)
+#define FLAG_ITEM_ROUTE_226_TM53                                   (DAILY_FLAGS_END + 127)
+#define FLAG_ITEM_ROUTE_226_CARBOS                                 (DAILY_FLAGS_END + 128)
+#define FLAG_ITEM_ROUTE_226_LAGGING_TAIL                           (DAILY_FLAGS_END + 129)
+#define FLAG_HIDDEN_ITEM_ROUTE_226_1                               (DAILY_FLAGS_END + 130)
+#define FLAG_HIDDEN_ITEM_ROUTE_226_2                               (DAILY_FLAGS_END + 131)
+#define FLAG_HIDDEN_ITEM_ROUTE_226_3                               (DAILY_FLAGS_END + 132)
+#define FLAG_HIDDEN_ITEM_ROUTE_226_4                               (DAILY_FLAGS_END + 133)
+#define FLAG_HIDDEN_ITEM_ROUTE_226_5                               (DAILY_FLAGS_END + 134)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 134)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000
