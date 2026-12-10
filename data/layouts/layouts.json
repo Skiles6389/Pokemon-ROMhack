@@ -10537,8 +10537,8 @@
     {
       "id": "LAYOUT_DISTORTION_WORLD_TURNBACK_CAVE_ROOM",
       "name": "DistortionWorld_TurnbackCaveRoom_Layout",
-      "width": 64,
-      "height": 64,
+      "width": 36,
+      "height": 20,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/DistortionWorld_TurnbackCaveRoom/border.bin",
