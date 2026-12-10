@@ -62,6 +62,13 @@
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_CYRUS",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 36,
+      "y": 1,
+      "elevation": 0,
+      "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_LAB",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
