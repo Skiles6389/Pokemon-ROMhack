@@ -358,6 +358,7 @@ gStdScripts_End::
 	.include "data/maps/MtCoronet_2F_Stub/scripts.inc"
 	.include "data/maps/MtCoronet_3F/scripts.inc"
 	.include "data/maps/MtCoronet_OutsideSouth/scripts.inc"
+	.include "data/maps/MtCoronet_OutsideNorth/scripts.inc"
 	.include "data/maps/MtCoronet_4F_Rooms12/scripts.inc"
 	.include "data/maps/RuinManiacCave/scripts.inc"
 	.include "data/maps/ManiacTunnel/scripts.inc"

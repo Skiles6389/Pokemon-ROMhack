@@ -61,15 +61,15 @@
       "x": 2,
       "y": 58,
       "elevation": 0,
-      "dest_map": "MAP_MT_CORONET_SUMMIT",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_MT_CORONET_OUTSIDE_NORTH",
+      "dest_warp_id": "2"
     },
     {
       "x": 3,
       "y": 58,
       "elevation": 0,
-      "dest_map": "MAP_MT_CORONET_SUMMIT",
-      "dest_warp_id": "1"
+      "dest_map": "MAP_MT_CORONET_OUTSIDE_NORTH",
+      "dest_warp_id": "2"
     }
   ],
   "coord_events": [],

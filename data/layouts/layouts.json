@@ -12106,6 +12106,17 @@
       "border_filepath": "data/layouts/VeilstoneCity_GalacticHQ_Lab/border.bin",
       "blockdata_filepath": "data/layouts/VeilstoneCity_GalacticHQ_Lab/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MT_CORONET_OUTSIDE_NORTH",
+      "name": "MtCoronet_OutsideNorth_Layout",
+      "width": 64,
+      "height": 44,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Rustboro",
+      "border_filepath": "data/layouts/MtCoronet_OutsideNorth/border.bin",
+      "blockdata_filepath": "data/layouts/MtCoronet_OutsideNorth/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

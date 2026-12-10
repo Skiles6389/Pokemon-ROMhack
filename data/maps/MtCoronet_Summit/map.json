@@ -20,15 +20,15 @@
       "x": 5,
       "y": 18,
       "elevation": 0,
-      "dest_map": "MAP_MT_CORONET_TUNNEL",
-      "dest_warp_id": "2"
+      "dest_map": "MAP_MT_CORONET_OUTSIDE_NORTH",
+      "dest_warp_id": "1"
     },
     {
       "x": 5,
       "y": 19,
       "elevation": 0,
-      "dest_map": "MAP_MT_CORONET_TUNNEL",
-      "dest_warp_id": "3"
+      "dest_map": "MAP_MT_CORONET_OUTSIDE_NORTH",
+      "dest_warp_id": "1"
     },
     {
       "x": 15,
