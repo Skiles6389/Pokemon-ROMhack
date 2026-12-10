@@ -21181,26 +21181,40 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_RANGER_DESHAWN_PG ===
-Name: Pg
-Class: Cooltrainer
-Pic: Cooltrainer M
+Name: DESHAWN
+Class: Pkmn Ranger
+Pic: Pokemon Ranger M
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Floatzel
-Level: 52
+Staraptor
+Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Close Combat
+- Brave Bird
+- Quick Attack
+- U-turn
 
 Luxray
-Level: 51
+Level: 56
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Crunch
+- Thunder Fang
+- Ice Fang
+- Swagger
+
+Floatzel
+Level: 57
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Aqua Jet
+- Crunch
+- Ice Fang
+- Waterfall
 
 === TRAINER_ACE_TRAINER_FELIX_PG ===
-Name: Pg
+Name: FELIX
 Class: Cooltrainer
 Pic: Cooltrainer M
 Gender: Male
@@ -21208,53 +21222,71 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Floatzel
-Level: 52
+Lucario
+Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Aura Sphere
+- Extreme Speed
+- Close Combat
+- Bone Rush
 
-Luxray
-Level: 51
+Roserade
+Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Sludge Bomb
+- Leaf Storm
+- Shadow Ball
+- Sleep Powder
 
 === TRAINER_ACE_TRAINER_DANA_PG ===
-Name: Pg
+Name: DANA
 Class: Cooltrainer
-Pic: Cooltrainer M
-Gender: Male
+Pic: Cooltrainer F
+Gender: Female
 Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Floatzel
-Level: 52
+Milotic
+Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Surf
+- Recover
+- Ice Beam
+- Mirror Coat
 
-Luxray
-Level: 51
+Togekiss
+Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
 
 === TRAINER_ACE_TRAINER_SANDRA_PG ===
-Name: Pg
+Name: SANDRA
 Class: Cooltrainer
-Pic: Cooltrainer M
-Gender: Male
+Pic: Cooltrainer F
+Gender: Female
 Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Floatzel
-Level: 52
+Gardevoir
+Level: 59
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Psychic
+- Moonblast
+- Calm Mind
+- Shadow Ball
 
-Luxray
-Level: 51
+Garchomp
+Level: 60
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Earthquake
+- Dragon Claw
+- Fire Fang
+- Swords Dance
 
 === TRAINER_SWIMMER_GLENN_PG ===
 Name: Pg

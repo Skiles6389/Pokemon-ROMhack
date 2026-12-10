@@ -2050,7 +2050,12 @@
 #define FLAG_HIDDEN_ITEM_ROUTE_228_4                               (DAILY_FLAGS_END + 150)
 #define FLAG_HIDDEN_ITEM_ROUTE_228_5                               (DAILY_FLAGS_END + 151)
 #define FLAG_HIDDEN_ITEM_ROUTE_228_6                               (DAILY_FLAGS_END + 152)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 152)
+#define FLAG_ITEM_ROUTE_229_REAPER_CLOTH                           (DAILY_FLAGS_END + 153)
+#define FLAG_ITEM_ROUTE_229_FULL_RESTORE                           (DAILY_FLAGS_END + 154)
+#define FLAG_ITEM_ROUTE_229_PROTEIN                                (DAILY_FLAGS_END + 155)
+#define FLAG_HIDDEN_ITEM_ROUTE_229_1                               (DAILY_FLAGS_END + 156)
+#define FLAG_RECEIVED_ROUTE_229_NUGGET                             (DAILY_FLAGS_END + 157)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 157)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000

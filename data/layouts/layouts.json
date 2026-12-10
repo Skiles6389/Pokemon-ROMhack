@@ -11220,7 +11220,7 @@
       "id": "LAYOUT_ROUTE229",
       "name": "Route229_Layout",
       "width": 64,
-      "height": 64,
+      "height": 32,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/Route229/border.bin",
