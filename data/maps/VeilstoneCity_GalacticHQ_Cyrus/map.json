@@ -38,6 +38,13 @@
       "dest_warp_id": "2"
     },
     {
+      "x": 22,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_MACHINE_ROOM",
+      "dest_warp_id": "0"
+    },
+    {
       "x": 21,
       "y": 17,
       "elevation": 0,

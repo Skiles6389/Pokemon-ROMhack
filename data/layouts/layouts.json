@@ -12084,6 +12084,17 @@
       "border_filepath": "data/layouts/VeilstoneCity_GalacticHQ_Hall/border.bin",
       "blockdata_filepath": "data/layouts/VeilstoneCity_GalacticHQ_Hall/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VEILSTONE_CITY_GALACTIC_HQ_MACHINE_ROOM",
+      "name": "VeilstoneCity_GalacticHQ_MachineRoom_Layout",
+      "width": 41,
+      "height": 16,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/VeilstoneCity_GalacticHQ_MachineRoom/border.bin",
+      "blockdata_filepath": "data/layouts/VeilstoneCity_GalacticHQ_MachineRoom/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

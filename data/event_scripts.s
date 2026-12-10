@@ -1985,6 +1985,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/VeilstoneCity_GalacticHQ_1F/scripts.inc"
 	.include "data/maps/VeilstoneCity_GalacticHQ_2F/scripts.inc"
 	.include "data/maps/VeilstoneCity_GalacticHQ_Cyrus/scripts.inc"
+	.include "data/maps/VeilstoneCity_GalacticHQ_MachineRoom/scripts.inc"
 	.include "data/maps/VeilstoneCity_GalacticHQ_Hall/scripts.inc"
 	.include "data/maps/VeilstoneCity_GalacticHQ_3F/scripts.inc"
 	.include "data/maps/VeilstoneCity_GalacticWarehouse_B2F/scripts.inc"

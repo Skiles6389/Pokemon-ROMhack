@@ -1974,7 +1974,8 @@
 #define FLAG_HIDDEN_ITEM_GALACTIC_HQ_3F_RARE_CANDY                 (DAILY_FLAGS_END + 74)
 #define FLAG_HIDDEN_ITEM_GALACTIC_HQ_3F_ELIXIR                     (DAILY_FLAGS_END + 75)
 #define FLAG_HIDDEN_ITEM_GALACTIC_HQ_CYRUS_RAZOR_CLAW              (DAILY_FLAGS_END + 76)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 76)
+#define FLAG_ITEM_GALACTIC_HQ_MACHINE_ROOM_FULL_RESTORE            (DAILY_FLAGS_END + 77)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 77)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000
