@@ -357,8 +357,11 @@ def check_map(name: str) -> dict:
             if pos in story:
                 return "story_gated"
         # reachable from a warp if we also allow surf
-        both = flood([wr["pos"] for wr in warps if wr["pos"] in foot | surf], foot | surf)
-        both_sm = flood([wr["pos"] for wr in warps if wr["pos"] in foot | surf], (foot - rock_pos) | surf | rock_pos)
+        # seeds: warp landings plus connection-edge cells (a warp-less sea route is entered over a seam)
+        fs = foot | surf
+        seeds = [wr["pos"] for wr in warps if wr["pos"] in fs] + connection_seeds(fs)
+        both = flood(seeds, fs)
+        both_sm = flood(seeds, (foot - rock_pos) | surf | rock_pos)
         if pos in both or pos in both_sm:
             return "surf_gated"
         return "unreachable"
@@ -390,6 +393,8 @@ def check_map(name: str) -> dict:
         results_trainers.append({**tr, "status": st})
         if st == "off_floor":
             issues.append(f"trainer {tr['script']} {tr['pos']} not on standable floor")
+        elif st == "surf_gated" and "SWIMMER" in tr.get("gfx", ""):
+            notes.append(f"trainer {tr['script']} {tr['pos']} is a swimmer reached by Surf")
         elif st in ("unreachable", "surf_gated"):
             issues.append(f"trainer {tr['script']} {tr['pos']} not reachable on foot ({st})")
         elif st == "story_gated":
