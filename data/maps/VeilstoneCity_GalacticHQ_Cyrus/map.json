@@ -43,6 +43,13 @@
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_1F",
       "dest_warp_id": "14"
+    },
+    {
+      "x": 8,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_HALL",
+      "dest_warp_id": "2"
     }
   ],
   "coord_events": [
