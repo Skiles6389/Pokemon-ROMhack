@@ -2037,7 +2037,9 @@
 #define FLAG_ITEM_ROUTE_227_YELLOW_SHARD                           (DAILY_FLAGS_END + 137)
 #define FLAG_HIDDEN_ITEM_ROUTE_227_1                               (DAILY_FLAGS_END + 138)
 #define FLAG_HIDDEN_ITEM_ROUTE_227_2                               (DAILY_FLAGS_END + 139)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 139)
+#define FLAG_ITEM_STARK_MOUNTAIN_OUTSIDE_LIFE_ORB                  (DAILY_FLAGS_END + 140)
+#define FLAG_ITEM_STARK_MOUNTAIN_OUTSIDE_MAX_ELIXIR                (DAILY_FLAGS_END + 141)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 141)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000

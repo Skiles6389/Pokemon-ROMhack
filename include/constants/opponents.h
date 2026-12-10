@@ -1509,7 +1509,8 @@
 #define TRAINER_ROUTE_227_FELICIA                    1148 // Sinnoh Battle Zone
 #define TRAINER_ROUTE_227_GRIFFIN                    1149 // Sinnoh Battle Zone
 #define TRAINER_ROUTE_227_MIKAYLA                    1150 // Sinnoh Battle Zone
-#define TRAINERS_COUNT_EMERALD     1151
+#define TRAINER_STARK_MOUNTAIN_OUTSIDE_DARIEN        1151 // Sinnoh Battle Zone
+#define TRAINERS_COUNT_EMERALD     1152
 #define MAX_TRAINERS_COUNT_EMERALD 1024
 
 #if IS_FRLG
