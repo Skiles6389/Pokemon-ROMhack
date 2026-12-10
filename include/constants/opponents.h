@@ -1510,7 +1510,15 @@
 #define TRAINER_ROUTE_227_GRIFFIN                    1149 // Sinnoh Battle Zone
 #define TRAINER_ROUTE_227_MIKAYLA                    1150 // Sinnoh Battle Zone
 #define TRAINER_STARK_MOUNTAIN_OUTSIDE_DARIEN        1151 // Sinnoh Battle Zone
-#define TRAINERS_COUNT_EMERALD     1152
+#define TRAINER_ROUTE_228_JOSE                       1152 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_MOIRA                      1153 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_KYLER                      1154 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_KRISTA                     1155 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_KEEGAN                     1156 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_CORBIN                     1157 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_MEAGAN                     1158 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_DAVON                      1159 // Sinnoh Battle Zone
+#define TRAINERS_COUNT_EMERALD     1160
 #define MAX_TRAINERS_COUNT_EMERALD 1024
 
 #if IS_FRLG

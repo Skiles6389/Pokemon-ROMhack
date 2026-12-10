@@ -23241,3 +23241,235 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Safeguard
 - Dragon Dance
 - Wing Attack
+
+=== TRAINER_ROUTE_228_JOSE ===
+Name: JOSE
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Golduck
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Hydro Pump
+- Brick Break
+- Zen Headbutt
+- Screech
+
+Sandslash
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Earthquake
+- Crush Claw
+- Poison Jab
+- Sand Tomb
+
+Manectric
+Level: 57
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thunder Fang
+- Fire Fang
+- Quick Attack
+- Giga Impact
+
+=== TRAINER_ROUTE_228_MOIRA ===
+Name: MOIRA
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Sandslash
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Slash
+- Gyro Ball
+- Dig
+- X-Scissor
+
+Gastrodon
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Muddy Water
+- Recover
+- Body Slam
+- Protect
+
+Claydol
+Level: 57
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Earthquake
+- Psychic
+- Ancient Power
+- Cosmic Power
+
+=== TRAINER_ROUTE_228_KYLER ===
+Name: KYLER
+Class: Pkmn Ranger
+Pic: Pokemon Ranger M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Exeggcute
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Worry Seed
+- Natural Gift
+- Solar Beam
+- Psychic
+
+Zangoose
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Detect
+- False Swipe
+- X-Scissor
+- Close Combat
+
+Empoleon
+Level: 58
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Aqua Jet
+- Whirlpool
+- Mist
+- Drill Peck
+
+=== TRAINER_ROUTE_228_KRISTA ===
+Name: KRISTA
+Class: Pkmn Ranger
+Pic: Pokemon Ranger F
+Gender: Female
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Lairon
+Level: 57
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Metal Sound
+- Iron Tail
+- Double-Edge
+- Metal Burst
+
+Marowak
+Level: 57
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fling
+- Bone Rush
+- Endeavor
+- Double-Edge
+
+=== TRAINER_ROUTE_228_KEEGAN ===
+Name: KEEGAN
+Class: Dragon Tamer
+Pic: Dragon Tamer
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Trapinch
+Level: 55
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Sand Tomb
+- Crunch
+- Dig
+- Sandstorm
+
+Vibrava
+Level: 57
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dragon Breath
+- Screech
+- Sandstorm
+- Hyper Beam
+
+=== TRAINER_ROUTE_228_CORBIN ===
+Name: CORBIN
+Class: Psychic
+Pic: Psychic M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Xatu
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Future Sight
+- Ominous Wind
+- Power Swap
+- Guard Swap
+
+Gallade
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Feint
+- False Swipe
+- Protect
+- Close Combat
+
+=== TRAINER_ROUTE_228_MEAGAN ===
+Name: MEAGAN
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Delcatty
+Level: 57
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Fake Out
+- Captivate
+- Feint Attack
+- Double-Edge
+
+Abomasnow
+Level: 58
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Ice Shard
+- Avalanche
+- Razor Leaf
+- Water Pulse
+
+=== TRAINER_ROUTE_228_DAVON ===
+Name: DAVON
+Class: Black Belt
+Pic: Black Belt
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Tyrogue
+Level: 54
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Tackle
+- Helping Hand
+- Fake Out
+- Foresight
+
+Makuhita
+Level: 54
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Wake-Up Slap
+- Endure
+- Close Combat
+- Reversal
+
+Machamp
+Level: 57
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Wake-Up Slap
+- Cross Chop
+- Scary Face
+- Dynamic Punch
