@@ -367,6 +367,11 @@ def check_map(name: str) -> dict:
     for it in items + hidden:
         st = reach_status(it["pos"], "item")
         label = it.get("script") or it.get("flag") or "item"
+        if st == "off_floor" and it in hidden:
+            # a hidden item may sit on a solid prop (rock, console): the player interacts from a neighbouring tile
+            nst = [reach_status(n, "item") for n in neighbors(*it["pos"])]
+            if "ok" in nst:
+                st = "ok"
         results_items.append({**it, "status": st})
         if st == "off_floor":
             issues.append(f"item {label} {it['pos']} not on standable floor")

@@ -11351,8 +11351,8 @@
     {
       "id": "LAYOUT_SNOWPOINT_TEMPLE_1F",
       "name": "SnowpointTemple_1F_Layout",
-      "width": 32,
-      "height": 32,
+      "width": 21,
+      "height": 20,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/SnowpointTemple_1F/border.bin",
