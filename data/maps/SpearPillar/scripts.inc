@@ -1,5 +1,6 @@
-@ TODO Distortion World: do not live-warp to SpearPillar_Distorted,
-@ Dialga, Palkia, or the Hall of Origin until that floor is built.
+@ Distortion World (m81): the altar rift warps straight to DistortionWorld_1F
+@ once Cyrus is beaten here. SpearPillar_Distorted stays unwired.
+@ Warp 2 (14,13) is an inert arrival point for the rift return pads.
 SpearPillar_MapScripts::
 	.byte 0
 
@@ -109,8 +110,47 @@ SpearPillar_EventScript_LookerIdle::
 	end
 
 SpearPillar_EventScript_DistortionClosed::
-	msgbox SpearPillar_Text_DistortionClosed, MSGBOX_NPC
+	lock
+	goto_if_set FLAG_DISTORTION_WORLD_CLEAR, SpearPillar_EventScript_DistortionSealed
+	goto_if_unset FLAG_DEFEATED_CYRUS_SPEAR_PILLAR, SpearPillar_EventScript_DistortionShut
+	msgbox SpearPillar_Text_DistortionOpen, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SpearPillar_EventScript_DistortionRelease
+	closemessage
+	playse SE_M_TELEPORT
+	warp MAP_DISTORTION_WORLD_1F, 0
+	waitstate
+	release
 	end
+
+SpearPillar_EventScript_DistortionShut::
+	msgbox SpearPillar_Text_DistortionClosed, MSGBOX_DEFAULT
+SpearPillar_EventScript_DistortionRelease::
+	release
+	end
+
+SpearPillar_EventScript_DistortionSealed::
+	goto_if_unset FLAG_SYS_GAME_CLEAR, SpearPillar_EventScript_DistortionCalm
+	msgbox SpearPillar_Text_DistortionStirs, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SpearPillar_EventScript_DistortionRelease
+	closemessage
+	playse SE_M_TELEPORT
+	warp MAP_DISTORTION_WORLD_TURNBACK_CAVE_ROOM, 1
+	waitstate
+	release
+	end
+
+SpearPillar_EventScript_DistortionCalm::
+	msgbox SpearPillar_Text_DistortionCalm, MSGBOX_DEFAULT
+	release
+	end
+
+SpearPillar_Text_DistortionStirs:
+	.string "The faint seam in the air quivers.\n"
+	.string "Slip back through it?$"
+
+SpearPillar_Text_DistortionCalm:
+	.string "Only a faint seam hangs in the air.\n"
+	.string "It's quiet for now.$"
 
 SpearPillar_Text_CyrusIntro:
 	.string "CYRUS: Here the pillars pierce sky.\n"
@@ -149,10 +189,6 @@ SpearPillar_Text_DistortionClosed:
 	.string "A rift shimmers, then freezes shut.\n"
 	.string "Return when the Distortion World opens.$"
 
-SpearPillar_EventScript_DistortionOpen::
-	msgbox SpearPillar_Text_DistortionOpen, MSGBOX_SIGN
-	end
-
 SpearPillar_Text_DistortionOpen:
-	.string "The rift to Distortion World flickers.\n"
-	.string "Step through when you are ready.$"
+	.string "The rift above the altar is torn open.\n"
+	.string "Step through into the Distortion World?$"

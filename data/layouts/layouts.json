@@ -10438,8 +10438,8 @@
     {
       "id": "LAYOUT_DISTORTION_WORLD_1F",
       "name": "DistortionWorld_1F_Layout",
-      "width": 64,
-      "height": 64,
+      "width": 40,
+      "height": 26,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/DistortionWorld_1F/border.bin",
