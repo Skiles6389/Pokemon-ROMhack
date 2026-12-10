@@ -10449,7 +10449,7 @@
     {
       "id": "LAYOUT_DISTORTION_WORLD_B1F",
       "name": "DistortionWorld_B1F_Layout",
-      "width": 64,
+      "width": 44,
       "height": 32,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Cave",
