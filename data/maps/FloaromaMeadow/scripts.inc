@@ -128,8 +128,8 @@ FloaromaMeadow_Text_ImUpNext:
 	.string "GRUNT: I'm up next. Heh heh...$"
 
 FloaromaMeadow_Text_Grunt2Defeat:
-	.string "...I want a promotion so I can get\n"
-	.string "tougher POKéMON...$"
+	.string "Beaten by a kid, again... Maybe I\n"
+	.string "should have asked for a better team.$"
 
 FloaromaMeadow_Text_BackToWindworks:
 	.string "GRUNT: Forget it. Back to the\n"
@@ -158,3 +158,14 @@ FloaromaMeadow_Text_HoneyManHelp:
 FloaromaMeadow_Text_HoneyManAfter:
 	.string "Thank you again. The meadow feels\n"
 	.string "lighter already.$"
+
+@ HONEY TREE STUB (m80): Platinum's single Honey Tree stands beside the Honey man's house (here the 2x2 tree at (36,44)).
+@ It is a plain sign for now.  TODO: slather-honey item use + the timed Munchlax/Combee/Heracross/Burmy encounter.
+FloaromaMeadow_EventScript_HoneyTree::
+	msgbox FloaromaMeadow_Text_HoneyTree, MSGBOX_SIGN
+	end
+
+FloaromaMeadow_Text_HoneyTree:
+	.string "A broad old tree with a sticky, sweet\n"
+	.string "smell. Honey could be slathered on it.\p"
+	.string "(The honey tree is not wired up yet.)$"
