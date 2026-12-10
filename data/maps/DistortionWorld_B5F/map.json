@@ -2,49 +2,216 @@
   "id": "MAP_DISTORTION_WORLD_B5F",
   "name": "DistortionWorld_B5F",
   "layout": "LAYOUT_DISTORTION_WORLD_B5F",
-  "music": "MUS_AQUA_MAGMA_HIDEOUT",
+  "music": "MUS_ABNORMAL_WEATHER",
   "region": "REGION_HOENN",
-  "region_map_section": "MAPSEC_ROUTE_210",
+  "region_map_section": "MAPSEC_MT_CORONET",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_UNDERGROUND",
   "allow_cycling": false,
-  "allow_escaping": true,
+  "allow_escaping": false,
   "allow_running": true,
-  "show_map_name": true,
+  "show_map_name": false,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": null,
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_AQUA_MEMBER_M",
-      "x": 9,
-      "y": 34,
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MESPRIT)",
+      "x": 6,
+      "y": 8,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "DistortionWorld_B5F_EventScript_Grunt",
-      "flag": "0"
+      "script": "DistortionWorld_B5F_EventScript_MESPRIT",
+      "flag": "FLAG_DW_BOULDER_MESPRIT",
+      "local_id": "LOCALID_DW_B5F_MESPRIT"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+      "x": 8,
+      "y": 9,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_StrengthBoulder",
+      "flag": "FLAG_DW_BOULDER_MESPRIT",
+      "local_id": "LOCALID_DW_B5F_BOULDER_W"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(AZELF)",
+      "x": 42,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DistortionWorld_B5F_EventScript_AZELF",
+      "flag": "FLAG_DW_BOULDER_AZELF",
+      "local_id": "LOCALID_DW_B5F_AZELF"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+      "x": 40,
+      "y": 9,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_StrengthBoulder",
+      "flag": "FLAG_DW_BOULDER_AZELF",
+      "local_id": "LOCALID_DW_B5F_BOULDER_E"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(UXIE)",
+      "x": 20,
+      "y": 28,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DistortionWorld_B5F_EventScript_UXIE",
+      "flag": "FLAG_DW_BOULDER_UXIE",
+      "local_id": "LOCALID_DW_B5F_UXIE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+      "x": 22,
+      "y": 29,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_StrengthBoulder",
+      "flag": "FLAG_DW_BOULDER_UXIE",
+      "local_id": "LOCALID_DW_B5F_BOULDER_S"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
+      "x": 21,
+      "y": 15,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DistortionWorld_B5F_EventScript_Cynthia",
+      "flag": "0",
+      "local_id": "LOCALID_DW_B5F_CYNTHIA"
     }
   ],
   "warp_events": [
     {
-      "x": 23,
-      "y": 46,
+      "x": 24,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_DISTORTION_WORLD_B4F",
       "dest_warp_id": "1"
     },
     {
-      "x": 32,
-      "y": 7,
+      "x": 28,
+      "y": 17,
       "elevation": 0,
       "dest_map": "MAP_DISTORTION_WORLD_B6F",
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DistortionWorld_B5F_EventScript_CheckMESPRIT"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DistortionWorld_B5F_EventScript_CheckMESPRIT"
+    },
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 10,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DistortionWorld_B5F_EventScript_CheckMESPRIT"
+    },
+    {
+      "type": "trigger",
+      "x": 41,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DistortionWorld_B5F_EventScript_CheckAZELF"
+    },
+    {
+      "type": "trigger",
+      "x": 43,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DistortionWorld_B5F_EventScript_CheckAZELF"
+    },
+    {
+      "type": "trigger",
+      "x": 42,
+      "y": 10,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DistortionWorld_B5F_EventScript_CheckAZELF"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 29,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DistortionWorld_B5F_EventScript_CheckUXIE"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 29,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DistortionWorld_B5F_EventScript_CheckUXIE"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 30,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "DistortionWorld_B5F_EventScript_CheckUXIE"
+    }
+  ],
   "bg_events": []
 }
