@@ -11242,7 +11242,7 @@
       "id": "LAYOUT_RESORT_AREA",
       "name": "ResortArea_Layout",
       "width": 32,
-      "height": 64,
+      "height": 32,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/ResortArea/border.bin",

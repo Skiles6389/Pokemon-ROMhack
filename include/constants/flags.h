@@ -2059,7 +2059,9 @@
 #define FLAG_ITEM_ROUTE_230_BLUE_SHARD                             (DAILY_FLAGS_END + 159)
 #define FLAG_HIDDEN_ITEM_ROUTE_230_1                               (DAILY_FLAGS_END + 160)
 #define FLAG_HIDDEN_ITEM_ROUTE_230_2                               (DAILY_FLAGS_END + 161)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 161)
+#define FLAG_ITEM_RESORT_AREA_NUGGET                               (DAILY_FLAGS_END + 162)
+#define FLAG_HIDDEN_ITEM_RESORT_AREA_1                             (DAILY_FLAGS_END + 163)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 163)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000
