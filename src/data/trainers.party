@@ -23124,3 +23124,103 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Agility
 - Skull Bash
 - Night Slash
+
+=== TRAINER_ROUTE_227_SAUL ===
+Name: SAUL
+Class: Cooltrainer
+Pic: Cooltrainer M
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Tauros
+Level: 61
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Thrash
+- Zen Headbutt
+- Swagger
+- Payback
+
+=== TRAINER_ROUTE_227_FELICIA ===
+Name: FELICIA
+Class: Pkmn Ranger
+Pic: Pokemon Ranger F
+Gender: Female
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Skiploom
+Level: 59
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Worry Seed
+- Giga Drain
+- Bounce
+- Memento
+
+Lopunny
+Level: 59
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Dizzy Punch
+- Charm
+- Bounce
+- Healing Wish
+
+=== TRAINER_ROUTE_227_GRIFFIN ===
+Name: GRIFFIN
+Class: Black Belt
+Pic: Black Belt
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Breloom
+Level: 58
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Spore
+- Mach Punch
+- Seed Bomb
+- Sky Uppercut
+
+Medicham
+Level: 58
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Detect
+- Psychic
+- High Jump Kick
+- Ice Punch
+
+=== TRAINER_ROUTE_227_MIKAYLA ===
+Name: MIKAYLA
+Class: Cooltrainer
+Pic: Cooltrainer F
+Gender: Female
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Seviper
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Night Slash
+- Poison Fang
+- Wring Out
+- Glare
+
+Persian
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Night Slash
+- Power Gem
+- Feint Attack
+- Fake Out
+
+Absol
+Level: 56
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Night Slash
+- Psycho Cut
+- Slash
+- Quick Attack

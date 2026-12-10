@@ -2032,7 +2032,12 @@
 #define FLAG_HIDDEN_ITEM_ROUTE_226_3                               (DAILY_FLAGS_END + 132)
 #define FLAG_HIDDEN_ITEM_ROUTE_226_4                               (DAILY_FLAGS_END + 133)
 #define FLAG_HIDDEN_ITEM_ROUTE_226_5                               (DAILY_FLAGS_END + 134)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 134)
+#define FLAG_ITEM_ROUTE_227_CHARCOAL                               (DAILY_FLAGS_END + 135)
+#define FLAG_ITEM_ROUTE_227_ZINC                                   (DAILY_FLAGS_END + 136)
+#define FLAG_ITEM_ROUTE_227_YELLOW_SHARD                           (DAILY_FLAGS_END + 137)
+#define FLAG_HIDDEN_ITEM_ROUTE_227_1                               (DAILY_FLAGS_END + 138)
+#define FLAG_HIDDEN_ITEM_ROUTE_227_2                               (DAILY_FLAGS_END + 139)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 139)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000
