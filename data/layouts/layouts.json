@@ -10471,8 +10471,8 @@
     {
       "id": "LAYOUT_DISTORTION_WORLD_B3F",
       "name": "DistortionWorld_B3F_Layout",
-      "width": 64,
-      "height": 64,
+      "width": 39,
+      "height": 29,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/DistortionWorld_B3F/border.bin",
