@@ -14,23 +14,48 @@
   "show_map_name": true,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": null,
-  "object_events": [],
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER",
+      "x": 9,
+      "y": 19,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EventScript_StrengthBoulder",
+      "flag": "0"
+    }
+  ],
   "warp_events": [
     {
-      "x": 6,
-      "y": 3,
+      "x": 8,
+      "y": 5,
       "elevation": 0,
       "dest_map": "MAP_SNOWPOINT_TEMPLE_B2F",
       "dest_warp_id": "1"
     },
     {
-      "x": 14,
-      "y": 3,
+      "x": 16,
+      "y": 5,
       "elevation": 0,
       "dest_map": "MAP_SNOWPOINT_TEMPLE_B4F",
       "dest_warp_id": "0"
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 12,
+      "y": 10,
+      "elevation": 0,
+      "item": "ITEM_FULL_RESTORE",
+      "flag": "FLAG_HIDDEN_ITEM_SNOWPOINT_TEMPLE_B3F_FULL_RESTORE",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ]
 }
