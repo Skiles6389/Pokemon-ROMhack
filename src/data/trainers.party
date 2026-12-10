@@ -21289,118 +21289,170 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Swords Dance
 
 === TRAINER_SWIMMER_GLENN_PG ===
-Name: Pg
-Class: Cooltrainer
-Pic: Cooltrainer M
+Name: GLENN
+Class: Swimmer M
+Pic: Swimmer M
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Floatzel
-Level: 52
+Gyarados
+Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Waterfall
+- Dragon Dance
+- Crunch
+- Ice Fang
 
-Luxray
-Level: 51
+Floatzel
+Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Aqua Jet
+- Ice Fang
+- Crunch
+- Waterfall
 
 === TRAINER_SWIMMER_JOANNA_PG ===
-Name: Pg
-Class: Cooltrainer
-Pic: Cooltrainer M
-Gender: Male
+Name: JOANNA
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
 Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Floatzel
-Level: 52
+Starmie
+Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Surf
+- Psychic
+- Ice Beam
+- Recover
 
-Luxray
-Level: 51
+Lapras
+Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Hydro Pump
+- Ice Beam
+- Thunderbolt
+- Sing
 
 === TRAINER_SWIMMER_KURT_PG ===
-Name: Pg
-Class: Cooltrainer
-Pic: Cooltrainer M
+Name: KURT
+Class: Swimmer M
+Pic: Swimmer M
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Floatzel
-Level: 52
+Sharpedo
+Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Crunch
+- Aqua Jet
+- Taunt
+- Ice Fang
 
-Luxray
-Level: 51
+Gastrodon
+Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Muddy Water
+- Earth Power
+- Recover
+- Sludge Bomb
+
+Walrein
+Level: 59
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Blizzard
+- Surf
+- Rest
+- Sleep Talk
 
 === TRAINER_SWIMMER_SOPHIA_PG ===
-Name: Pg
-Class: Cooltrainer
-Pic: Cooltrainer M
-Gender: Male
+Name: SOPHIA
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
 Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Floatzel
-Level: 52
+Vaporeon
+Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Surf
+- Shadow Ball
+- Aurora Beam
+- Wish
 
-Luxray
-Level: 51
+Cloyster
+Level: 57
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Icicle Spear
+- Rock Blast
+- Hydro Pump
+- Spikes
 
 === TRAINER_SWIMMER_SAM_PG ===
-Name: Pg
-Class: Cooltrainer
-Pic: Cooltrainer M
+Name: SAM
+Class: Swimmer M
+Pic: Swimmer M
 Gender: Male
 Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Floatzel
-Level: 52
+Kingdra
+Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Dragon Pulse
+- Surf
+- Ice Beam
+- Rain Dance
 
-Luxray
-Level: 51
+Octillery
+Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Octazooka
+- Ice Beam
+- Flamethrower
+- Psychic
 
 === TRAINER_SWIMMER_MALLORY_PG ===
-Name: Pg
-Class: Cooltrainer
-Pic: Cooltrainer M
-Gender: Male
+Name: MALLORY
+Class: Swimmer F
+Pic: Swimmer F
+Gender: Female
 Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Floatzel
-Level: 52
+Politoed
+Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Hydro Pump
+- Ice Beam
+- Perish Song
+- Encore
 
-Luxray
-Level: 51
+Quagsire
+Level: 58
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Earthquake
+- Waterfall
+- Recover
+- Curse
+
+Milotic
+Level: 60
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Surf
+- Ice Beam
+- Recover
+- Mirror Coat
 
 === TRAINER_DRAGON_TAMER_DARIEN_PG ===
 Name: Pg

@@ -2055,7 +2055,11 @@
 #define FLAG_ITEM_ROUTE_229_PROTEIN                                (DAILY_FLAGS_END + 155)
 #define FLAG_HIDDEN_ITEM_ROUTE_229_1                               (DAILY_FLAGS_END + 156)
 #define FLAG_RECEIVED_ROUTE_229_NUGGET                             (DAILY_FLAGS_END + 157)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 157)
+#define FLAG_ITEM_ROUTE_230_RARE_CANDY                             (DAILY_FLAGS_END + 158)
+#define FLAG_ITEM_ROUTE_230_BLUE_SHARD                             (DAILY_FLAGS_END + 159)
+#define FLAG_HIDDEN_ITEM_ROUTE_230_1                               (DAILY_FLAGS_END + 160)
+#define FLAG_HIDDEN_ITEM_ROUTE_230_2                               (DAILY_FLAGS_END + 161)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 161)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000
