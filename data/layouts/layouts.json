@@ -10394,8 +10394,8 @@
     {
       "id": "LAYOUT_VEILSTONE_CITY_GALACTIC_HQ_CYRUS",
       "name": "VeilstoneCity_GalacticHQ_Cyrus_Layout",
-      "width": 16,
-      "height": 12,
+      "width": 24,
+      "height": 20,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_Facility",
       "border_filepath": "data/layouts/VeilstoneCity_GalacticHQ_Cyrus/border.bin",

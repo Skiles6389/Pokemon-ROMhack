@@ -6,11 +6,11 @@ VeilstoneCity_GalacticHQ_1F_MapScripts::
 @  - Reception shutter (22,18)/(23,18) hides the 2F stairs.  It opens when FLAG_GOT_GALACTIC_KEY is set.
 @    STUB: FLAG_GOT_GALACTIC_KEY is set by the flag-only key pickup in the warehouse underpass (B1F).
 @    TODO: replace with a real GALACTIC KEY item plus checkitem when one exists.
-@  - Cyrus office door (41,13) is sealed from the lobby side until FLAG_GALACTIC_HQ_CYRUS_DEFEATED.
+@  - Cyrus office door (41,13) is sealed from the lobby side until FLAG_DEFEATED_CYRUS_GALACTIC_HQ.
 @    STUB: that flag is set at the end of the Cyrus fight in the office; the story flag is otherwise unused.
 VeilstoneCity_GalacticHQ_1F_OnLoad::
 	call_if_set FLAG_GOT_GALACTIC_KEY, VeilstoneCity_GalacticHQ_1F_EventScript_OpenShutter
-	call_if_unset FLAG_GALACTIC_HQ_CYRUS_DEFEATED, VeilstoneCity_GalacticHQ_1F_EventScript_SealOffice
+	call_if_unset FLAG_DEFEATED_CYRUS_GALACTIC_HQ, VeilstoneCity_GalacticHQ_1F_EventScript_SealOffice
 	end
 
 VeilstoneCity_GalacticHQ_1F_EventScript_OpenShutter::

@@ -1963,7 +1963,6 @@
 #define FLAG_ITEM_GALACTIC_HQ_1F_TM49                              (DAILY_FLAGS_END + 62)
 #define FLAG_ITEM_GALACTIC_HQ_1F_DUBIOUS_DISC                      (DAILY_FLAGS_END + 63)
 #define FLAG_HIDDEN_ITEM_GALACTIC_HQ_1F_PP_UP                      (DAILY_FLAGS_END + 64)
-#define FLAG_GALACTIC_HQ_CYRUS_DEFEATED                            (DAILY_FLAGS_END + 65)
 #define FLAG_ITEM_GALACTIC_HQ_2F_GREEN_SHARD                       (DAILY_FLAGS_END + 66)
 #define FLAG_ITEM_GALACTIC_HQ_2F_MAX_REVIVE                        (DAILY_FLAGS_END + 67)
 #define FLAG_HIDDEN_ITEM_GALACTIC_HQ_2F_MAX_POTION                 (DAILY_FLAGS_END + 68)
@@ -1974,7 +1973,8 @@
 #define FLAG_HIDDEN_ITEM_GALACTIC_HQ_3F_NUGGET                     (DAILY_FLAGS_END + 73)
 #define FLAG_HIDDEN_ITEM_GALACTIC_HQ_3F_RARE_CANDY                 (DAILY_FLAGS_END + 74)
 #define FLAG_HIDDEN_ITEM_GALACTIC_HQ_3F_ELIXIR                     (DAILY_FLAGS_END + 75)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 75)
+#define FLAG_HIDDEN_ITEM_GALACTIC_HQ_CYRUS_RAZOR_CLAW              (DAILY_FLAGS_END + 76)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 76)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000
