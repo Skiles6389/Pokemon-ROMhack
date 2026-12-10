@@ -1490,7 +1490,9 @@
 #define TRAINER_GALACTIC_HQ_3F_GRUNT_1               1129 // Sinnoh M79 HQ 3F
 #define TRAINER_GALACTIC_HQ_3F_GRUNT_2               1130 // Sinnoh M79 HQ 3F
 #define TRAINER_GALACTIC_HQ_3F_GRUNT_3               1131 // Sinnoh M79 HQ 3F
-#define TRAINERS_COUNT_EMERALD     1132
+#define TRAINER_LEADER_VOLKNER_FIGHT_AREA            1132 // Sinnoh Fight Area
+#define TRAINER_ELITE_FOUR_FLINT_FIGHT_AREA          1133 // Sinnoh Fight Area
+#define TRAINERS_COUNT_EMERALD     1134
 #define MAX_TRAINERS_COUNT_EMERALD 1024
 
 #if IS_FRLG

@@ -1639,6 +1639,7 @@
   "gMapGroup_PostgameOutdoor": [
     "Route230",
     "ResortArea",
-    "StarkMountain_Outside"
+    "StarkMountain_Outside",
+    "Route225_Gate_ToFightArea"
   ]
 }

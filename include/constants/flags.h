@@ -2003,7 +2003,11 @@
 #define FLAG_DW_BOULDER_UXIE                                       (DAILY_FLAGS_END + 103)
 #define FLAG_DEFEATED_CYRUS_DISTORTION                             (DAILY_FLAGS_END + 104)
 #define FLAG_ITEM_DW_GRISEOUS_ORB                                  (DAILY_FLAGS_END + 105)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 105)
+#define FLAG_FIGHT_AREA_SCENE_DONE                                 (DAILY_FLAGS_END + 106)
+#define FLAG_HIDE_FIGHT_AREA_BUCK                                  (DAILY_FLAGS_END + 107)
+#define FLAG_HIDE_FIGHT_AREA_PALMER                                (DAILY_FLAGS_END + 108)
+#define FLAG_VISITED_FIGHT_AREA                                    (DAILY_FLAGS_END + 109)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 109)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000

@@ -11024,7 +11024,7 @@
       "width": 64,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Rustboro",
+      "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/FightArea/border.bin",
       "blockdata_filepath": "data/layouts/FightArea/map.bin",
       "layout_version": "emerald"
