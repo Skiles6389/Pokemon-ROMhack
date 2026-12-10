@@ -2019,7 +2019,12 @@
 #define FLAG_HIDDEN_ITEM_ROUTE_225_2                               (DAILY_FLAGS_END + 119)
 #define FLAG_HIDDEN_ITEM_ROUTE_225_3                               (DAILY_FLAGS_END + 120)
 #define FLAG_HIDDEN_ITEM_ROUTE_225_4                               (DAILY_FLAGS_END + 121)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 121)
+#define FLAG_ITEM_SURVIVAL_AREA_RARE_CANDY                         (DAILY_FLAGS_END + 122)
+#define FLAG_ITEM_SURVIVAL_AREA_RED_SHARD                          (DAILY_FLAGS_END + 123)
+#define FLAG_HIDDEN_ITEM_SURVIVAL_AREA_PP_UP                       (DAILY_FLAGS_END + 124)
+#define FLAG_HIDE_SURVIVAL_AREA_BUCK                               (DAILY_FLAGS_END + 125)
+#define FLAG_HIDE_SURVIVAL_AREA_RIVAL                              (DAILY_FLAGS_END + 126)
+#define FLAGS_COUNT (DAILY_FLAGS_END + 126)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000

@@ -164,22 +164,22 @@
       "x": 7,
       "y": 2,
       "elevation": 0,
-      "dest_map": "MAP_FIGHT_AREA",
-      "dest_warp_id": "2"
+      "dest_map": "MAP_SURVIVAL_AREA",
+      "dest_warp_id": "0"
     },
     {
       "x": 6,
       "y": 2,
       "elevation": 0,
-      "dest_map": "MAP_FIGHT_AREA",
-      "dest_warp_id": "2"
+      "dest_map": "MAP_SURVIVAL_AREA",
+      "dest_warp_id": "0"
     },
     {
       "x": 8,
       "y": 2,
       "elevation": 0,
-      "dest_map": "MAP_FIGHT_AREA",
-      "dest_warp_id": "2"
+      "dest_map": "MAP_SURVIVAL_AREA",
+      "dest_warp_id": "0"
     },
     {
       "x": 7,

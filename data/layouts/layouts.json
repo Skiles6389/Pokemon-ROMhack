@@ -11087,7 +11087,7 @@
     {
       "id": "LAYOUT_SURVIVAL_AREA",
       "name": "SurvivalArea_Layout",
-      "width": 64,
+      "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Petalburg",
