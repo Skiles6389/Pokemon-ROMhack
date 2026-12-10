@@ -19300,25 +19300,45 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-Honchkrow
+Houndoom
 Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Flamethrower
+- Dark Pulse
+- Will-O-Wisp
+- Thunder Fang
+
+Honchkrow
+Level: 47
+IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+- Night Slash
+- Wing Attack
+- Haze
+- Swagger
 
 Crobat
 Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Cross Poison
+- Air Slash
+- Confuse Ray
+- Bite
 
 Gyarados
 Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Waterfall
+- Ice Fang
+- Bite
+- Dragon Rage
 
 Weavile
-Level: 47
+Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
+- Night Slash
+- Ice Punch
+- Fake Out
+- Quick Attack
 
 === TRAINER_FISHERMAN_BRETT ===
 Name: Brett
