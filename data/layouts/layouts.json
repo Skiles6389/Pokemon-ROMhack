@@ -10419,7 +10419,7 @@
       "width": 30,
       "height": 40,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_SpearPillar",
+      "secondary_tileset": "gTileset_SpearPillarRuins",
       "border_filepath": "data/layouts/SpearPillar/border.bin",
       "blockdata_filepath": "data/layouts/SpearPillar/map.bin",
       "layout_version": "emerald"

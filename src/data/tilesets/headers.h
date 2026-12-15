@@ -218,6 +218,17 @@ const struct Tileset gTileset_SpearPillar =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_SpearPillarRuins =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SpearPillarRuins,
+    .palettes = gTilesetPalettes_SpearPillarRuins,
+    .metatiles = gMetatiles_SpearPillarRuins,
+    .metatileAttributes = gMetatileAttributes_SpearPillarRuins,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_Sootopolis =
 {
     .isCompressed = TRUE,
