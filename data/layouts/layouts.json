@@ -10348,17 +10348,6 @@
       "layout_version": "emerald"
     },
     {
-      "id": "LAYOUT_SNOWPOINT_TEMPLE_STUB",
-      "name": "SnowpointTemple_Stub_Layout",
-      "width": 12,
-      "height": 10,
-      "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
-      "border_filepath": "data/layouts/SnowpointTemple_Stub/border.bin",
-      "blockdata_filepath": "data/layouts/SnowpointTemple_Stub/map.bin",
-      "layout_version": "emerald"
-    },
-    {
       "id": "LAYOUT_ACUITY_CAVERN_STUB",
       "name": "AcuityCavern_Stub_Layout",
       "width": 12,
