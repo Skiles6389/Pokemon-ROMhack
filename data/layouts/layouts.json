@@ -12183,6 +12183,17 @@
       "border_filepath": "data/layouts/ResortArea_RibbonSyndicate_2F/border.bin",
       "blockdata_filepath": "data/layouts/ResortArea_RibbonSyndicate_2F/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_BATTLE_FRONTIER_SINNOH",
+      "name": "BattleFrontier_Sinnoh_Layout",
+      "width": 96,
+      "height": 96,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_BattleFrontierOutsideWest",
+      "border_filepath": "data/layouts/BattleFrontier_Sinnoh/border.bin",
+      "blockdata_filepath": "data/layouts/BattleFrontier_Sinnoh/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

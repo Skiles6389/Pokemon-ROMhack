@@ -1642,6 +1642,12 @@
     "ResortArea",
     "StarkMountain_Outside",
     "Route225_Gate_ToFightArea",
-    "Route228_Gate_ToRoute226"
+    "Route228_Gate_ToRoute226",
+    "BattleFrontier_Sinnoh",
+    "BattleFrontier_Tower_Sinnoh",
+    "BattleFrontier_Factory_Sinnoh",
+    "BattleFrontier_Hall_Sinnoh",
+    "BattleFrontier_Castle_Sinnoh",
+    "BattleFrontier_Arcade_Sinnoh"
   ]
 }
