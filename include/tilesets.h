@@ -26,6 +26,7 @@ extern const struct Tileset gTileset_EverGrande;
 extern const struct Tileset gTileset_Pacifidlog;
 extern const struct Tileset gTileset_SpearPillar;
 extern const struct Tileset gTileset_SpearPillarRuins;
+extern const struct Tileset gTileset_DistortionWorld;
 extern const struct Tileset gTileset_SinnohCliffs;
 extern const struct Tileset gTileset_SinnohBattleTerrain;
 extern const struct Tileset gTileset_PetalburgGym;

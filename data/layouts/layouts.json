@@ -10430,7 +10430,7 @@
       "width": 64,
       "height": 64,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Fortree",
+      "secondary_tileset": "gTileset_DistortionWorld",
       "border_filepath": "data/layouts/SpearPillar_Distorted/border.bin",
       "blockdata_filepath": "data/layouts/SpearPillar_Distorted/map.bin",
       "layout_version": "emerald"
@@ -10441,7 +10441,7 @@
       "width": 40,
       "height": 26,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_DistortionWorld",
       "border_filepath": "data/layouts/DistortionWorld_1F/border.bin",
       "blockdata_filepath": "data/layouts/DistortionWorld_1F/map.bin",
       "layout_version": "emerald"
@@ -10452,7 +10452,7 @@
       "width": 44,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_DistortionWorld",
       "border_filepath": "data/layouts/DistortionWorld_B1F/border.bin",
       "blockdata_filepath": "data/layouts/DistortionWorld_B1F/map.bin",
       "layout_version": "emerald"
@@ -10463,7 +10463,7 @@
       "width": 45,
       "height": 36,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_DistortionWorld",
       "border_filepath": "data/layouts/DistortionWorld_B2F/border.bin",
       "blockdata_filepath": "data/layouts/DistortionWorld_B2F/map.bin",
       "layout_version": "emerald"
@@ -10474,7 +10474,7 @@
       "width": 39,
       "height": 29,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_DistortionWorld",
       "border_filepath": "data/layouts/DistortionWorld_B3F/border.bin",
       "blockdata_filepath": "data/layouts/DistortionWorld_B3F/map.bin",
       "layout_version": "emerald"
@@ -10485,7 +10485,7 @@
       "width": 38,
       "height": 22,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_DistortionWorld",
       "border_filepath": "data/layouts/DistortionWorld_B4F/border.bin",
       "blockdata_filepath": "data/layouts/DistortionWorld_B4F/map.bin",
       "layout_version": "emerald"
@@ -10496,7 +10496,7 @@
       "width": 48,
       "height": 36,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_DistortionWorld",
       "border_filepath": "data/layouts/DistortionWorld_B5F/border.bin",
       "blockdata_filepath": "data/layouts/DistortionWorld_B5F/map.bin",
       "layout_version": "emerald"
@@ -10507,7 +10507,7 @@
       "width": 38,
       "height": 20,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_DistortionWorld",
       "border_filepath": "data/layouts/DistortionWorld_B6F/border.bin",
       "blockdata_filepath": "data/layouts/DistortionWorld_B6F/map.bin",
       "layout_version": "emerald"
@@ -10518,7 +10518,7 @@
       "width": 27,
       "height": 30,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_DistortionWorld",
       "border_filepath": "data/layouts/DistortionWorld_B7F/border.bin",
       "blockdata_filepath": "data/layouts/DistortionWorld_B7F/map.bin",
       "layout_version": "emerald"
@@ -10529,7 +10529,7 @@
       "width": 27,
       "height": 29,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_DistortionWorld",
       "border_filepath": "data/layouts/DistortionWorld_GiratinaRoom/border.bin",
       "blockdata_filepath": "data/layouts/DistortionWorld_GiratinaRoom/map.bin",
       "layout_version": "emerald"
@@ -10540,7 +10540,7 @@
       "width": 36,
       "height": 20,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Cave",
+      "secondary_tileset": "gTileset_DistortionWorld",
       "border_filepath": "data/layouts/DistortionWorld_TurnbackCaveRoom/border.bin",
       "blockdata_filepath": "data/layouts/DistortionWorld_TurnbackCaveRoom/map.bin",
       "layout_version": "emerald"
