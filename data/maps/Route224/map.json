@@ -18,6 +18,11 @@
       "map": "MAP_ROUTE225",
       "offset": -32,
       "direction": "left"
+    },
+    {
+      "map": "MAP_SEABREAK_PATH_SINNOH",
+      "offset": 32,
+      "direction": "up"
     }
   ],
   "object_events": [

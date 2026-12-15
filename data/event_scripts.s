@@ -2126,6 +2126,8 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/BattleFrontier_Hall_Sinnoh/scripts.inc"
 	.include "data/maps/BattleFrontier_Castle_Sinnoh/scripts.inc"
 	.include "data/maps/BattleFrontier_Arcade_Sinnoh/scripts.inc"
+	.include "data/maps/FlowerParadise_Sinnoh/scripts.inc"
+	.include "data/maps/SeabreakPath_Sinnoh/scripts.inc"
 	.include "data/maps/SurvivalArea_Battleground_Sinnoh/scripts.inc"
 	.include "data/maps/NewmoonForest_Sinnoh/scripts.inc"
 	.include "data/maps/NewmoonIsland_Sinnoh/scripts.inc"

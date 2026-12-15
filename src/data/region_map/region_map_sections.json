@@ -618,7 +618,7 @@
     },
     {
       "id": "MAPSEC_JAGGED_PASS2",
-      "name": "JAGGED PASS",
+      "name": "SEABREAK PATH",
       "x": 7,
       "y": 2,
       "width": 1,
@@ -1749,7 +1749,7 @@
     },
     {
       "id": "MAPSEC_WAYWARD_CAVE",
-      "name": "WAYWARD CAVE"
+      "name": "FLOWER PARADISE"
     },
     {
       "id": "MAPSEC_ROUTE_207",

@@ -1,0 +1,41 @@
+{
+  "id": "MAP_FLOWER_PARADISE_SINNOH",
+  "name": "FlowerParadise_Sinnoh",
+  "layout": "LAYOUT_FLOWER_PARADISE_SINNOH",
+  "music": "MUS_RG_ROUTE24",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_WAYWARD_CAVE",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_SEABREAK_PATH_SINNOH",
+      "offset": 0,
+      "direction": "down"
+    }
+  ],
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(SHAYMIN_LAND)",
+      "x": 15,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "FlowerParadise_Sinnoh_EventScript_Shaymin",
+      "flag": "FLAG_GOT_ODD_KEYSTONE_R208"
+    }
+  ],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}
