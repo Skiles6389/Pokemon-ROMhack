@@ -1,14 +1,6 @@
 MtCoronet_Peak_MapScripts::
 	.byte 0
 
-MtCoronet_Peak_EventScript_ItemAdamantOrb::
-	finditem ITEM_ADAMANT_ORB
-	end
-
-MtCoronet_Peak_EventScript_ItemLustrousOrb::
-	finditem ITEM_LUSTROUS_ORB
-	end
-
 MtCoronet_Peak_EventScript_GruntE::
 	trainerbattle_single TRAINER_GALACTIC_GRUNT_CORONET_E, MtCoronet_Peak_Text_GruntEIntro, MtCoronet_Peak_Text_GruntEDefeat
 	msgbox MtCoronet_Peak_Text_GruntEAfter, MSGBOX_AUTOCLOSE
