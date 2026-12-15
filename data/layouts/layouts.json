@@ -11285,10 +11285,10 @@
     {
       "id": "LAYOUT_RESORT_AREA_RIBBON_SYNDICATE",
       "name": "ResortArea_RibbonSyndicate_Layout",
-      "width": 10,
-      "height": 8,
+      "width": 28,
+      "height": 14,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_PokemonFanClub",
       "border_filepath": "data/layouts/ResortArea_RibbonSyndicate/border.bin",
       "blockdata_filepath": "data/layouts/ResortArea_RibbonSyndicate/map.bin",
       "layout_version": "emerald"
