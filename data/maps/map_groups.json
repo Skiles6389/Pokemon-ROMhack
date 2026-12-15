@@ -1490,7 +1490,8 @@
   "gMapGroup_IndoorM24": [
     "MtCoronet_NorthStub",
     "Route216_House",
-    "Route217_House"
+    "Route217_House",
+    "Route217_WestHouse"
   ],
   "gMapGroup_IndoorM25": [
     "SnowpointCity_Gym",

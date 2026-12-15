@@ -12117,6 +12117,17 @@
       "border_filepath": "data/layouts/MtCoronet_OutsideNorth/border.bin",
       "blockdata_filepath": "data/layouts/MtCoronet_OutsideNorth/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_ROUTE217_WEST_HOUSE",
+      "name": "Route217_WestHouse_Layout",
+      "width": 10,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Route217_WestHouse/border.bin",
+      "blockdata_filepath": "data/layouts/Route217_WestHouse/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

@@ -1972,6 +1972,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/MtCoronet_NorthStub/scripts.inc"
 	.include "data/maps/Route216_House/scripts.inc"
 	.include "data/maps/Route217_House/scripts.inc"
+	.include "data/maps/Route217_WestHouse/scripts.inc"
 	.include "data/maps/SnowpointCity/scripts.inc"
 	.include "data/maps/AcuityLakefront/scripts.inc"
 	.include "data/maps/LakeAcuity/scripts.inc"
