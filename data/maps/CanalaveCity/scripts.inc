@@ -305,8 +305,8 @@ CanalaveCity_Text_FerryNo:
 	.string "Come back when the ore calls.$"
 
 CanalaveCity_Text_FerryWhere:
-	.string "My ferry can take you out to sea.\n"
-	.string "Where would you like to go?$"
+	.string "The ferry is ready to sail.\n"
+	.string "Pick a destination.$"
 
 CanalaveCity_Text_FerryMenuIron:
 	.string "IRON ISLAND$"
