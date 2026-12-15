@@ -821,6 +821,7 @@ enum __attribute__((packed)) Item
     ITEM_HM06 = 687,
     ITEM_HM07 = 688,
     ITEM_HM08 = 689,
+    ITEM_HM09 = 874, // HM09 ROCK CLIMB (id appended after the last item)
 
 
     /* Expands to:
@@ -1054,7 +1055,7 @@ enum __attribute__((packed)) Item
     ITEM_TATSUGIRINITE = 872,
     ITEM_GLIMMORANITE = 873,
 
-    ITEMS_COUNT,
+    ITEMS_COUNT = 875, // includes ITEM_HM09
     ITEM_FIELD_ARROW = ITEMS_COUNT,
 };
 

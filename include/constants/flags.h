@@ -140,7 +140,8 @@
 #define FLAG_RECEIVED_HM_FLY                 0x6E // Hoenn Route 119; Sinnoh warehouse uses FLAG_GOT_HM_FLY_VEILSTONE
 #define FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT  0x6F
 #define FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE  0x70
-#define FLAG_UNUSED_RS_LEGENDARY_BATTLE_DONE 0x71 // Unused Flag. Used in R/S to indicate whether player defeated or caught Groudon/Kyogre in Cave of Origin.
+#define FLAG_RECEIVED_HM_ROCK_CLIMB          0x71 // was FLAG_UNUSED_RS_LEGENDARY_BATTLE_DONE: Route 217 west house HM09
+#define FLAG_UNUSED_RS_LEGENDARY_BATTLE_DONE FLAG_RECEIVED_HM_ROCK_CLIMB
 #define FLAG_SCOTT_CALL_BATTLE_FRONTIER      0x72 // Used in order to activate a phone call from Scott, inviting the player to the SS Tidal.
 #define FLAG_RECEIVED_METEORITE              0x73
 #define FLAG_ADVENTURE_STARTED               0x74 // RECEIVED Pokédex.

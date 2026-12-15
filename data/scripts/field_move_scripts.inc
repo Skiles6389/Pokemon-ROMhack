@@ -460,17 +460,26 @@ EventScript_UseRockClimb::
 EventScript_CantRockClimb::
 	msgbox Text_CantRockClimb, MSGBOX_DEFAULT
 
+EventScript_RockClimbNeedsBadge::
+	lockall
+	msgbox Text_RockClimbNeedsBadge, MSGBOX_DEFAULT
+
 EventScript_EndRockClimb::
 	releaseall
 	end
 
 Text_WantToRockClimb:
-	.string "The cliff is steep.\n"
-	.string "Would you like to use Rock Climb?$"
+	.string "A rough rock wall towers here.\n"
+	.string "Have a Pokémon climb it?$"
 
 Text_MonUsedRockClimb:
 	.string "{STR_VAR_1} used Rock Climb!$"
 
 Text_CantRockClimb:
-	.string "The cliff is steep.\n"
-	.string "A Pokémon may be able to climb it.$"
+	.string "The rock face is rough and steep.\n"
+	.string "A Pokémon might be able to scale it.$"
+
+Text_RockClimbNeedsBadge:
+	.string "Jagged rocks jut from this wall.\n"
+	.string "A Pokémon could scale it once the\l"
+	.string "ICICLE BADGE has been earned.$"

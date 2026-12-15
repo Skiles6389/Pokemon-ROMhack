@@ -170,12 +170,13 @@ const struct FieldMoveInfo gFieldMoveInfo[FIELD_MOVES_COUNT] =
     {
         .fieldMoveFunc = SetUpFieldMove_RockClimb,
 #if OW_ROCK_CLIMB_FIELD_MOVE
-        .unlockType = ALWAYS_UNLOCKED,
+        .unlockType = BADGE_UNLOCK,
 #else
         .unlockType = CANT_UNLOCK,
 #endif
         .moveID = MOVE_ROCK_CLIMB,
         .partyMsgID = PARTY_MSG_CANT_USE_HERE,
+        .arg = FLAG_TO_BADGE(FLAG_BADGE07_GET), // Sinnoh: Icicle Badge unlocks Rock Climb
         .hideIfLocked = TRUE,
     },
     [FIELD_MOVE_DEFOG] =
