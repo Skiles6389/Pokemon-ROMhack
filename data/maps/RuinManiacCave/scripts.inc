@@ -9,7 +9,7 @@ RuinManiacCave_EventScript_Attendant::
 	msgbox RuinManiacCave_Text_Short, MSGBOX_DEFAULT
 	msgbox RuinManiacCave_Text_Expand, MSGBOX_DEFAULT
 	setvar VAR_RUIN_MANIAC_STAGE, 1
-	warp MAP_RUIN_MANIAC_CAVE_LONG, 20, 13
+	warp MAP_RUIN_MANIAC_CAVE_LONG, 59, 6
 	waitstate
 	release
 	end
@@ -17,7 +17,7 @@ RuinManiacCave_EventScript_Attendant::
 RuinManiacCave_EventScript_TalkLong::
 	msgbox RuinManiacCave_Text_Long, MSGBOX_DEFAULT
 	setvar VAR_RUIN_MANIAC_STAGE, 2
-	warp MAP_MANIAC_TUNNEL, 20, 13
+	warp MAP_MANIAC_TUNNEL, 92, 6
 	waitstate
 	release
 	end

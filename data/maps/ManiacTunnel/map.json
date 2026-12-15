@@ -1,7 +1,7 @@
 {
   "id": "MAP_MANIAC_TUNNEL",
   "name": "ManiacTunnel",
-  "layout": "LAYOUT_GRANITE_CAVE_1F",
+  "layout": "LAYOUT_MANIAC_TUNNEL",
   "music": "MUS_PL_JUBILIFE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_214",
@@ -17,8 +17,8 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_HIKER",
-      "x": 18,
-      "y": 8,
+      "x": 5,
+      "y": 5,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -31,15 +31,15 @@
   ],
   "warp_events": [
     {
-      "x": 20,
-      "y": 13,
+      "x": 92,
+      "y": 6,
       "elevation": 0,
       "dest_map": "MAP_ROUTE214",
       "dest_warp_id": "4"
     },
     {
-      "x": 21,
-      "y": 13,
+      "x": 92,
+      "y": 6,
       "elevation": 0,
       "dest_map": "MAP_ROUTE214",
       "dest_warp_id": "4"

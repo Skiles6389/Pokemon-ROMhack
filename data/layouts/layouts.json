@@ -12128,6 +12128,50 @@
       "border_filepath": "data/layouts/Route217_WestHouse/border.bin",
       "blockdata_filepath": "data/layouts/Route217_WestHouse/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_VERITY_CAVERN",
+      "name": "VerityCavern_Layout",
+      "width": 29,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/VerityCavern/border.bin",
+      "blockdata_filepath": "data/layouts/VerityCavern/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_RUIN_MANIAC_CAVE",
+      "name": "RuinManiacCave_Layout",
+      "width": 8,
+      "height": 13,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/RuinManiacCave/border.bin",
+      "blockdata_filepath": "data/layouts/RuinManiacCave/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_RUIN_MANIAC_CAVE_LONG",
+      "name": "RuinManiacCave_Long_Layout",
+      "width": 62,
+      "height": 13,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/RuinManiacCave_Long/border.bin",
+      "blockdata_filepath": "data/layouts/RuinManiacCave_Long/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_MANIAC_TUNNEL",
+      "name": "ManiacTunnel_Layout",
+      "width": 95,
+      "height": 13,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/ManiacTunnel/border.bin",
+      "blockdata_filepath": "data/layouts/ManiacTunnel/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }
