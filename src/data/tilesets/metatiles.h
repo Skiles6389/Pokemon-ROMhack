@@ -14,6 +14,8 @@ const u16 gMetatileAttributes_Petalburg[] = INCBIN_U16("data/tilesets/secondary/
 
 const u16 gMetatiles_SinnohCliffs[] = INCBIN_U16("data/tilesets/secondary/sinnoh_cliffs/metatiles.bin");
 const u16 gMetatileAttributes_SinnohCliffs[] = INCBIN_U16("data/tilesets/secondary/sinnoh_cliffs/metatile_attributes.bin");
+const u16 gMetatiles_SinnohBattleTerrain[] = INCBIN_U16("data/tilesets/secondary/sinnoh_battle_terrain/metatiles.bin");
+const u16 gMetatileAttributes_SinnohBattleTerrain[] = INCBIN_U16("data/tilesets/secondary/sinnoh_battle_terrain/metatile_attributes.bin");
 
 const u16 gMetatiles_Rustboro[] = INCBIN_U16("data/tilesets/secondary/rustboro/metatiles.bin");
 const u16 gMetatileAttributes_Rustboro[] = INCBIN_U16("data/tilesets/secondary/rustboro/metatile_attributes.bin");

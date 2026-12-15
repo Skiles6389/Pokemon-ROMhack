@@ -11002,7 +11002,7 @@
       "width": 64,
       "height": 96,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohBattleTerrain",
       "border_filepath": "data/layouts/Route224/border.bin",
       "blockdata_filepath": "data/layouts/Route224/map.bin",
       "layout_version": "emerald"
@@ -11013,7 +11013,7 @@
       "width": 32,
       "height": 96,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohBattleTerrain",
       "border_filepath": "data/layouts/Route225/border.bin",
       "blockdata_filepath": "data/layouts/Route225/map.bin",
       "layout_version": "emerald"
@@ -11024,7 +11024,7 @@
       "width": 64,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohBattleTerrain",
       "border_filepath": "data/layouts/FightArea/border.bin",
       "blockdata_filepath": "data/layouts/FightArea/map.bin",
       "layout_version": "emerald"
@@ -11090,7 +11090,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohBattleTerrain",
       "border_filepath": "data/layouts/SurvivalArea/border.bin",
       "blockdata_filepath": "data/layouts/SurvivalArea/map.bin",
       "layout_version": "emerald"
@@ -11145,7 +11145,7 @@
       "width": 96,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohBattleTerrain",
       "border_filepath": "data/layouts/Route226/border.bin",
       "blockdata_filepath": "data/layouts/Route226/map.bin",
       "layout_version": "emerald"
@@ -11167,7 +11167,7 @@
       "width": 32,
       "height": 64,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohBattleTerrain",
       "border_filepath": "data/layouts/Route227/border.bin",
       "blockdata_filepath": "data/layouts/Route227/map.bin",
       "layout_version": "emerald"
@@ -11189,7 +11189,7 @@
       "width": 32,
       "height": 96,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohBattleTerrain",
       "border_filepath": "data/layouts/Route228/border.bin",
       "blockdata_filepath": "data/layouts/Route228/map.bin",
       "layout_version": "emerald"
@@ -11222,7 +11222,7 @@
       "width": 64,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohBattleTerrain",
       "border_filepath": "data/layouts/Route229/border.bin",
       "blockdata_filepath": "data/layouts/Route229/map.bin",
       "layout_version": "emerald"
@@ -11233,7 +11233,7 @@
       "width": 96,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohBattleTerrain",
       "border_filepath": "data/layouts/Route230/border.bin",
       "blockdata_filepath": "data/layouts/Route230/map.bin",
       "layout_version": "emerald"
@@ -11244,7 +11244,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohBattleTerrain",
       "border_filepath": "data/layouts/ResortArea/border.bin",
       "blockdata_filepath": "data/layouts/ResortArea/map.bin",
       "layout_version": "emerald"
@@ -11310,7 +11310,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_SinnohBattleTerrain",
       "border_filepath": "data/layouts/StarkMountain_Outside/border.bin",
       "blockdata_filepath": "data/layouts/StarkMountain_Outside/map.bin",
       "layout_version": "emerald"

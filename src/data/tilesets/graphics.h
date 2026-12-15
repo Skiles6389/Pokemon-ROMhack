@@ -89,6 +89,28 @@ const u16 gTilesetPalettes_SinnohCliffs[][16] =
     INCGFX_U16("data/tilesets/secondary/sinnoh_cliffs/palettes/15.pal", ".gbapal"),
 };
 
+const u32 gTilesetTiles_SinnohBattleTerrain[] = INCGFX_U32("data/tilesets/secondary/sinnoh_battle_terrain/tiles.png", ".4bpp.fastSmol", "-num_tiles 256 -Wnum_tiles");
+
+const u16 gTilesetPalettes_SinnohBattleTerrain[][16] =
+{
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/00.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/01.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/02.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/03.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/04.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/05.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/06.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/07.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/08.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/09.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/10.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/11.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/12.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/13.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/14.pal", ".gbapal"),
+    INCGFX_U16("data/tilesets/secondary/sinnoh_battle_terrain/palettes/15.pal", ".gbapal"),
+};
+
 const u32 gTilesetTiles_Rustboro[] = INCGFX_U32("data/tilesets/secondary/rustboro/tiles.png", ".4bpp.fastSmol", "-num_tiles 512 -Wnum_tiles");
 
 const u16 gTilesetPalettes_Rustboro[][16] =
