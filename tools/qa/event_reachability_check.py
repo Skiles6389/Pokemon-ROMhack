@@ -393,8 +393,8 @@ def check_map(name: str) -> dict:
         results_trainers.append({**tr, "status": st})
         if st == "off_floor":
             issues.append(f"trainer {tr['script']} {tr['pos']} not on standable floor")
-        elif st == "surf_gated" and "SWIMMER" in tr.get("gfx", ""):
-            notes.append(f"trainer {tr['script']} {tr['pos']} is a swimmer reached by Surf")
+        elif st == "surf_gated" and any(g in tr.get("gfx", "") for g in ("SWIMMER", "SAILOR")):
+            notes.append(f"trainer {tr['script']} {tr['pos']} is a swimmer/sailor reached by Surf")
         elif st in ("unreachable", "surf_gated"):
             issues.append(f"trainer {tr['script']} {tr['pos']} not reachable on foot ({st})")
         elif st == "story_gated":
