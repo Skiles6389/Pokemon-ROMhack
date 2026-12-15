@@ -222,8 +222,8 @@ enum {
     MB_UNUSED_D9,
     MB_UNUSED_DA,
     MB_UNUSED_DB,
-    MB_UNUSED_DC,
-    MB_UNUSED_DD,
+    MB_DEEP_MUD,   // was MB_UNUSED_DC: Sinnoh deep mud, slows walking
+    MB_DEEP_SNOW,  // was MB_UNUSED_DD: Sinnoh deep snow, slows walking
     MB_UNUSED_DE,
     MB_UNUSED_DF,
     MB_PICTURE_BOOK_SHELF,

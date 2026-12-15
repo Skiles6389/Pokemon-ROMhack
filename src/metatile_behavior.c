@@ -13,6 +13,8 @@ static const u8 sTileBitAttributes[NUM_METATILE_BEHAVIORS] =
     [MB_LONG_GRASS]                         = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
     [MB_UNUSED_05]                          = TILE_FLAG_HAS_ENCOUNTERS,
     [MB_DEEP_SAND]                          = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
+    [MB_DEEP_SNOW]                          = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS, // deep snow keeps tall-grass encounters
+    [MB_DEEP_MUD]                           = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
     [MB_SHORT_GRASS]                        = TILE_FLAG_UNUSED,
     [MB_CAVE]                               = TILE_FLAG_UNUSED | TILE_FLAG_HAS_ENCOUNTERS,
     [MB_LONG_GRASS_SOUTH_EDGE]              = TILE_FLAG_UNUSED,
@@ -198,6 +200,11 @@ bool8 MetatileBehavior_IsSandOrDeepSand(u8 metatileBehavior)
         return TRUE;
     else
         return FALSE;
+}
+
+bool8 MetatileBehavior_IsDeepMudOrSnow(u8 metatileBehavior)
+{
+    return metatileBehavior == MB_DEEP_MUD || metatileBehavior == MB_DEEP_SNOW;
 }
 
 bool8 MetatileBehavior_IsDeepSand(u8 metatileBehavior)
@@ -704,7 +711,7 @@ bool8 MetatileBehavior_HasRipples(u8 metatileBehavior)
 
 bool8 MetatileBehavior_IsPuddle(u8 metatileBehavior)
 {
-    if (metatileBehavior == MB_PUDDLE)
+    if (metatileBehavior == MB_PUDDLE || metatileBehavior == MB_DEEP_MUD)
         return TRUE;
     else
         return FALSE;
@@ -1236,6 +1243,8 @@ bool8 MetatileBehavior_IsRunningDisallowed(u8 metatileBehavior)
     if (metatileBehavior == MB_NO_RUNNING
      || metatileBehavior == MB_LONG_GRASS
      || metatileBehavior == MB_HOT_SPRINGS
+     || metatileBehavior == MB_DEEP_MUD
+     || metatileBehavior == MB_DEEP_SNOW
      || MetatileBehavior_IsPacifidlogLog(metatileBehavior) != FALSE)
         return TRUE;
     else
