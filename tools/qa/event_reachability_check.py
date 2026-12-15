@@ -68,6 +68,11 @@ HM_GATED_WARPS = {
 STORY_SHUTTER_METATILES = {0x2db, 0x2dc}
 
 # Behaviours that require Surf (not puddles / shallow water).
+# Rock Climb walls (MB_ROCK_CLIMB) are solid on foot; the climb pass treats
+# them as passable, but only when the player has Rock Climb (HM09 + Icicle Badge).
+ROCK_CLIMB_BEHAVIOR = 0xEF  # MB_ROCK_CLIMB
+
+
 SURF_BEHAVIORS = {
     0x10,  # MB_POND_WATER
     0x11,  # MB_INTERIOR_DEEP_WATER
@@ -114,6 +119,10 @@ def standable(layout, mt, coll) -> bool:
 
 def is_surf(layout, mt) -> bool:
     return behavior_for(layout, mt) in SURF_BEHAVIORS
+
+
+def is_rock_climb(layout, mt) -> bool:
+    return behavior_for(layout, mt) == ROCK_CLIMB_BEHAVIOR
 
 
 def foot_walkable(layout, mt, coll) -> bool:
@@ -221,6 +230,7 @@ def check_map(name: str) -> dict:
     # Story shutters (script-opened steel shutters, metatiles 0x2db/0x2dc) are
     # solid in the static map but open via setmetatile once their flag is set.
     shutter_pos = {(x, y) for y in range(h) for x in range(w) if cells[y][x][0] in STORY_SHUTTER_METATILES}
+    climb_pos = {(x, y) for y in range(h) for x in range(w) if is_rock_climb(layout, cells[y][x][0])}
 
     for wr in gated_warps:
         notes.append(f"warp#{wr['i']} {wr['pos']} is an HM-gated optional branch (Cut)")
@@ -236,6 +246,10 @@ def check_map(name: str) -> dict:
     no_smash = foot - rock_pos
     # Smash pass: rocks become walkable (the floor under them is already in foot).
     with_smash = set(foot)
+    # Climb pass: Rock Climb walls become passable (needs HM09 Rock Climb + Icicle Badge);
+    # without Rock Climb they stay solid, exactly like the no-smash pass.
+    with_climb = (foot - rock_pos) | climb_pos
+    with_smash_climb = set(foot) | climb_pos
 
     def connection_seeds(walk):
         seeds = []
@@ -257,6 +271,12 @@ def check_map(name: str) -> dict:
     sm_seeds = [wr["pos"] for wr in warps if wr["pos"] in with_smash] + connection_seeds(with_smash)
     reach_ns = flood(ns_seeds, no_smash)
     reach_sm = flood(sm_seeds, with_smash)
+    cl_seeds = [wr["pos"] for wr in warps if wr["pos"] in with_climb] + connection_seeds(with_climb)
+    reach_cl = flood(cl_seeds, with_climb)
+    reach_sm_cl = flood([wr["pos"] for wr in warps if wr["pos"] in with_smash_climb] + connection_seeds(with_smash_climb), with_smash_climb)
+    # connection-edge seeds for the climb pass also include climb walls on a seam
+    if climb_pos:
+        notes.append(f"{len(climb_pos)} Rock Climb wall tiles (passable only with Rock Climb)")
     # Per-landing: every pair of warps must share a no-smash component.
     warp_components = []
     assigned: set[tuple[int, int]] = set()
@@ -285,7 +305,12 @@ def check_map(name: str) -> dict:
         # from a connection edge or another warp (disjoint seams are OK).
         has_conn = bool(meta.get("connections"))
         ns_ok = all(wr["pos"] in reach_ns_warp for wr in warps)
-        if not ns_ok:
+        cl_warp = ns_warp | climb_pos
+        cl_ok = bool(climb_pos) and all(wr["pos"] in flood(ns_seeds + [wr["pos"] for wr in warps if wr["pos"] in cl_warp], cl_warp) for wr in warps)
+        if not ns_ok and cl_ok:
+            missing = [f"#{wr['i']}{wr['pos']}" for wr in warps if wr["pos"] not in reach_ns_warp]
+            notes.append(f"warps reachable only with Rock Climb: {', '.join(missing)}")
+        elif not ns_ok:
             missing = [f"#{wr['i']}{wr['pos']}" for wr in warps if wr["pos"] not in reach_ns_warp]
             issues.append(f"warps not reachable without Rock Smash/Surf: {', '.join(missing)}")
         elif not has_conn:
@@ -342,16 +367,60 @@ def check_map(name: str) -> dict:
                     if a is not None and b is not None:
                         union(a, b)
                 nlink = len({find(id(c)) for c in comps})
+                if nlink > 1 and climb_pos:
+                    # Re-run the component test with Rock Climb walls passable.
+                    cl_comps = []
+                    seen_c = set()
+                    cl_warp2 = ns_warp | climb_pos
+                    for wr in warps:
+                        p = wr["pos"]
+                        if p in seen_c or p not in cl_warp2:
+                            continue
+                        comp = flood([p], cl_warp2)
+                        cl_comps.append(comp)
+                        seen_c |= {ww["pos"] for ww in warps if ww["pos"] in comp}
+                    dest_c: dict[str, list[int]] = {}
+                    for wr in warps:
+                        if wr.get("dest") and wr["pos"] in cl_warp2:
+                            dest_c.setdefault(wr["dest"], []).append(next(id(c) for c in cl_comps if wr["pos"] in c))
+                    parent_c = {id(c): id(c) for c in cl_comps}
+
+                    def find_c(a):
+                        while parent_c[a] != a:
+                            a = parent_c[a]
+                        return a
+                    for ids in dest_c.values():
+                        for x in ids[1:]:
+                            parent_c[find_c(x)] = find_c(ids[0])
+                    self_id2 = meta.get("id")
+                    for wr in warps:
+                        if wr.get("dest") != self_id2 or wr["pos"] not in cl_warp2:
+                            continue
+                        try:
+                            tgt = meta["warp_events"][int(wr["dest_id"])]
+                        except (KeyError, ValueError, IndexError):
+                            continue
+                        tp = (int(tgt["x"]), int(tgt["y"]))
+                        a = next((id(c) for c in cl_comps if wr["pos"] in c), None)
+                        b = next((id(c) for c in cl_comps if tp in c), None)
+                        if a is not None and b is not None:
+                            parent_c[find_c(b)] = find_c(a)
+                    nlink_c = len({find_c(id(c)) for c in cl_comps})
+                    if nlink_c <= 1:
+                        notes.append(f"warps sit in {nlink} components without Rock Climb, linked with Rock Climb")
+                        nlink = 1
                 if nlink > 1:
                     issues.append(f"warps sit in {nlink} disconnected no-smash components")
 
     def reach_status(pos, kind: str):
-        if pos not in foot and pos not in surf:
+        if pos not in foot and pos not in surf and pos not in climb_pos:
             return "off_floor"
         if pos in reach_ns:
             return "ok"
         if pos in reach_sm:
             return "smash_gated"
+        if pos in reach_cl or pos in reach_sm_cl:
+            return "climb_gated"
         if shutter_pos:
             story = flood([wr["pos"] for wr in warps if wr["pos"] in foot], foot | shutter_pos)
             if pos in story:
@@ -382,6 +451,8 @@ def check_map(name: str) -> dict:
             issues.append(f"item {label} {it['pos']} unreachable even with Rock Smash")
         elif st == "story_gated":
             notes.append(f"item {label} {it['pos']} sits behind a story shutter (opened by script flag)")
+        elif st == "climb_gated":
+            notes.append(f"item {label} {it['pos']} requires Rock Climb")
         elif st == "smash_gated":
             notes.append(f"item {label} {it['pos']} requires an HM (Rock Smash/Cut)")
         elif st == "surf_gated":
@@ -399,6 +470,8 @@ def check_map(name: str) -> dict:
             issues.append(f"trainer {tr['script']} {tr['pos']} not reachable on foot ({st})")
         elif st == "story_gated":
             notes.append(f"trainer {tr['script']} {tr['pos']} sits behind a story shutter (opened by script flag)")
+        elif st == "climb_gated":
+            notes.append(f"trainer {tr['script']} {tr['pos']} requires Rock Climb")
         elif st == "smash_gated":
             notes.append(f"trainer {tr['script']} {tr['pos']} requires Rock Smash")
 
