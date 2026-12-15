@@ -16,35 +16,142 @@
   "connections": null,
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_MAN_5",
-      "x": 4,
-      "y": 3,
+      "local_id": "LOCALID_RESORT_VILLA_SCHOOL_KID",
+      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
+      "x": 9,
+      "y": 6,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "ResortArea_Villa_EventScript_Npc",
-      "flag": "0"
+      "script": "ResortArea_Villa_EventScript_SchoolKid",
+      "flag": "FLAG_HIDE_RESORT_VILLA_SCHOOL_KID"
+    },
+    {
+      "local_id": "LOCALID_RESORT_VILLA_ROWAN",
+      "graphics_id": "OBJ_EVENT_GFX_SCIENTIST_1",
+      "x": 13,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ResortArea_Villa_EventScript_Rowan",
+      "flag": "FLAG_HIDE_RESORT_VILLA_ROWAN"
+    },
+    {
+      "local_id": "LOCALID_RESORT_VILLA_ROARK",
+      "graphics_id": "OBJ_EVENT_GFX_MAN_3",
+      "x": 13,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ResortArea_Villa_EventScript_Roark",
+      "flag": "FLAG_HIDE_RESORT_VILLA_ROARK"
+    },
+    {
+      "local_id": "LOCALID_RESORT_VILLA_GARDENIA",
+      "graphics_id": "OBJ_EVENT_GFX_GIRL_3",
+      "x": 8,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ResortArea_Villa_EventScript_Gardenia",
+      "flag": "FLAG_HIDE_RESORT_VILLA_GARDENIA"
+    },
+    {
+      "local_id": "LOCALID_RESORT_VILLA_MAYLENE",
+      "graphics_id": "OBJ_EVENT_GFX_LEAF",
+      "x": 9,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ResortArea_Villa_EventScript_Maylene",
+      "flag": "FLAG_HIDE_RESORT_VILLA_MAYLENE"
+    },
+    {
+      "local_id": "LOCALID_RESORT_VILLA_BYRON",
+      "graphics_id": "OBJ_EVENT_GFX_EXPERT_M",
+      "x": 9,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ResortArea_Villa_EventScript_Byron",
+      "flag": "FLAG_HIDE_RESORT_VILLA_BYRON"
     }
   ],
   "warp_events": [
     {
-      "x": 4,
-      "y": 7,
+      "x": 8,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_RESORT_AREA",
       "dest_warp_id": "0"
     },
     {
-      "x": 5,
-      "y": 7,
+      "x": 9,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_RESORT_AREA",
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
-  "bg_events": []
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "ResortArea_Villa_EventScript_DontLeaveYet"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_1",
+      "var_value": "1",
+      "script": "ResortArea_Villa_EventScript_DontLeaveYet"
+    }
+  ],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 2,
+      "y": 8,
+      "elevation": 3,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "ResortArea_Villa_EventScript_OrderForm"
+    },
+    {
+      "type": "sign",
+      "x": 3,
+      "y": 8,
+      "elevation": 3,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "ResortArea_Villa_EventScript_OrderForm"
+    }
+  ]
 }

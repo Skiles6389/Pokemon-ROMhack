@@ -150,6 +150,90 @@
       "trainer_sight_or_berry_tree_id": "BERRY_TREE_RESORT_AREA_4",
       "script": "BerryTreeScript",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
+      "x": 16,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ResortArea_EventScript_VillaSchoolKid",
+      "flag": "FLAG_HIDE_RESORT_AREA_VILLA_SCHOOL_KID",
+      "local_id": "LOCALID_RESORT_AREA_VILLA_SCHOOL_KID"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SCIENTIST_1",
+      "x": 21,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ResortArea_EventScript_VillaVisitorRowan",
+      "flag": "FLAG_HIDE_RESORT_AREA_VILLA_ROWAN",
+      "local_id": "LOCALID_RESORT_AREA_VILLA_ROWAN"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MAN_3",
+      "x": 22,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ResortArea_EventScript_VillaVisitorRoark",
+      "flag": "FLAG_HIDE_RESORT_AREA_VILLA_ROARK",
+      "local_id": "LOCALID_RESORT_AREA_VILLA_ROARK"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_GIRL_3",
+      "x": 22,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ResortArea_EventScript_VillaVisitorGardenia",
+      "flag": "FLAG_HIDE_RESORT_AREA_VILLA_GARDENIA",
+      "local_id": "LOCALID_RESORT_AREA_VILLA_GARDENIA"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LEAF",
+      "x": 22,
+      "y": 26,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ResortArea_EventScript_VillaVisitorMaylene",
+      "flag": "FLAG_HIDE_RESORT_AREA_VILLA_MAYLENE",
+      "local_id": "LOCALID_RESORT_AREA_VILLA_MAYLENE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_EXPERT_M",
+      "x": 23,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "ResortArea_EventScript_VillaVisitorByron",
+      "flag": "FLAG_HIDE_RESORT_AREA_VILLA_BYRON",
+      "local_id": "LOCALID_RESORT_AREA_VILLA_BYRON"
     }
   ],
   "warp_events": [
@@ -182,7 +266,35 @@
       "dest_warp_id": "0"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 24,
+      "elevation": 3,
+      "var": "VAR_RESORT_VILLA_STATE",
+      "var_value": "0",
+      "script": "ResortArea_EventScript_VillaSchoolKidTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 25,
+      "elevation": 3,
+      "var": "VAR_RESORT_VILLA_STATE",
+      "var_value": "0",
+      "script": "ResortArea_EventScript_VillaSchoolKidTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 26,
+      "elevation": 3,
+      "var": "VAR_RESORT_VILLA_STATE",
+      "var_value": "0",
+      "script": "ResortArea_EventScript_VillaSchoolKidTrigger"
+    }
+  ],
   "bg_events": [
     {
       "type": "sign",

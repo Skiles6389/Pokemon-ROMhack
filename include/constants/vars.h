@@ -274,7 +274,7 @@
 #define VAR_PASTORIA_CITY_STATE                          0x40FC // Sinnoh M20: 0 Barry, 1 gym open, 2 chase ready, 3 chase done
 #define VAR_RUIN_MANIAC_STAGE                            0x40FD // 0=short,1=long,2=tunnel
 #define VAR_JUBILIFE_ARRIVAL_STATE                       0x40FE // Sinnoh m51: 0 = Dawn/Lucas greets at south entrance (was VAR_UNUSED_0x40FE)
-#define VAR_UNUSED_0x40FF                                0x40FF // Unused Var
+#define VAR_RESORT_VILLA_STATE                           0x40FF // m83 batch 4: 0 = villa not owned (school kid trigger), 1 = owned/no caller, 2..6 = Rowan/Roark/Gardenia/Maylene/Byron waiting outside (was VAR_UNUSED_0x40FF)
 
 #define VARS_END                                         0x40FF
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)
