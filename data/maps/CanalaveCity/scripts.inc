@@ -252,10 +252,43 @@ CanalaveCity_Text_CitySign:
 CanalaveCity_EventScript_FerrySailor::
 	lock
 	faceplayer
+	msgbox CanalaveCity_Text_FerryWhere, MSGBOX_DEFAULT
+	dynmultichoice 0, 0, FALSE, 4, 0, DYN_MULTICHOICE_CB_NONE, CanalaveCity_Text_FerryMenuIron, CanalaveCity_Text_FerryMenuFullmoon, CanalaveCity_Text_FerryMenuNewmoon, CanalaveCity_Text_FerryMenuCancel
+	switch VAR_RESULT
+	case 0, CanalaveCity_EventScript_FerryIron
+	case 1, CanalaveCity_EventScript_FerryFullmoon
+	case 2, CanalaveCity_EventScript_FerryNewmoon
+	goto CanalaveCity_EventScript_FerryNo
+	end
+
+CanalaveCity_EventScript_FerryIron::
 	msgbox CanalaveCity_Text_FerryOffer, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CanalaveCity_EventScript_FerryNo
 	warpsilent MAP_IRON_ISLAND, 8, 20
 	waitstate
+	release
+	end
+
+CanalaveCity_EventScript_FerryFullmoon::
+	goto_if_unset FLAG_SYS_GAME_CLEAR, CanalaveCity_EventScript_FerryIslandsClosed
+	msgbox CanalaveCity_Text_FerryFullmoonAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CanalaveCity_EventScript_FerryNo
+	warpsilent MAP_FULLMOON_ISLAND_SINNOH, 18, 24
+	waitstate
+	release
+	end
+
+CanalaveCity_EventScript_FerryNewmoon::
+	goto_if_unset FLAG_SYS_GAME_CLEAR, CanalaveCity_EventScript_FerryIslandsClosed
+	msgbox CanalaveCity_Text_FerryNewmoonAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CanalaveCity_EventScript_FerryNo
+	warpsilent MAP_NEWMOON_ISLAND_SINNOH, 12, 24
+	waitstate
+	release
+	end
+
+CanalaveCity_EventScript_FerryIslandsClosed::
+	msgbox CanalaveCity_Text_FerryIslandsClosed, MSGBOX_DEFAULT
 	release
 	end
 
@@ -270,3 +303,34 @@ CanalaveCity_Text_FerryOffer:
 
 CanalaveCity_Text_FerryNo:
 	.string "Come back when the ore calls.$"
+
+CanalaveCity_Text_FerryWhere:
+	.string "My ferry can take you out to sea.\n"
+	.string "Where would you like to go?$"
+
+CanalaveCity_Text_FerryMenuIron:
+	.string "IRON ISLAND$"
+
+CanalaveCity_Text_FerryMenuFullmoon:
+	.string "FULLMOON ISLAND$"
+
+CanalaveCity_Text_FerryMenuNewmoon:
+	.string "NEWMOON ISLAND$"
+
+CanalaveCity_Text_FerryMenuCancel:
+	.string "NOT TODAY$"
+
+CanalaveCity_Text_FerryFullmoonAsk:
+	.string "Fullmoon Island is far offshore,\n"
+	.string "where the moon rises from the sea.\l"
+	.string "Shall we cast off?$"
+
+CanalaveCity_Text_FerryNewmoonAsk:
+	.string "Newmoon Island lies in the dark\n"
+	.string "west. Sailors rarely go there.\l"
+	.string "Shall we cast off anyway?$"
+
+CanalaveCity_Text_FerryIslandsClosed:
+	.string "Those islands are for trainers who\n"
+	.string "have earned the title of Champion.\l"
+	.string "Come see me after the League.$"
