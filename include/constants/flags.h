@@ -123,7 +123,8 @@
 #define FLAG_RECEIVED_POKEBLOCK_CASE         0x5F
 #define FLAG_RECEIVED_SECRET_POWER           0x60
 #define FLAG_MET_TEAM_AQUA_HARBOR            0x61
-#define FLAG_TV_EXPLAINED                    0x62
+#define FLAG_HIDE_RESORT_VILLA_SCHOOL_KID            0x62 // m83 recycled Hoenn-only FLAG_TV_EXPLAINED
+#define FLAG_TV_EXPLAINED                            FLAG_HIDE_RESORT_VILLA_SCHOOL_KID // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_MAUVILLE_GYM_BARRIERS_STATE     0x63
 #define FLAG_MOSSDEEP_GYM_SWITCH_1           0x64 // Leftover from the RS version of Mossdeep Gym, functionally unused
 #define FLAG_MOSSDEEP_GYM_SWITCH_2           0x65 //
@@ -154,15 +155,18 @@
 #define FLAG_RECEIVED_TM_BRICK_BREAK         0x79
 #define FLAG_RECEIVED_HM_SURF                0x7A
 #define FLAG_RECEIVED_HM_DIVE                0x7B
-#define FLAG_REGISTER_RIVAL_POKENAV          0x7C
-#define FLAG_DEFEATED_RIVAL_ROUTE_104        0x7D
+#define FLAG_HIDE_RESORT_VILLA_ROWAN                 0x7C // m83 recycled Hoenn-only FLAG_REGISTER_RIVAL_POKENAV
+#define FLAG_REGISTER_RIVAL_POKENAV                  FLAG_HIDE_RESORT_VILLA_ROWAN // Hoenn alias (unreachable from Sinnoh)
+#define FLAG_HIDE_RESORT_VILLA_ROARK                 0x7D // m83 recycled Hoenn-only FLAG_DEFEATED_RIVAL_ROUTE_104
+#define FLAG_DEFEATED_RIVAL_ROUTE_104                FLAG_HIDE_RESORT_VILLA_ROARK // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_DEFEATED_WALLY_VICTORY_ROAD     0x7E
 #define FLAG_MET_PRETTY_PETAL_SHOP_OWNER     0x7F
 #define FLAG_ENABLE_ROXANNE_FIRST_CALL       0x80 // Set after defeating Brawly. This will activate a call with Roxanne in order to register her.
 #define FLAG_KYOGRE_ESCAPED_SEAFLOOR_CAVERN  0x81
 #define FLAG_DEFEATED_RIVAL_ROUTE103         0x82
 #define FLAG_RECEIVED_DOLL_LANETTE           0x83
-#define FLAG_RECEIVED_POTION_OLDALE          0x84
+#define FLAG_HIDE_RESORT_VILLA_GARDENIA              0x84 // m83 recycled Hoenn-only FLAG_RECEIVED_POTION_OLDALE
+#define FLAG_RECEIVED_POTION_OLDALE                  FLAG_HIDE_RESORT_VILLA_GARDENIA // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_RECEIVED_AMULET_COIN            0x85
 #define FLAG_PENDING_DAYCARE_EGG             0x86
 #define FLAG_THANKED_FOR_PLAYING_WITH_WALLY  0x87
@@ -189,7 +193,8 @@
 #define FLAG_BATTLE_FRONTIER_TRADE_DONE      0x9C
 #define FLAG_FORCE_MIRAGE_TOWER_VISIBLE      0x9D
 #define FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE   0x9E
-#define FLAG_INTERACTED_WITH_DEVON_EMPLOYEE_GOODS_STOLEN 0x9F
+#define FLAG_HIDE_RESORT_VILLA_MAYLENE               0x9F // m83 recycled Hoenn-only FLAG_INTERACTED_WITH_DEVON_EMPLOYEE_GOODS_STOLEN
+#define FLAG_INTERACTED_WITH_DEVON_EMPLOYEE_GOODS_STOLEN FLAG_HIDE_RESORT_VILLA_MAYLENE // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_COOL_PAINTING_MADE              0xA0
 #define FLAG_BEAUTY_PAINTING_MADE            0xA1
 #define FLAG_CUTE_PAINTING_MADE              0xA2
@@ -238,33 +243,41 @@
 #define FLAG_INTERACTED_WITH_STEVEN_SPACE_CENTER    0xCD
 #define FLAG_ENCOUNTERED_LATIAS_OR_LATIOS    0xCE
 #define FLAG_MET_ARCHIE_METEOR_FALLS         0xCF
-#define FLAG_GOT_BASEMENT_KEY_FROM_WATTSON   0xD0
-#define FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON 0xD1
+#define FLAG_HIDE_RESORT_VILLA_BYRON                 0xD0 // m83 recycled Hoenn-only FLAG_GOT_BASEMENT_KEY_FROM_WATTSON
+#define FLAG_GOT_BASEMENT_KEY_FROM_WATTSON           FLAG_HIDE_RESORT_VILLA_BYRON // Hoenn alias (unreachable from Sinnoh)
+#define FLAG_HIDE_RESORT_AREA_VILLA_SCHOOL_KID       0xD1 // m83 recycled Hoenn-only FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON
+#define FLAG_GOT_TM_THUNDERBOLT_FROM_WATTSON         FLAG_HIDE_RESORT_AREA_VILLA_SCHOOL_KID // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_FAN_CLUB_STRENGTH_SHARED        0xD2 // Set when you rate the strength of another trainer in Lilycove's Trainer Fan Club.
-#define FLAG_DEFEATED_RIVAL_RUSTBORO         0xD3
+#define FLAG_HIDE_RESORT_AREA_VILLA_ROWAN            0xD3 // m83 recycled Hoenn-only FLAG_DEFEATED_RIVAL_RUSTBORO
+#define FLAG_DEFEATED_RIVAL_RUSTBORO                 FLAG_HIDE_RESORT_AREA_VILLA_ROWAN // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_RECEIVED_RED_OR_BLUE_ORB        0xD4
 #define FLAG_RECEIVED_PREMIER_BALL_RUSTBORO  0xD5
 #define FLAG_ENABLE_WALLY_MATCH_CALL         0xD6
 #define FLAG_ENABLE_SCOTT_MATCH_CALL         0xD7
 #define FLAG_ENABLE_MOM_MATCH_CALL           0xD8
 #define FLAG_MET_DIVING_TREASURE_HUNTER      0xD9
-#define FLAG_MET_WAILMER_TRAINER             0xDA
+#define FLAG_HIDE_RESORT_AREA_VILLA_ROARK            0xDA // m83 recycled Hoenn-only FLAG_MET_WAILMER_TRAINER
+#define FLAG_MET_WAILMER_TRAINER                     FLAG_HIDE_RESORT_AREA_VILLA_ROARK // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_EVIL_LEADER_PLEASE_STOP         0xDB
 
 #define FLAG_NEVER_SET_0x0DC                 0xDC // This flag is read, but never written to
 
-#define FLAG_RECEIVED_GO_GOGGLES             0xDD
+#define FLAG_HIDE_RESORT_AREA_VILLA_GARDENIA         0xDD // m83 recycled Hoenn-only FLAG_RECEIVED_GO_GOGGLES
+#define FLAG_RECEIVED_GO_GOGGLES                     FLAG_HIDE_RESORT_AREA_VILLA_GARDENIA // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_WINGULL_SENT_ON_ERRAND          0xDE
 #define FLAG_RECEIVED_MENTAL_HERB            0xDF
 #define FLAG_WINGULL_DELIVERED_MAIL          0xE0
 #define FLAG_RECEIVED_20_COINS               0xE1
 #define FLAG_RECEIVED_STARTER_DOLL           0xE2
-#define FLAG_RECEIVED_GOOD_ROD               0xE3
+#define FLAG_HIDE_RESORT_AREA_VILLA_MAYLENE          0xE3 // m83 recycled Hoenn-only FLAG_RECEIVED_GOOD_ROD
+#define FLAG_RECEIVED_GOOD_ROD                       FLAG_HIDE_RESORT_AREA_VILLA_MAYLENE // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_REGI_DOORS_OPENED               0xE4
 #define FLAG_RECEIVED_TM_RETURN              0xE5
 #define FLAG_RECEIVED_TM_SLUDGE_BOMB         0xE6
-#define FLAG_RECEIVED_TM_ROAR                0xE7
-#define FLAG_RECEIVED_TM_GIGA_DRAIN          0xE8
+#define FLAG_HIDE_RESORT_AREA_VILLA_BYRON            0xE7 // m83 recycled Hoenn-only FLAG_RECEIVED_TM_ROAR
+#define FLAG_RECEIVED_TM_ROAR                        FLAG_HIDE_RESORT_AREA_VILLA_BYRON // Hoenn alias (unreachable from Sinnoh)
+#define FLAG_RESORT_VILLA_OWNED                      0xE8 // m83 recycled Hoenn-only FLAG_RECEIVED_TM_GIGA_DRAIN
+#define FLAG_RECEIVED_TM_GIGA_DRAIN                  FLAG_RESORT_VILLA_OWNED // Hoenn alias (unreachable from Sinnoh)
 
 #define FLAG_ITEM_ROUTE210_NORTH_ULTRA_BALL  0xE9 // m59 (was FLAG_ITEM_JUBILIFECITY_V06_0)
 #define FLAG_ITEM_JUBILIFECITY_V06_0 FLAG_ITEM_ROUTE210_NORTH_ULTRA_BALL
@@ -281,7 +294,8 @@
 #define FLAG_USED_ROOM_6_KEY                 0xF3
 #define FLAG_MET_PROF_COZMO                  0xF4
 #define FLAG_RECEIVED_WAILMER_DOLL           0xF5
-#define FLAG_RECEIVED_CHESTO_BERRY_ROUTE_104 0xF6
+#define FLAG_RESORT_VILLA_FURN_BOOKS                 0xF6 // m83 recycled Hoenn-only FLAG_RECEIVED_CHESTO_BERRY_ROUTE_104
+#define FLAG_RECEIVED_CHESTO_BERRY_ROUTE_104         FLAG_RESORT_VILLA_FURN_BOOKS // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_DEFEATED_SS_TIDAL_TRAINERS      0xF7
 #define FLAG_RECEIVED_SPELON_BERRY           0xF8
 #define FLAG_RECEIVED_PAMTRE_BERRY           0xF9
@@ -292,16 +306,19 @@
 #define FLAG_RECEIVED_CHARCOAL               0xFE
 #define FLAG_LATIOS_OR_LATIAS_ROAMING        0xFF
 #define FLAG_RECEIVED_REPEAT_BALL            0x100
-#define FLAG_RECEIVED_OLD_ROD                0x101
+#define FLAG_RESORT_VILLA_FURN_BEDS                  0x101 // m83 recycled Hoenn-only FLAG_RECEIVED_OLD_ROD
+#define FLAG_RECEIVED_OLD_ROD                        FLAG_RESORT_VILLA_FURN_BEDS // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_RECEIVED_COIN_CASE              0x102
 #define FLAG_RETURNED_RED_OR_BLUE_ORB        0x103
 #define FLAG_RECEIVED_TM_SNATCH              0x104
 #define FLAG_RECEIVED_TM_DIG                 0x105
-#define FLAG_RECEIVED_TM_BULLET_SEED         0x106
+#define FLAG_RESORT_VILLA_FURN_TABLE                 0x106 // m83 recycled Hoenn-only FLAG_RECEIVED_TM_BULLET_SEED
+#define FLAG_RECEIVED_TM_BULLET_SEED                 FLAG_RESORT_VILLA_FURN_TABLE // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_ENTERED_ELITE_FOUR              0x107
 #define FLAG_RECEIVED_TM_HIDDEN_POWER        0x108
 #define FLAG_RECEIVED_TM_TORMENT             0x109
-#define FLAG_RECEIVED_LAVARIDGE_EGG          0x10A
+#define FLAG_RESORT_VILLA_FURN_LOUNGE                0x10A // m83 recycled Hoenn-only FLAG_RECEIVED_LAVARIDGE_EGG
+#define FLAG_RECEIVED_LAVARIDGE_EGG                  FLAG_RESORT_VILLA_FURN_LOUNGE // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_RECEIVED_REVIVED_FOSSIL_MON     0x10B
 #define FLAG_SECRET_BASE_REGISTRY_ENABLED    0x10C
 #define FLAG_RECEIVED_TM_THIEF               0x10D
@@ -311,10 +328,12 @@
 #define FLAG_POKERUS_EXPLAINED               0x111
 #define FLAG_RECEIVED_RUNNING_SHOES          0x112
 #define FLAG_RECEIVED_QUICK_CLAW             0x113
-#define FLAG_RECEIVED_KINGS_ROCK             0x114
+#define FLAG_RESORT_VILLA_VISITOR_INSIDE             0x114 // m83 recycled Hoenn-only FLAG_RECEIVED_KINGS_ROCK
+#define FLAG_RECEIVED_KINGS_ROCK                     FLAG_RESORT_VILLA_VISITOR_INSIDE // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_RECEIVED_MACHO_BRACE            0x115
 #define FLAG_RECEIVED_SOOTHE_BELL            0x116
-#define FLAG_RECEIVED_WHITE_HERB             0x117
+#define FLAG_JOINED_RIBBON_SYNDICATE                 0x117 // m83 recycled Hoenn-only FLAG_RECEIVED_WHITE_HERB
+#define FLAG_RECEIVED_WHITE_HERB                     FLAG_JOINED_RIBBON_SYNDICATE // Hoenn alias (unreachable from Sinnoh)
 #define FLAG_RECEIVED_SOFT_SAND              0x118
 #define FLAG_ENABLE_PROF_BIRCH_MATCH_CALL    0x119
 #define FLAG_RECEIVED_CLEANSE_TAG            0x11A
