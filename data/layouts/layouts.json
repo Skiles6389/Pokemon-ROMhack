@@ -11813,8 +11813,8 @@
     {
       "id": "LAYOUT_TURNBACK_CAVE_ENTRANCE",
       "name": "TurnbackCave_Entrance_Layout",
-      "width": 24,
-      "height": 24,
+      "width": 32,
+      "height": 32,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/TurnbackCave_Entrance/border.bin",
@@ -11857,8 +11857,8 @@
     {
       "id": "LAYOUT_TURNBACK_CAVE_GIRATINA",
       "name": "TurnbackCave_Giratina_Layout",
-      "width": 24,
-      "height": 24,
+      "width": 32,
+      "height": 32,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/TurnbackCave_Giratina/border.bin",
@@ -12171,6 +12171,17 @@
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/ManiacTunnel/border.bin",
       "blockdata_filepath": "data/layouts/ManiacTunnel/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_TURNBACK_CAVE_RANDOM3",
+      "name": "TurnbackCave_Random3_Layout",
+      "width": 32,
+      "height": 32,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/TurnbackCave_Random3/border.bin",
+      "blockdata_filepath": "data/layouts/TurnbackCave_Random3/map.bin",
       "layout_version": "emerald"
     }
   ]

@@ -1534,6 +1534,7 @@ Common_EventScript_FerryDepartIsland::
 	return
 
 	.include "data/scripts/cave_of_origin.inc"
+	.include "data/scripts/turnback_cave.inc"
 	.include "data/scripts/kecleon.inc"
 
 Common_EventScript_NameReceivedPartyMon::
@@ -2119,3 +2120,4 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/CanalaveCity_HarborInn/scripts.inc"
 	.include "data/maps/CanalaveCity_EldritchHouse/scripts.inc"
 	.include "data/maps/BattleFrontier_Gate_Sinnoh/scripts.inc"
+	.include "data/maps/TurnbackCave_Random3/scripts.inc"

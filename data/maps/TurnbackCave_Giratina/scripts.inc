@@ -1,4 +1,5 @@
 TurnbackCave_Giratina_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, TurnbackCave_Common_OnTransitionGiratina
 	.byte 0
 
 TurnbackCave_Giratina_EventScript_Inscription::

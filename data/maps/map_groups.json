@@ -1632,7 +1632,8 @@
     "TurnbackCave_Pillar1",
     "TurnbackCave_Pillar2",
     "TurnbackCave_Pillar3",
-    "TurnbackCave_Giratina"
+    "TurnbackCave_Giratina",
+    "TurnbackCave_Random3"
   ],
   "gMapGroup_HallOfOrigin": [
     "HallOfOrigin"
