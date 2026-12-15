@@ -1,6 +1,6 @@
 @ m83 batch 4: Ribbon Syndicate 1F, laid out after the Platinum interior.
 @ Ribbon sales are stubbed: the receptionist explains the service, but no ribbons are sold yet.
-@ The 2F spa and the elevator are not built yet.
+@ The 2F is reached by the elevator on the north wall.
 
 ResortArea_RibbonSyndicate_MapScripts::
 	.byte 0
@@ -90,3 +90,16 @@ ResortArea_RibbonSyndicate_Text_LoungeMan:
 ResortArea_RibbonSyndicate_Text_AquariumLady:
 	.string "The aquarium is kept spotless.\n"
 	.string "Even the fish seem proud of it.$"
+
+ResortArea_RibbonSyndicate_EventScript_Elevator::
+	lockall
+	msgbox ResortArea_RibbonSyndicate_Text_ElevatorUp, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_RESORT_AREA_RIBBON_SYNDICATE_2F, 5, 4
+	waitstate
+	releaseall
+	end
+
+ResortArea_RibbonSyndicate_Text_ElevatorUp:
+	.string "The elevator hums softly.\n"
+	.string "Going up to the second floor.$"

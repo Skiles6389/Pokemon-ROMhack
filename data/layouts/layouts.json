@@ -12172,6 +12172,17 @@
       "border_filepath": "data/layouts/TurnbackCave_Random3/border.bin",
       "blockdata_filepath": "data/layouts/TurnbackCave_Random3/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_RESORT_AREA_RIBBON_SYNDICATE_2F",
+      "name": "ResortArea_RibbonSyndicate_2F_Layout",
+      "width": 30,
+      "height": 17,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_PokemonFanClub",
+      "border_filepath": "data/layouts/ResortArea_RibbonSyndicate_2F/border.bin",
+      "blockdata_filepath": "data/layouts/ResortArea_RibbonSyndicate_2F/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

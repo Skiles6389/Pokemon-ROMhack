@@ -2119,3 +2119,4 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/CanalaveCity_EldritchHouse/scripts.inc"
 	.include "data/maps/BattleFrontier_Gate_Sinnoh/scripts.inc"
 	.include "data/maps/TurnbackCave_Random3/scripts.inc"
+	.include "data/maps/ResortArea_RibbonSyndicate_2F/scripts.inc"

@@ -1581,7 +1581,8 @@
     "ResortArea_House",
     "ResortArea_Villa",
     "ResortArea_RibbonSyndicate",
-    "Route228_RockPeakRuins"
+    "Route228_RockPeakRuins",
+    "ResortArea_RibbonSyndicate_2F"
   ],
   "gMapGroup_IndoorM34Stark": [
     "StarkMountain_Room1",
