@@ -1,4 +1,5 @@
 #include "global.h"
+#include "secret_base.h"
 #include "battle.h"
 #include "battle_anim.h"
 #include "battle_controllers.h"
@@ -64,7 +65,7 @@ void AllocateBattleResources(void)
     if (gBattleTypeFlags & BATTLE_TYPE_SECRET_BASE)
     {
         u16 currSecretBaseId = VarGet(VAR_CURRENT_SECRET_BASE);
-        CreateSecretBaseEnemyParty(&gSaveBlock1Ptr->secretBases[currSecretBaseId]);
+        CreateSecretBaseEnemyParty(&SECRET_BASE_RECORDS[currSecretBaseId]);
     }
 }
 
