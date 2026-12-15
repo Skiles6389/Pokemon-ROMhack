@@ -14,3 +14,12 @@ LostTower_3F_Text_CatherineDefeat:
 
 LostTower_3F_Text_CatherineAfter:
 	.string "Elders wait at the top.$"
+
+LostTower_3F_EventScript_Roughneck::
+	msgbox LostTower_3F_Text_Roughneck, MSGBOX_NPC
+	end
+
+LostTower_3F_Text_Roughneck:
+	.string "Don't stare at the graves.\n"
+	.string "The folks resting here like their\l"
+	.string "quiet.$"

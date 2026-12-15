@@ -28,3 +28,28 @@ LostTower_4F_Text_LindsayDefeat:
 
 LostTower_4F_Text_LindsayAfter:
 	.string "The elders bless kind hearts.$"
+
+LostTower_4F_EventScript_Breeder::
+	msgbox LostTower_4F_Text_Breeder, MSGBOX_NPC
+	end
+
+LostTower_4F_EventScript_Pa::
+	msgbox LostTower_4F_Text_Pa, MSGBOX_NPC
+	end
+
+LostTower_4F_EventScript_Belle::
+	msgbox LostTower_4F_Text_Belle, MSGBOX_NPC
+	end
+
+LostTower_4F_Text_Breeder:
+	.string "We came to leave flowers for\n"
+	.string "a POKéMON we loved very much.$"
+
+LostTower_4F_Text_Pa:
+	.string "My wife and I visit this tower\n"
+	.string "every year. Please tread gently.$"
+
+LostTower_4F_Text_Belle:
+	.string "The air up here feels calm,\n"
+	.string "doesn't it? Like someone's watching\l"
+	.string "over us.$"
