@@ -18,11 +18,6 @@
       "map": "MAP_SURVIVAL_AREA",
       "offset": 0,
       "direction": "right"
-    },
-    {
-      "map": "MAP_ROUTE224",
-      "offset": 32,
-      "direction": "right"
     }
   ],
   "object_events": [
