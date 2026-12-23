@@ -71,7 +71,7 @@
   "warp_events": [
     {
       "x": 5,
-      "y": 2,
+      "y": 3,
       "elevation": 0,
       "dest_map": "MAP_RESORT_AREA_RIBBON_SYNDICATE",
       "dest_warp_id": "2"
