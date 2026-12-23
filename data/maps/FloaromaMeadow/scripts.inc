@@ -82,7 +82,41 @@ FloaromaMeadow_EventScript_HoneyMan::
 
 FloaromaMeadow_EventScript_HoneyManAfter::
 	goto_if_unset FLAG_GOT_FLOAROMA_HONEY, FloaromaMeadow_EventScript_RetryHoney
-	msgbox FloaromaMeadow_Text_HoneyManAfter, MSGBOX_NPC
+	lock
+	faceplayer
+	showmoneybox 0, 0
+	msgbox FloaromaMeadow_Text_HoneyManShopAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FloaromaMeadow_EventScript_HoneyManShopNo
+	checkmoney 100
+	goto_if_eq VAR_RESULT, FALSE, FloaromaMeadow_EventScript_HoneyManNoMoney
+	playse SE_SHOP
+	removemoney 100
+	updatemoneybox
+	giveitem ITEM_HONEY, 1
+	goto_if_eq VAR_RESULT, FALSE, FloaromaMeadow_EventScript_HoneyManBagFull
+	msgbox FloaromaMeadow_Text_HoneyManShopThanks, MSGBOX_DEFAULT
+	hidemoneybox
+	release
+	end
+
+FloaromaMeadow_EventScript_HoneyManShopNo::
+	msgbox FloaromaMeadow_Text_HoneyManAfter, MSGBOX_DEFAULT
+	hidemoneybox
+	release
+	end
+
+FloaromaMeadow_EventScript_HoneyManNoMoney::
+	msgbox FloaromaMeadow_Text_HoneyManNoMoney, MSGBOX_DEFAULT
+	hidemoneybox
+	release
+	end
+
+FloaromaMeadow_EventScript_HoneyManBagFull::
+	addmoney 100
+	updatemoneybox
+	msgbox FloaromaMeadow_Text_HoneyManBagFull, MSGBOX_DEFAULT
+	hidemoneybox
+	release
 	end
 
 FloaromaMeadow_EventScript_RetryHoney::
@@ -159,13 +193,22 @@ FloaromaMeadow_Text_HoneyManAfter:
 	.string "Thank you again. The meadow feels\n"
 	.string "lighter already.$"
 
-@ HONEY TREE STUB (m80): Platinum's single Honey Tree stands beside the Honey man's house (here the 2x2 tree at (36,44)).
-@ It is a plain sign for now.  TODO: slather-honey item use + the timed Munchlax/Combee/Heracross/Burmy encounter.
-FloaromaMeadow_EventScript_HoneyTree::
-	msgbox FloaromaMeadow_Text_HoneyTree, MSGBOX_SIGN
-	end
+FloaromaMeadow_Text_HoneyManShopAsk:
+	.string "Fresh meadow Honey, 100 Pokédollars\n"
+	.string "a jar! Would you like to buy one?$"
 
-FloaromaMeadow_Text_HoneyTree:
-	.string "A broad old tree with a sticky, sweet\n"
-	.string "smell. Honey could be slathered on it.\p"
-	.string "(The honey tree is not wired up yet.)$"
+FloaromaMeadow_Text_HoneyManShopThanks:
+	.string "Enjoy! Dab it on a broad honey tree\n"
+	.string "and see what drops out of the leaves.$"
+
+FloaromaMeadow_Text_HoneyManNoMoney:
+	.string "Looks like you're a bit short on\n"
+	.string "Pokédollars right now.$"
+
+FloaromaMeadow_Text_HoneyManBagFull:
+	.string "Your Bag is packed tight! Here's\n"
+	.string "your money back until you make room.$"
+
+FloaromaMeadow_EventScript_HoneyTree::
+	goto Common_EventScript_HoneyTree
+	end
