@@ -4,7 +4,7 @@
   "layout": "LAYOUT_AMITY_SQUARE",
   "music": "MUS_PL_JUBILIFE",
   "region": "REGION_HOENN",
-  "region_map_section": "MAPSEC_HEARTHOME_CITY",
+  "region_map_section": "MAPSEC_AMITY_SQUARE",
   "requires_flash": false,
   "weather": "WEATHER_SUNNY",
   "map_type": "MAP_TYPE_ROUTE",

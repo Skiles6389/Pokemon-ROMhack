@@ -5,7 +5,7 @@
   "music": "MUS_PL_JUBILIFE",
   "night_music": "MUS_PL_JUBILIFE_NIGHT",
   "region": "REGION_HOENN",
-  "region_map_section": "MAPSEC_ETERNA_FOREST",
+  "region_map_section": "MAPSEC_OLD_CHATEAU",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_INDOOR",

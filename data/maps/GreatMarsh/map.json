@@ -5,7 +5,7 @@
   "music": "MUS_PL_ROUTE203",
   "night_music": "MUS_PL_ROUTE203_NIGHT",
   "region": "REGION_HOENN",
-  "region_map_section": "MAPSEC_GREAT_MARSH_GATE",
+  "region_map_section": "MAPSEC_GREAT_MARSH",
   "requires_flash": false,
   "weather": "WEATHER_FOG_HORIZONTAL",
   "map_type": "MAP_TYPE_ROUTE",

@@ -1072,7 +1072,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_MANSION",
-      "name": "POK\u00e9MON MANSION",
+      "name": "POKéMON MANSION",
       "x": 4,
       "y": 14,
       "width": 1,
@@ -1088,7 +1088,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_LEAGUE",
-      "name": "POK\u00e9MON LEAGUE",
+      "name": "POKéMON LEAGUE",
       "x": 2,
       "y": 3,
       "width": 1,
@@ -1112,7 +1112,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_TOWER",
-      "name": "POK\u00e9MON TOWER",
+      "name": "POKéMON TOWER",
       "x": 18,
       "y": 6,
       "width": 1,
@@ -1264,7 +1264,7 @@
     },
     {
       "id": "MAPSEC_OUTCAST_ISLAND",
-      "name": "OUTCAST ISLAND",
+      "name": "ROUTE 230",
       "x": 15,
       "y": 0,
       "width": 1,
@@ -1272,7 +1272,7 @@
     },
     {
       "id": "MAPSEC_GREEN_PATH",
-      "name": "GREEN PATH",
+      "name": "ROUTE 229",
       "x": 15,
       "y": 3,
       "width": 3,
@@ -1280,7 +1280,7 @@
     },
     {
       "id": "MAPSEC_WATER_PATH",
-      "name": "WATER PATH",
+      "name": "ROUTE 228",
       "x": 18,
       "y": 3,
       "width": 1,
@@ -1288,7 +1288,7 @@
     },
     {
       "id": "MAPSEC_RUIN_VALLEY",
-      "name": "RUIN VALLEY",
+      "name": "ROUTE 227",
       "x": 16,
       "y": 7,
       "width": 2,
@@ -1304,7 +1304,7 @@
     },
     {
       "id": "MAPSEC_CANYON_ENTRANCE",
-      "name": "CANYON ENTRANCE",
+      "name": "ROUTE 226",
       "x": 5,
       "y": 9,
       "width": 1,
@@ -1312,7 +1312,7 @@
     },
     {
       "id": "MAPSEC_SEVAULT_CANYON",
-      "name": "SEVAULT CANYON",
+      "name": "ROUTE 225",
       "x": 6,
       "y": 9,
       "width": 1,
@@ -1360,7 +1360,7 @@
     },
     {
       "id": "MAPSEC_MT_EMBER",
-      "name": "MT. EMBER",
+      "name": "STARK MOUNTAIN",
       "x": 2,
       "y": 3,
       "width": 1,
@@ -1368,7 +1368,7 @@
     },
     {
       "id": "MAPSEC_BERRY_FOREST",
-      "name": "BERRY FOREST",
+      "name": "SPEAR PILLAR",
       "x": 14,
       "y": 12,
       "width": 1,
@@ -1376,7 +1376,7 @@
     },
     {
       "id": "MAPSEC_ICEFALL_CAVE",
-      "name": "ICEFALL CAVE",
+      "name": "DISTORTION WORLD",
       "x": 3,
       "y": 4,
       "width": 1,
@@ -1384,7 +1384,7 @@
     },
     {
       "id": "MAPSEC_ROCKET_WAREHOUSE",
-      "name": "ROCKET WAREHOUSE",
+      "name": "HALL OF ORIGIN",
       "x": 17,
       "y": 11,
       "width": 1,
@@ -1392,7 +1392,7 @@
     },
     {
       "id": "MAPSEC_TRAINER_TOWER_2",
-      "name": "TRAINER TOWER",
+      "name": "OLD CHATEAU",
       "name_clone": true,
       "x": 5,
       "y": 6,
@@ -1401,7 +1401,7 @@
     },
     {
       "id": "MAPSEC_DOTTED_HOLE",
-      "name": "DOTTED HOLE",
+      "name": "SOLACEON RUINS",
       "x": 16,
       "y": 8,
       "width": 1,
@@ -1409,7 +1409,7 @@
     },
     {
       "id": "MAPSEC_LOST_CAVE",
-      "name": "LOST CAVE",
+      "name": "WAYWARD CAVE",
       "x": 18,
       "y": 9,
       "width": 1,
@@ -1417,7 +1417,7 @@
     },
     {
       "id": "MAPSEC_PATTERN_BUSH",
-      "name": "PATTERN BUSH",
+      "name": "AMITY SQUARE",
       "x": 17,
       "y": 3,
       "width": 1,
@@ -1425,7 +1425,7 @@
     },
     {
       "id": "MAPSEC_ALTERING_CAVE_FRLG",
-      "name": "ALTERING CAVE",
+      "name": "GREAT MARSH",
       "x": 15,
       "y": 0,
       "width": 1,
@@ -1465,7 +1465,7 @@
     },
     {
       "id": "MAPSEC_MONEAN_CHAMBER",
-      "name": "MONEAN CHAMBER",
+      "name": "CANALAVE CITY",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1473,7 +1473,7 @@
     },
     {
       "id": "MAPSEC_LIPTOO_CHAMBER",
-      "name": "LIPTOO CHAMBER",
+      "name": "ROUTE 218",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1481,7 +1481,7 @@
     },
     {
       "id": "MAPSEC_WEEPTH_CHAMBER",
-      "name": "WEEPTH CHAMBER",
+      "name": "IRON ISLAND",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1489,7 +1489,7 @@
     },
     {
       "id": "MAPSEC_DILFORD_CHAMBER",
-      "name": "DILFORD CHAMBER",
+      "name": "SNOWPOINT TEMPLE",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1497,7 +1497,7 @@
     },
     {
       "id": "MAPSEC_SCUFIB_CHAMBER",
-      "name": "SCUFIB CHAMBER",
+      "name": "FIGHT AREA",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1505,7 +1505,7 @@
     },
     {
       "id": "MAPSEC_RIXY_CHAMBER",
-      "name": "RIXY CHAMBER",
+      "name": "SURVIVAL AREA",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1513,7 +1513,7 @@
     },
     {
       "id": "MAPSEC_VIAPOIS_CHAMBER",
-      "name": "VIAPOIS CHAMBER",
+      "name": "RESORT AREA",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1521,7 +1521,7 @@
     },
     {
       "id": "MAPSEC_EMBER_SPA",
-      "name": "EMBER SPA"
+      "name": "ROUTE 224"
     },
     {
       "id": "MAPSEC_SPECIAL_AREA",
