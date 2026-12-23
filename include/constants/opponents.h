@@ -1518,7 +1518,22 @@
 #define TRAINER_ROUTE_228_CORBIN                     1157 // Sinnoh Battle Zone
 #define TRAINER_ROUTE_228_MEAGAN                     1158 // Sinnoh Battle Zone
 #define TRAINER_ROUTE_228_DAVON                      1159 // Sinnoh Battle Zone
-#define TRAINERS_COUNT_EMERALD     1160
+#define TRAINER_BF_ARCADE_AUTUMN                     1160 // Sinnoh Battle Frontier
+#define TRAINER_BF_ARCADE_DEANDRE                    1161 // Sinnoh Battle Frontier
+#define TRAINER_BF_ARCADE_CLARICE                    1162 // Sinnoh Battle Frontier
+#define TRAINER_BF_CASTLE_BRENDEN                    1163 // Sinnoh Battle Frontier
+#define TRAINER_BF_CASTLE_JOE                        1164 // Sinnoh Battle Frontier
+#define TRAINER_BF_CASTLE_ARMANDO                    1165 // Sinnoh Battle Frontier
+#define TRAINER_BF_FACTORY_DESIREE                   1166 // Sinnoh Battle Frontier
+#define TRAINER_BF_FACTORY_WILLIE                    1167 // Sinnoh Battle Frontier
+#define TRAINER_BF_FACTORY_MAXWELL                   1168 // Sinnoh Battle Frontier
+#define TRAINER_BF_HALL_ARTHUR                       1169 // Sinnoh Battle Frontier
+#define TRAINER_BF_HALL_KENDRA                       1170 // Sinnoh Battle Frontier
+#define TRAINER_BF_HALL_CARL                         1171 // Sinnoh Battle Frontier
+#define TRAINER_BF_TOWER_MICAH                       1172 // Sinnoh Battle Frontier
+#define TRAINER_BF_TOWER_TERRELL                     1173 // Sinnoh Battle Frontier
+#define TRAINER_BF_TOWER_RUBEN                       1174 // Sinnoh Battle Frontier
+#define TRAINERS_COUNT_EMERALD     1175
 #define MAX_TRAINERS_COUNT_EMERALD 1280 // m87: raised from 1024 so trainers 1024..1159 do not alias SYSTEM_FLAGS
 
 #if IS_FRLG

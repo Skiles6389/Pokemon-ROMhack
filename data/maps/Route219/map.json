@@ -28,7 +28,7 @@
   ],
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_TUBER_M_LAND",
+      "graphics_id": "OBJ_EVENT_GFX_TUBER_M",
       "x": 11,
       "y": 23,
       "elevation": 3,

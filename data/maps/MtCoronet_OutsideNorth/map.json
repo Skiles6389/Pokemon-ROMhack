@@ -188,7 +188,7 @@
       "y": 40,
       "elevation": 3,
       "item": "ITEM_STAR_PIECE",
-      "flag": "FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_SOUTH_STAR_PIECE_1",
+      "flag": "FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_NORTH_STAR_PIECE_1",
       "quantity": 1,
       "underfoot": false
     }

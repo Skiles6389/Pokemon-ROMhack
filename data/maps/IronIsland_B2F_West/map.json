@@ -26,7 +26,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "IronIsland_B2F_West_EventScript_Item0",
-      "flag": "0"
+      "flag": "FLAG_ITEM_IRON_ISLAND_B2F_WEST_1"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
@@ -39,7 +39,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "IronIsland_B2F_West_EventScript_Item1",
-      "flag": "0"
+      "flag": "FLAG_ITEM_IRON_ISLAND_B2F_WEST_2"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
@@ -52,7 +52,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "IronIsland_B2F_West_EventScript_Item2",
-      "flag": "0"
+      "flag": "FLAG_ITEM_IRON_ISLAND_B2F_WEST_3"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
@@ -65,7 +65,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "IronIsland_B2F_West_EventScript_Item3",
-      "flag": "0"
+      "flag": "FLAG_ITEM_IRON_ISLAND_B2F_WEST_4"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_HIKER",
@@ -221,7 +221,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "IronIsland_B2F_West_EventScript_Item15",
-      "flag": "0"
+      "flag": "FLAG_ITEM_IRON_ISLAND_B2F_WEST_5"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
@@ -234,7 +234,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "IronIsland_B2F_West_EventScript_Item16",
-      "flag": "0"
+      "flag": "FLAG_ITEM_IRON_ISLAND_B2F_WEST_6"
     }
   ],
   "warp_events": [

@@ -156,7 +156,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "StarkMountain_Room1_EventScript_Item10",
-      "flag": "0"
+      "flag": "FLAG_ITEM_STARK_MOUNTAIN_ROOM1_1"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
@@ -169,7 +169,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "StarkMountain_Room1_EventScript_Item11",
-      "flag": "0"
+      "flag": "FLAG_ITEM_STARK_MOUNTAIN_ROOM1_2"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
@@ -182,7 +182,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "StarkMountain_Room1_EventScript_Item12",
-      "flag": "0"
+      "flag": "FLAG_ITEM_STARK_MOUNTAIN_ROOM1_3"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
@@ -195,7 +195,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "StarkMountain_Room1_EventScript_Item13",
-      "flag": "0"
+      "flag": "FLAG_ITEM_STARK_MOUNTAIN_ROOM1_4"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_MAXIE",
