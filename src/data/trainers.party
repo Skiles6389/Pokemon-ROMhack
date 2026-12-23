@@ -20042,7 +20042,7 @@ Class: Hiker
 Pic: Hiker
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer
 
 Onix
@@ -20061,7 +20061,7 @@ Class: Hiker
 Pic: Hiker
 Gender: Male
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer
 
 Onix
