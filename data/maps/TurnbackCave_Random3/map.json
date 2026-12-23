@@ -2,7 +2,7 @@
   "id": "MAP_TURNBACK_CAVE_RANDOM3",
   "name": "TurnbackCave_Random3",
   "layout": "LAYOUT_TURNBACK_CAVE_RANDOM3",
-  "music": "MUS_PL_OREBURGH_MINE",
+  "music": "MUS_PL_SOLACEON_RUINS",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_TURNBACK_CAVE",
   "requires_flash": false,

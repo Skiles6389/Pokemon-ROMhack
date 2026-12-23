@@ -2,7 +2,7 @@
   "id": "MAP_VEILSTONE_CITY_GALACTIC_WAREHOUSE",
   "name": "VeilstoneCity_GalacticWarehouse",
   "layout": "LAYOUT_VEILSTONE_CITY_GALACTIC_WAREHOUSE",
-  "music": "MUS_PL_ENCOUNTER_GALACTIC",
+  "music": "MUS_PL_GALACTIC_BUILDING",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_GALACTIC_WAREHOUSE",
   "requires_flash": false,

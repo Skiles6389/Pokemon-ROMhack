@@ -80,11 +80,19 @@ u16 GetRegionalSongOverride(u16 songNum)
     case MUS_VS_TRAINER:         return MUS_PL_VS_TRAINER;
     case MUS_VS_RIVAL:           return MUS_PL_VS_BARRY;
     case MUS_VS_GYM_LEADER:      return MUS_PL_VS_GYM_LEADER;
+    case MUS_VS_ELITE_FOUR:      return MUS_PL_VS_ELITE_FOUR;
+    case MUS_VS_CHAMPION:        return MUS_PL_VS_CHAMPION;
+    case MUS_VS_FRONTIER_BRAIN:  return MUS_PL_VS_FRONTIER_BRAIN;
     case MUS_VS_AQUA_MAGMA:      return MUS_PL_VS_GALACTIC;
-    case MUS_VICTORY_AQUA_MAGMA: return MUS_PL_VICTORY_TRAINER;
+    case MUS_VS_REGI:            return MUS_PL_VS_REGI;
+    case MUS_VICTORY_AQUA_MAGMA: return MUS_PL_VICTORY_GALACTIC;
     case MUS_VICTORY_WILD:       return MUS_PL_VICTORY_WILD;
     case MUS_VICTORY_TRAINER:    return MUS_PL_VICTORY_TRAINER;
     case MUS_VICTORY_GYM_LEADER: return MUS_PL_VICTORY_GYM_LEADER;
+    case MUS_VICTORY_LEAGUE:     return MUS_PL_VICTORY_ELITE_FOUR;
+    case MUS_HALL_OF_FAME:       return MUS_PL_HALL_OF_FAME;
+    case MUS_SURF:               return MUS_PL_SURF;
+    case MUS_CYCLING:            return MUS_PL_BICYCLE;
     case MUS_ENCOUNTER_MALE:
     case MUS_ENCOUNTER_INTENSE:
     case MUS_ENCOUNTER_COOL:

@@ -2,7 +2,7 @@
   "id": "MAP_VALLEY_WINDWORKS_INTERIOR",
   "name": "ValleyWindworks_Interior",
   "layout": "LAYOUT_VALLEY_WINDWORKS_INTERIOR",
-  "music": "MUS_PL_OREBURGH_MINE",
+  "music": "MUS_PL_GALACTIC_BUILDING",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_VALLEY_WINDWORKS",
   "requires_flash": false,

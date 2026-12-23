@@ -2,7 +2,7 @@
   "id": "MAP_MANIAC_TUNNEL",
   "name": "ManiacTunnel",
   "layout": "LAYOUT_MANIAC_TUNNEL",
-  "music": "MUS_PL_OREBURGH_GATE",
+  "music": "MUS_PL_ROUTE210",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_214",
   "requires_flash": false,
@@ -46,5 +46,6 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [],
+  "night_music": "MUS_PL_ROUTE210_NIGHT"
 }

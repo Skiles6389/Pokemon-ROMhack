@@ -2,7 +2,7 @@
   "id": "MAP_ROUTE225_GATE_TO_FIGHT_AREA",
   "name": "Route225_Gate_ToFightArea",
   "layout": "LAYOUT_ROUTE110_SEASIDE_CYCLING_ROAD_ENTRANCE",
-  "music": "MUS_PL_ROUTE203",
+  "music": "MUS_PL_ROUTE225",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_225",
   "requires_flash": false,
@@ -74,5 +74,5 @@
   ],
   "coord_events": [],
   "bg_events": [],
-  "night_music": "MUS_PL_ROUTE203_NIGHT"
+  "night_music": "MUS_PL_ROUTE225_NIGHT"
 }

@@ -2,7 +2,7 @@
   "id": "MAP_MT_CORONET_3F",
   "name": "MtCoronet_3F",
   "layout": "LAYOUT_MT_CORONET_3F",
-  "music": "MUS_PL_OREBURGH_GATE",
+  "music": "MUS_PL_MT_CORONET",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_MT_CORONET",
   "requires_flash": false,

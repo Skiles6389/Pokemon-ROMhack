@@ -2,7 +2,7 @@
   "id": "MAP_ROUTE228",
   "name": "Route228",
   "layout": "LAYOUT_ROUTE228",
-  "music": "MUS_PL_ROUTE203",
+  "music": "MUS_PL_ROUTE228",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_228",
   "requires_flash": false,
@@ -411,5 +411,5 @@
       "underfoot": false
     }
   ],
-  "night_music": "MUS_PL_ROUTE203_NIGHT"
+  "night_music": "MUS_PL_ROUTE228_NIGHT"
 }

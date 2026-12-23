@@ -2,7 +2,7 @@
   "id": "MAP_PASTORIA_CITY_GREAT_MARSH_GATE",
   "name": "PastoriaCity_GreatMarshGate",
   "layout": "LAYOUT_PASTORIA_CITY_GREAT_MARSH_GATE",
-  "music": "MUS_PL_JUBILIFE",
+  "music": "MUS_PL_GREAT_MARSH",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_GREAT_MARSH_GATE",
   "requires_flash": false,
@@ -92,6 +92,5 @@
       "script": "PastoriaCity_GreatMarshGate_EventScript_EnterCheck"
     }
   ],
-  "bg_events": [],
-  "night_music": "MUS_PL_JUBILIFE_NIGHT"
+  "bg_events": []
 }

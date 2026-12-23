@@ -2,7 +2,7 @@
   "id": "MAP_VALOR_LAKEFRONT_RESTAURANT",
   "name": "ValorLakefront_Restaurant",
   "layout": "LAYOUT_HOUSE1",
-  "music": "MUS_PL_JUBILIFE",
+  "music": "MUS_PL_VALOR_LAKEFRONT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_VALOR_LAKEFRONT",
   "requires_flash": false,
@@ -47,5 +47,5 @@
   ],
   "coord_events": [],
   "bg_events": [],
-  "night_music": "MUS_PL_JUBILIFE_NIGHT"
+  "night_music": "MUS_PL_VALOR_LAKEFRONT_NIGHT"
 }

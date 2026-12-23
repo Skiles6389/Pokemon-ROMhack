@@ -2,7 +2,7 @@
   "id": "MAP_ROUTE210_CAFE_CABIN",
   "name": "Route210_CafeCabin",
   "layout": "LAYOUT_ROUTE210_CAFE_CABIN",
-  "music": "MUS_PL_SANDGEM",
+  "music": "MUS_PL_ROUTE210",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_210",
   "requires_flash": false,
@@ -73,5 +73,5 @@
   ],
   "coord_events": [],
   "bg_events": [],
-  "night_music": "MUS_PL_SANDGEM_NIGHT"
+  "night_music": "MUS_PL_ROUTE210_NIGHT"
 }

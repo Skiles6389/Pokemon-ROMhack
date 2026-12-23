@@ -2,7 +2,7 @@
   "id": "MAP_VEILSTONE_CITY_GAME_CORNER",
   "name": "VeilstoneCity_GameCorner",
   "layout": "LAYOUT_MAUVILLE_CITY_GAME_CORNER",
-  "music": "MUS_PL_JUBILIFE",
+  "music": "MUS_PL_GAME_CORNER",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_VEILSTONE_CITY",
   "requires_flash": false,
@@ -317,6 +317,5 @@
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "VeilstoneCity_GameCorner_EventScript_OutOfOrder"
     }
-  ],
-  "night_music": "MUS_PL_JUBILIFE_NIGHT"
+  ]
 }

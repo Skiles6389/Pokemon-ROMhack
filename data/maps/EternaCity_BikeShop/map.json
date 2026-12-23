@@ -2,7 +2,7 @@
   "id": "MAP_ETERNA_CITY_BIKE_SHOP",
   "name": "EternaCity_BikeShop",
   "layout": "LAYOUT_MAUVILLE_CITY_BIKE_SHOP",
-  "music": "MUS_PL_JUBILIFE",
+  "music": "MUS_PL_ETERNA",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ETERNA_CITY",
   "requires_flash": false,
@@ -14,7 +14,7 @@
   "show_map_name": false,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": null,
-  "night_music": "MUS_PL_JUBILIFE_NIGHT",
+  "night_music": "MUS_PL_ETERNA_NIGHT",
   "object_events": [
     {
       "local_id": "LOCALID_ETERNA_BIKE_OWNER",

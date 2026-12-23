@@ -2,7 +2,7 @@
   "id": "MAP_IRON_ISLAND_1F_STUB",
   "name": "IronIsland_1F_Stub",
   "layout": "LAYOUT_IRON_ISLAND_1F_STUB",
-  "music": "MUS_PL_OREBURGH_GATE",
+  "music": "MUS_PL_SOLACEON_RUINS",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_IRON_ISLAND",
   "requires_flash": false,

@@ -2,7 +2,7 @@
   "id": "MAP_VICTORY_ROAD_SINNOH_ROOM2",
   "name": "VictoryRoad_Sinnoh_Room2",
   "layout": "LAYOUT_VICTORY_ROAD_SINNOH_ROOM2",
-  "music": "MUS_PL_OREBURGH_MINE",
+  "music": "MUS_PL_VICTORY_ROAD",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_VICTORY_ROAD",
   "requires_flash": false,

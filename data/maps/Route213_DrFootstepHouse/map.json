@@ -2,7 +2,7 @@
   "id": "MAP_ROUTE213_DR_FOOTSTEP_HOUSE",
   "name": "Route213_DrFootstepHouse",
   "layout": "LAYOUT_HOUSE1",
-  "music": "MUS_PL_JUBILIFE",
+  "music": "MUS_PL_VALOR_LAKEFRONT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_213",
   "requires_flash": false,
@@ -47,5 +47,5 @@
   ],
   "coord_events": [],
   "bg_events": [],
-  "night_music": "MUS_PL_JUBILIFE_NIGHT"
+  "night_music": "MUS_PL_VALOR_LAKEFRONT_NIGHT"
 }

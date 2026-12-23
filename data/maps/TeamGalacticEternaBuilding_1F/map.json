@@ -2,7 +2,7 @@
   "id": "MAP_TEAM_GALACTIC_ETERNA_BUILDING_1F",
   "name": "TeamGalacticEternaBuilding_1F",
   "layout": "LAYOUT_TEAM_GALACTIC_ETERNA_BUILDING_1F",
-  "music": "MUS_PL_ENCOUNTER_GALACTIC",
+  "music": "MUS_PL_GALACTIC_BUILDING",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ETERNA_CITY",
   "requires_flash": false,

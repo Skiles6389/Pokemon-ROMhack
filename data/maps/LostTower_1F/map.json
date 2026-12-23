@@ -2,7 +2,7 @@
   "id": "MAP_LOST_TOWER_1F",
   "name": "LostTower_1F",
   "layout": "LAYOUT_LOST_TOWER_1_F",
-  "music": "MUS_PL_OREBURGH_GATE",
+  "music": "MUS_PL_SOLACEON_RUINS",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_LOST_TOWER",
   "requires_flash": false,

@@ -2,7 +2,7 @@
   "id": "MAP_HALL_OF_ORIGIN",
   "name": "HallOfOrigin",
   "layout": "LAYOUT_HALL_OF_ORIGIN",
-  "music": "MUS_PL_OREBURGH_MINE",
+  "music": "MUS_PL_SPEAR_PILLAR",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_HALL_OF_ORIGIN",
   "requires_flash": false,

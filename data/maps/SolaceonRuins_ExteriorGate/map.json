@@ -2,7 +2,7 @@
   "id": "MAP_SOLACEON_RUINS_EXTERIOR_GATE",
   "name": "SolaceonRuins_ExteriorGate",
   "layout": "LAYOUT_ROUTE110_SEASIDE_CYCLING_ROAD_ENTRANCE",
-  "music": "MUS_PL_SANDGEM",
+  "music": "MUS_PL_SOLACEON",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_SOLACEON_RUINS",
   "requires_flash": false,
@@ -61,5 +61,5 @@
   ],
   "coord_events": [],
   "bg_events": [],
-  "night_music": "MUS_PL_SANDGEM_NIGHT"
+  "night_music": "MUS_PL_SOLACEON_NIGHT"
 }

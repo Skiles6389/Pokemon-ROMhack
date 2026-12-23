@@ -2,7 +2,7 @@
   "id": "MAP_SOLACEON_TOWN_POKEMON_DAY_CARE",
   "name": "SolaceonTown_PokemonDayCare",
   "layout": "LAYOUT_ROUTE117_POKEMON_DAY_CARE",
-  "music": "MUS_PL_SANDGEM",
+  "music": "MUS_PL_SOLACEON",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_SOLACEON_TOWN",
   "requires_flash": false,
@@ -48,5 +48,5 @@
   ],
   "coord_events": [],
   "bg_events": [],
-  "night_music": "MUS_PL_SANDGEM_NIGHT"
+  "night_music": "MUS_PL_SOLACEON_NIGHT"
 }

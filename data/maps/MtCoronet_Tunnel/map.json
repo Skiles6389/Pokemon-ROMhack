@@ -2,7 +2,7 @@
   "id": "MAP_MT_CORONET_TUNNEL",
   "name": "MtCoronet_Tunnel",
   "layout": "LAYOUT_MT_CORONET_TUNNEL",
-  "music": "MUS_PL_OREBURGH_GATE",
+  "music": "MUS_PL_MT_CORONET",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_MT_CORONET",
   "requires_flash": false,

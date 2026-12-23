@@ -2,7 +2,7 @@
   "id": "MAP_SOLACEON_TOWN_NORTH_HOUSE",
   "name": "SolaceonTown_NorthHouse",
   "layout": "LAYOUT_HOUSE1",
-  "music": "MUS_PL_SANDGEM",
+  "music": "MUS_PL_SOLACEON",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_SOLACEON_TOWN",
   "requires_flash": false,
@@ -47,5 +47,5 @@
   ],
   "coord_events": [],
   "bg_events": [],
-  "night_music": "MUS_PL_SANDGEM_NIGHT"
+  "night_music": "MUS_PL_SOLACEON_NIGHT"
 }

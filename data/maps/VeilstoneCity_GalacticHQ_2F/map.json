@@ -2,7 +2,7 @@
   "id": "MAP_VEILSTONE_CITY_GALACTIC_HQ_2F",
   "name": "VeilstoneCity_GalacticHQ_2F",
   "layout": "LAYOUT_VEILSTONE_CITY_GALACTIC_HQ_2F",
-  "music": "MUS_PL_ENCOUNTER_GALACTIC",
+  "music": "MUS_PL_GALACTIC_HQ",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_VEILSTONE_CITY",
   "requires_flash": false,

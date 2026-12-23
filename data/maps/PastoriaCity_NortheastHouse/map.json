@@ -2,7 +2,7 @@
   "id": "MAP_PASTORIA_CITY_NORTHEAST_HOUSE",
   "name": "PastoriaCity_NortheastHouse",
   "layout": "LAYOUT_HOUSE1",
-  "music": "MUS_PL_JUBILIFE",
+  "music": "MUS_PL_SOLACEON",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_PASTORIA_CITY",
   "requires_flash": false,
@@ -47,5 +47,5 @@
   ],
   "coord_events": [],
   "bg_events": [],
-  "night_music": "MUS_PL_JUBILIFE_NIGHT"
+  "night_music": "MUS_PL_SOLACEON_NIGHT"
 }
