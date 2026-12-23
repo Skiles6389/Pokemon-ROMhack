@@ -10012,7 +10012,7 @@
       "width": 12,
       "height": 10,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_GenericBuilding",
+      "secondary_tileset": "gTileset_PokemonFanClub",
       "border_filepath": "data/layouts/PokemonMansion_Stub/border.bin",
       "blockdata_filepath": "data/layouts/PokemonMansion_Stub/map.bin",
       "layout_version": "emerald"
@@ -10110,8 +10110,8 @@
       "name": "Celestic_Cave_Stub_Layout",
       "width": 12,
       "height": 10,
-      "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_GenericBuilding",
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/Celestic_Cave_Stub/border.bin",
       "blockdata_filepath": "data/layouts/Celestic_Cave_Stub/map.bin",
       "layout_version": "emerald"

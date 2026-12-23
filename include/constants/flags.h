@@ -1925,7 +1925,7 @@
 #define FLAG_HIDDEN_ITEM_FUEGO_ULTRA_BALL        (DAILY_FLAGS_END + 5)
 #define FLAG_HIDDEN_ITEM_FUEGO_BIG_MUSHROOM      (DAILY_FLAGS_END + 6)
 #define FLAG_ITEM_TURNBACK_REAPER_CLOTH          (DAILY_FLAGS_END + 7)
-#define FLAG_UNUSED_M73_PAD                      (DAILY_FLAGS_END + 8)
+#define FLAG_ITEM_CELESTIC_CAVE_STAR_PIECE       (DAILY_FLAGS_END + 8) // m94: was FLAG_UNUSED_M73_PAD
 #define FLAG_HALL_OF_ORIGIN_ARCEUS_READY         (DAILY_FLAGS_END + 9)
 #define FLAG_DEFEATED_ARCEUS                     (DAILY_FLAGS_END + 10)
 // m76: Wayward Cave item flags.
@@ -2108,7 +2108,9 @@
 #define FLAG_ITEM_STARK_MOUNTAIN_ROOM2_7                           (DAILY_FLAGS_END + 188)
 #define FLAG_ITEM_STARK_MOUNTAIN_ROOM2_8                           (DAILY_FLAGS_END + 189)
 #define FLAG_HIDDEN_ITEM_MTCORONET_OUTSIDE_NORTH_STAR_PIECE_1      (DAILY_FLAGS_END + 190)
-#define FLAGS_COUNT (DAILY_FLAGS_END + 191)
+#define FLAG_ITEM_VERITY_CAVERN_PEARL                              (DAILY_FLAGS_END + 191) // m94
+#define FLAG_ITEM_POKEMON_MANSION_NUGGET                           (DAILY_FLAGS_END + 192) // m94
+#define FLAGS_COUNT (DAILY_FLAGS_END + 193)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags), not in the SaveBlock)
 #define SPECIAL_FLAGS_START                     0x4000
