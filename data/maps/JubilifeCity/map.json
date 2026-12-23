@@ -48,7 +48,7 @@
     },
     {
       "local_id": "LOCALID_JUBILIFE_GRUNT",
-      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_M",
+      "graphics_id": "OBJ_EVENT_GFX_GALACTIC_GRUNT_M",
       "x": 46,
       "y": 3,
       "elevation": 3,
@@ -62,7 +62,7 @@
     },
     {
       "local_id": "LOCALID_JUBILIFE_GRUNT_2",
-      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_F",
+      "graphics_id": "OBJ_EVENT_GFX_GALACTIC_GRUNT_F",
       "x": 46,
       "y": 4,
       "elevation": 3,

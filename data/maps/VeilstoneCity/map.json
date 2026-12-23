@@ -31,7 +31,7 @@
       "local_id": "LOCALID_VEILSTONE_COUNTERPART"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_M",
+      "graphics_id": "OBJ_EVENT_GFX_GALACTIC_GRUNT_M",
       "x": 28,
       "y": 17,
       "elevation": 3,
@@ -45,7 +45,7 @@
       "local_id": "LOCALID_VEILSTONE_GRUNT_1"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_M",
+      "graphics_id": "OBJ_EVENT_GFX_GALACTIC_GRUNT_M",
       "x": 30,
       "y": 17,
       "elevation": 3,
@@ -73,7 +73,7 @@
       "local_id": "LOCALID_VEILSTONE_MAYLENE"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_M",
+      "graphics_id": "OBJ_EVENT_GFX_GALACTIC_GRUNT_M",
       "x": 42,
       "y": 14,
       "elevation": 3,
@@ -86,7 +86,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MAGMA_MEMBER_M",
+      "graphics_id": "OBJ_EVENT_GFX_GALACTIC_GRUNT_M",
       "x": 48,
       "y": 14,
       "elevation": 3,
