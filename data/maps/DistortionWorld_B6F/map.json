@@ -2,7 +2,7 @@
   "id": "MAP_DISTORTION_WORLD_B6F",
   "name": "DistortionWorld_B6F",
   "layout": "LAYOUT_DISTORTION_WORLD_B6F",
-  "music": "MUS_ABNORMAL_WEATHER",
+  "music": "MUS_PL_OREBURGH_MINE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_DISTORTION_WORLD",
   "requires_flash": false,

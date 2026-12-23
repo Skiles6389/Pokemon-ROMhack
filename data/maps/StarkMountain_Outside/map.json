@@ -2,7 +2,7 @@
   "id": "MAP_STARK_MOUNTAIN_OUTSIDE",
   "name": "StarkMountain_Outside",
   "layout": "LAYOUT_STARK_MOUNTAIN_OUTSIDE",
-  "music": "MUS_PL_ROUTE203",
+  "music": "MUS_PL_OREBURGH_MINE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_STARK_MOUNTAIN",
   "requires_flash": false,

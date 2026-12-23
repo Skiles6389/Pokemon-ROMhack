@@ -3,6 +3,7 @@
   "name": "Route222_WestHouse",
   "layout": "LAYOUT_ROUTE222_WEST_HOUSE",
   "music": "MUS_PL_JUBILIFE",
+  "night_music": "MUS_PL_JUBILIFE_NIGHT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_222",
   "requires_flash": false,

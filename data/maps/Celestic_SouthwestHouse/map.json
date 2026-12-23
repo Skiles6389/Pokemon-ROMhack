@@ -3,6 +3,7 @@
   "name": "Celestic_SouthwestHouse",
   "layout": "LAYOUT_CELESTIC_SOUTHWEST_HOUSE",
   "music": "MUS_PL_JUBILIFE",
+  "night_music": "MUS_PL_JUBILIFE_NIGHT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_CELESTIC_TOWN",
   "requires_flash": false,

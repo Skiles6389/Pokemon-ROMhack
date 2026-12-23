@@ -2,7 +2,7 @@
   "id": "MAP_MT_CORONET_NORTH_STUB",
   "name": "MtCoronet_NorthStub",
   "layout": "LAYOUT_MT_CORONET_NORTH_STUB",
-  "music": "MUS_PETALBURG_WOODS",
+  "music": "MUS_PL_OREBURGH_GATE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_MT_CORONET",
   "requires_flash": false,

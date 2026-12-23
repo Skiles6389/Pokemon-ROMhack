@@ -2,7 +2,7 @@
   "id": "MAP_POKEMON_LEAGUE_MART",
   "name": "PokemonLeague_Mart",
   "layout": "LAYOUT_POKEMON_LEAGUE_MART",
-  "music": "MUS_POKE_MART",
+  "music": "MUS_PL_POKE_MART",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_POKEMON_LEAGUE",
   "requires_flash": false,

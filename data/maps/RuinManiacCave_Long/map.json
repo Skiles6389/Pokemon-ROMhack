@@ -3,6 +3,7 @@
   "name": "RuinManiacCave_Long",
   "layout": "LAYOUT_RUIN_MANIAC_CAVE_LONG",
   "music": "MUS_PL_JUBILIFE",
+  "night_music": "MUS_PL_JUBILIFE_NIGHT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_214",
   "requires_flash": false,

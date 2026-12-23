@@ -2,7 +2,7 @@
   "id": "MAP_ACUITY_CAVERN",
   "name": "AcuityCavern",
   "layout": "LAYOUT_ACUITY_CAVERN",
-  "music": "MUS_ABANDONED_SHIP",
+  "music": "MUS_PL_LAKE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_LAKE_ACUITY",
   "requires_flash": false,

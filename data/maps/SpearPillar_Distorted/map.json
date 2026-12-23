@@ -2,7 +2,7 @@
   "id": "MAP_SPEAR_PILLAR_DISTORTED",
   "name": "SpearPillar_Distorted",
   "layout": "LAYOUT_SPEAR_PILLAR_DISTORTED",
-  "music": "MUS_PETALBURG_WOODS",
+  "music": "MUS_PL_OREBURGH_MINE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_SPEAR_PILLAR",
   "requires_flash": false,

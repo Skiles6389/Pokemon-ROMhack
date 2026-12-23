@@ -2,7 +2,7 @@
   "id": "MAP_SUNYSHORE_CITY_GYM_ROOM1",
   "name": "SunyshoreCity_Gym_Room1",
   "layout": "LAYOUT_SUNYSHORE_CITY_GYM_ROOM1",
-  "music": "MUS_GYM",
+  "music": "MUS_PL_GYM",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_SUNYSHORE_CITY",
   "requires_flash": false,

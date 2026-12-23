@@ -3,6 +3,7 @@
   "name": "Route222_Gate_ToSunyshore",
   "layout": "LAYOUT_ROUTE222_GATE_TO_SUNYSHORE",
   "music": "MUS_PL_JUBILIFE",
+  "night_music": "MUS_PL_JUBILIFE_NIGHT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_222",
   "requires_flash": false,

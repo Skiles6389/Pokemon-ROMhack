@@ -2,7 +2,7 @@
   "id": "MAP_STARK_MOUNTAIN_HEATRAN_ROOM",
   "name": "StarkMountain_HeatranRoom",
   "layout": "LAYOUT_STARK_MOUNTAIN_HEATRAN_ROOM",
-  "music": "MUS_VICTORY_ROAD",
+  "music": "MUS_PL_OREBURGH_MINE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_STARK_MOUNTAIN",
   "requires_flash": false,

@@ -3,6 +3,7 @@
   "name": "AmitySquare",
   "layout": "LAYOUT_AMITY_SQUARE",
   "music": "MUS_PL_JUBILIFE",
+  "night_music": "MUS_PL_JUBILIFE_NIGHT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_AMITY_SQUARE",
   "requires_flash": false,

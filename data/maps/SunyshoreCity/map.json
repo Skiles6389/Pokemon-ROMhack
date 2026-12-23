@@ -3,6 +3,7 @@
   "name": "SunyshoreCity",
   "layout": "LAYOUT_SUNYSHORE_CITY",
   "music": "MUS_PL_JUBILIFE",
+  "night_music": "MUS_PL_JUBILIFE_NIGHT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_SUNYSHORE_CITY",
   "requires_flash": false,

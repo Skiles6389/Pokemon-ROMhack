@@ -2,7 +2,7 @@
   "id": "MAP_IRON_ISLAND_B1F_WEST",
   "name": "IronIsland_B1F_West",
   "layout": "LAYOUT_IRON_ISLAND_B1F_WEST",
-  "music": "MUS_PETALBURG_WOODS",
+  "music": "MUS_PL_OREBURGH_GATE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_IRON_ISLAND",
   "requires_flash": false,

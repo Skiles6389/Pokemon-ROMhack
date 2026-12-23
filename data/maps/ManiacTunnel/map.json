@@ -2,7 +2,7 @@
   "id": "MAP_MANIAC_TUNNEL",
   "name": "ManiacTunnel",
   "layout": "LAYOUT_MANIAC_TUNNEL",
-  "music": "MUS_PL_JUBILIFE",
+  "music": "MUS_PL_OREBURGH_GATE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_214",
   "requires_flash": false,

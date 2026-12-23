@@ -2,7 +2,7 @@
   "id": "MAP_SPEAR_PILLAR",
   "name": "SpearPillar",
   "layout": "LAYOUT_SPEAR_PILLAR",
-  "music": "MUS_ABANDONED_SHIP",
+  "music": "MUS_PL_OREBURGH_MINE",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_SPEAR_PILLAR",
   "requires_flash": false,

@@ -2,7 +2,7 @@
   "id": "MAP_SUNYSHORE_CITY_MART",
   "name": "SunyshoreCity_Mart",
   "layout": "LAYOUT_SUNYSHORE_CITY_MART",
-  "music": "MUS_PL_JUBILIFE",
+  "music": "MUS_PL_POKE_MART",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_SUNYSHORE_CITY",
   "requires_flash": false,

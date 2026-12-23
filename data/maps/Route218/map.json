@@ -3,6 +3,7 @@
   "name": "Route218",
   "layout": "LAYOUT_ROUTE218",
   "music": "MUS_PL_ROUTE203",
+  "night_music": "MUS_PL_ROUTE203_NIGHT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_218",
   "requires_flash": false,

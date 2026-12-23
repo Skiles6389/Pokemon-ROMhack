@@ -3,6 +3,7 @@
   "name": "CanalaveCity_House1",
   "layout": "LAYOUT_CANALAVE_CITY_HOUSE1",
   "music": "MUS_PL_JUBILIFE",
+  "night_music": "MUS_PL_JUBILIFE_NIGHT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_CANALAVE_CITY",
   "requires_flash": false,

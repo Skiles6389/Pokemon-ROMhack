@@ -3,6 +3,7 @@
   "name": "Route216_House",
   "layout": "LAYOUT_ROUTE216_HOUSE",
   "music": "MUS_PL_JUBILIFE",
+  "night_music": "MUS_PL_JUBILIFE_NIGHT",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_ROUTE_216",
   "requires_flash": false,
