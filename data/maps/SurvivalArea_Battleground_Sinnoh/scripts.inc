@@ -10,23 +10,52 @@ SurvivalArea_Battleground_Sinnoh_EventScript_Regular::
 	end
 
 SurvivalArea_Battleground_Sinnoh_EventScript_Roark::
-	trainerbattle_single TRAINER_LEADER_ROARK, SurvivalArea_Battleground_Sinnoh_Text_RoarkIntro, SurvivalArea_Battleground_Sinnoh_Text_RoarkDefeat
-	msgbox SurvivalArea_Battleground_Sinnoh_Text_RoarkAfter, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_RoarkAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SurvivalArea_Battleground_Sinnoh_EventScript_Decline
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_RoarkIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_LEADER_ROARK, SurvivalArea_Battleground_Sinnoh_Text_RoarkDefeat
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_RoarkAfter, MSGBOX_DEFAULT
+	release
 	end
 
 SurvivalArea_Battleground_Sinnoh_EventScript_Gardenia::
-	trainerbattle_single TRAINER_LEADER_GARDENIA, SurvivalArea_Battleground_Sinnoh_Text_GardeniaIntro, SurvivalArea_Battleground_Sinnoh_Text_GardeniaDefeat
-	msgbox SurvivalArea_Battleground_Sinnoh_Text_GardeniaAfter, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_GardeniaAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SurvivalArea_Battleground_Sinnoh_EventScript_Decline
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_GardeniaIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_LEADER_GARDENIA, SurvivalArea_Battleground_Sinnoh_Text_GardeniaDefeat
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_GardeniaAfter, MSGBOX_DEFAULT
+	release
 	end
 
 SurvivalArea_Battleground_Sinnoh_EventScript_Maylene::
-	trainerbattle_single TRAINER_LEADER_MAYLENE, SurvivalArea_Battleground_Sinnoh_Text_MayleneIntro, SurvivalArea_Battleground_Sinnoh_Text_MayleneDefeat
-	msgbox SurvivalArea_Battleground_Sinnoh_Text_MayleneAfter, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_MayleneAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SurvivalArea_Battleground_Sinnoh_EventScript_Decline
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_MayleneIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_LEADER_MAYLENE, SurvivalArea_Battleground_Sinnoh_Text_MayleneDefeat
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_MayleneAfter, MSGBOX_DEFAULT
+	release
 	end
 
 SurvivalArea_Battleground_Sinnoh_EventScript_Grant::
-	trainerbattle_single TRAINER_VETERAN_GRANT, SurvivalArea_Battleground_Sinnoh_Text_GrantIntro, SurvivalArea_Battleground_Sinnoh_Text_GrantDefeat
-	msgbox SurvivalArea_Battleground_Sinnoh_Text_GrantAfter, MSGBOX_AUTOCLOSE
+	lock
+	faceplayer
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_GrantAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SurvivalArea_Battleground_Sinnoh_EventScript_Decline
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_GrantIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_VETERAN_GRANT, SurvivalArea_Battleground_Sinnoh_Text_GrantDefeat
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_GrantAfter, MSGBOX_DEFAULT
+	release
+	end
+
+SurvivalArea_Battleground_Sinnoh_EventScript_Decline::
+	msgbox SurvivalArea_Battleground_Sinnoh_Text_Decline, MSGBOX_DEFAULT
+	release
 	end
 
 SurvivalArea_Battleground_Sinnoh_Text_Owner:
@@ -34,6 +63,12 @@ SurvivalArea_Battleground_Sinnoh_Text_Owner:
 
 SurvivalArea_Battleground_Sinnoh_Text_Regular:
 	.string "I come here every day just to watch.\nThe battles are worth the trip\lacross the sea.$"
+
+SurvivalArea_Battleground_Sinnoh_Text_Decline:
+	.string "No rush. Catch your breath and\nlet me know when you want to spar.$"
+
+SurvivalArea_Battleground_Sinnoh_Text_RoarkAsk:
+	.string "ROARK: Fancy a rematch here at\nthe Battleground?$"
 
 SurvivalArea_Battleground_Sinnoh_Text_RoarkIntro:
 	.string "Rocks don't bend, and neither do I.\nShow me what you've got!$"
@@ -44,6 +79,9 @@ SurvivalArea_Battleground_Sinnoh_Text_RoarkDefeat:
 SurvivalArea_Battleground_Sinnoh_Text_RoarkAfter:
 	.string "A loss is just another layer of\nstone to dig through.$"
 
+SurvivalArea_Battleground_Sinnoh_Text_GardeniaAsk:
+	.string "GARDENIA: Care for a sparring\nmatch with my Grass team?$"
+
 SurvivalArea_Battleground_Sinnoh_Text_GardeniaIntro:
 	.string "Grass POKéMON grow stronger with\nevery season. Let's see yours!$"
 
@@ -53,6 +91,9 @@ SurvivalArea_Battleground_Sinnoh_Text_GardeniaDefeat:
 SurvivalArea_Battleground_Sinnoh_Text_GardeniaAfter:
 	.string "Come back for another match\nwhenever you like.$"
 
+SurvivalArea_Battleground_Sinnoh_Text_MayleneAsk:
+	.string "MAYLENE: Would you spar a round\nwith me?$"
+
 SurvivalArea_Battleground_Sinnoh_Text_MayleneIntro:
 	.string "My training never ends.\nLet's test our strength!$"
 
@@ -61,6 +102,9 @@ SurvivalArea_Battleground_Sinnoh_Text_MayleneDefeat:
 
 SurvivalArea_Battleground_Sinnoh_Text_MayleneAfter:
 	.string "I'll train harder before\nour next match.$"
+
+SurvivalArea_Battleground_Sinnoh_Text_GrantAsk:
+	.string "Up for a serious sparring match?$"
 
 SurvivalArea_Battleground_Sinnoh_Text_GrantIntro:
 	.string "I've waited all week for a\nworthy challenger.$"
