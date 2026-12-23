@@ -44708,64 +44708,64 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 15,
+                "max_level": 15,
+                "species": "SPECIES_GASTLY"
               },
               {
-                "min_level": 37,
-                "max_level": 37,
+                "min_level": 15,
+                "max_level": 15,
                 "species": "SPECIES_BRONZOR"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 16,
+                "max_level": 16,
+                "species": "SPECIES_GASTLY"
               },
               {
-                "min_level": 37,
-                "max_level": 37,
+                "min_level": 17,
+                "max_level": 17,
+                "species": "SPECIES_ZUBAT"
+              },
+              {
+                "min_level": 17,
+                "max_level": 17,
+                "species": "SPECIES_GASTLY"
+              },
+              {
+                "min_level": 17,
+                "max_level": 17,
+                "species": "SPECIES_ZUBAT"
+              },
+              {
+                "min_level": 15,
+                "max_level": 15,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
+                "min_level": 16,
+                "max_level": 16,
                 "species": "SPECIES_CHINGLING"
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_BRONZOR"
+                "min_level": 18,
+                "max_level": 18,
+                "species": "SPECIES_DUSKULL"
               },
               {
-                "min_level": 37,
-                "max_level": 37,
-                "species": "SPECIES_GRAVELER"
-              },
-              {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_GOLBAT"
-              },
-              {
-                "min_level": 37,
-                "max_level": 37,
+                "min_level": 18,
+                "max_level": 18,
                 "species": "SPECIES_CHINGLING"
               },
               {
-                "min_level": 39,
-                "max_level": 39,
-                "species": "SPECIES_BRONZOR"
+                "min_level": 18,
+                "max_level": 18,
+                "species": "SPECIES_DUSCLOPS"
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_GRAVELER"
-              },
-              {
-                "min_level": 39,
-                "max_level": 39,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 18,
+                "max_level": 18,
+                "species": "SPECIES_CHIMECHO"
               }
             ]
           }
@@ -44777,64 +44777,64 @@
             "encounter_rate": 10,
             "mons": [
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 25,
+                "max_level": 25,
+                "species": "SPECIES_HAUNTER"
               },
               {
-                "min_level": 37,
-                "max_level": 37,
+                "min_level": 25,
+                "max_level": 25,
                 "species": "SPECIES_BRONZOR"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 26,
+                "max_level": 26,
+                "species": "SPECIES_HAUNTER"
               },
               {
-                "min_level": 37,
-                "max_level": 37,
+                "min_level": 27,
+                "max_level": 27,
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 36,
-                "max_level": 36,
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 25,
+                "max_level": 25,
+                "species": "SPECIES_GOLBAT"
+              },
+              {
+                "min_level": 26,
+                "max_level": 26,
                 "species": "SPECIES_CHINGLING"
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_BRONZOR"
+                "min_level": 28,
+                "max_level": 28,
+                "species": "SPECIES_DUSKULL"
               },
               {
-                "min_level": 37,
-                "max_level": 37,
-                "species": "SPECIES_GRAVELER"
-              },
-              {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_GOLBAT"
-              },
-              {
-                "min_level": 37,
-                "max_level": 37,
+                "min_level": 28,
+                "max_level": 28,
                 "species": "SPECIES_CHINGLING"
               },
               {
-                "min_level": 39,
-                "max_level": 39,
-                "species": "SPECIES_BRONZOR"
+                "min_level": 28,
+                "max_level": 28,
+                "species": "SPECIES_DUSCLOPS"
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_GRAVELER"
-              },
-              {
-                "min_level": 39,
-                "max_level": 39,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 28,
+                "max_level": 28,
+                "species": "SPECIES_CHIMECHO"
               }
             ]
           }
@@ -44846,39 +44846,34 @@
             "encounter_rate": 10,
             "mons": [
               {
+                "min_level": 35,
+                "max_level": 35,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 35,
+                "max_level": 35,
+                "species": "SPECIES_BRONZONG"
+              },
+              {
                 "min_level": 36,
                 "max_level": 36,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 37,
+                "max_level": 37,
                 "species": "SPECIES_GOLBAT"
               },
               {
                 "min_level": 37,
                 "max_level": 37,
-                "species": "SPECIES_BRONZOR"
-              },
-              {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GRAVELER"
+                "species": "SPECIES_HAUNTER"
               },
               {
                 "min_level": 37,
                 "max_level": 37,
                 "species": "SPECIES_GOLBAT"
-              },
-              {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_CHINGLING"
-              },
-              {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_BRONZOR"
-              },
-              {
-                "min_level": 37,
-                "max_level": 37,
-                "species": "SPECIES_GRAVELER"
               },
               {
                 "min_level": 38,
@@ -44886,24 +44881,29 @@
                 "species": "SPECIES_GOLBAT"
               },
               {
+                "min_level": 36,
+                "max_level": 36,
+                "species": "SPECIES_CHIMECHO"
+              },
+              {
                 "min_level": 37,
                 "max_level": 37,
-                "species": "SPECIES_CHINGLING"
+                "species": "SPECIES_DUSCLOPS"
               },
               {
-                "min_level": 39,
-                "max_level": 39,
-                "species": "SPECIES_BRONZOR"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_CHIMECHO"
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_DUSCLOPS"
               },
               {
-                "min_level": 39,
-                "max_level": 39,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_CHIMECHO"
               }
             ]
           }
@@ -44915,39 +44915,34 @@
             "encounter_rate": 10,
             "mons": [
               {
+                "min_level": 35,
+                "max_level": 35,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 35,
+                "max_level": 35,
+                "species": "SPECIES_BRONZONG"
+              },
+              {
                 "min_level": 36,
                 "max_level": 36,
+                "species": "SPECIES_HAUNTER"
+              },
+              {
+                "min_level": 37,
+                "max_level": 37,
                 "species": "SPECIES_GOLBAT"
               },
               {
                 "min_level": 37,
                 "max_level": 37,
-                "species": "SPECIES_BRONZOR"
-              },
-              {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_GRAVELER"
+                "species": "SPECIES_HAUNTER"
               },
               {
                 "min_level": 37,
                 "max_level": 37,
                 "species": "SPECIES_GOLBAT"
-              },
-              {
-                "min_level": 36,
-                "max_level": 36,
-                "species": "SPECIES_CHINGLING"
-              },
-              {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_BRONZOR"
-              },
-              {
-                "min_level": 37,
-                "max_level": 37,
-                "species": "SPECIES_GRAVELER"
               },
               {
                 "min_level": 38,
@@ -44955,24 +44950,29 @@
                 "species": "SPECIES_GOLBAT"
               },
               {
+                "min_level": 36,
+                "max_level": 36,
+                "species": "SPECIES_CHIMECHO"
+              },
+              {
                 "min_level": 37,
                 "max_level": 37,
-                "species": "SPECIES_CHINGLING"
+                "species": "SPECIES_DUSCLOPS"
               },
               {
-                "min_level": 39,
-                "max_level": 39,
-                "species": "SPECIES_BRONZOR"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_CHIMECHO"
               },
               {
-                "min_level": 38,
-                "max_level": 38,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_DUSCLOPS"
               },
               {
-                "min_level": 39,
-                "max_level": 39,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 37,
+                "max_level": 37,
+                "species": "SPECIES_CHIMECHO"
               }
             ]
           }
