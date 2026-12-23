@@ -1,0 +1,122 @@
+
+# Route205_South — Platinum-exact layout (Floaroma west seam, Valley Windworks east seam).
+# Shapes from the Platinum layout; Emerald General terrain + Petalburg secondary so the
+# Floaroma connection band is drawable. The Windworks band (x25-31) is General-only.
+# The Platinum plank bridge becomes a 3-wide dirt causeway between the two water bodies
+# (Emerald's bridge metatiles live in Fortree/Mauville, which would break the Floaroma seam).
+# Legend: T tree . grass , tall grass = path ~ water L ledge F fence f flowers W forest gate S sign
+@compiler platinum
+@name Route205_South
+@layout LAYOUT_ROUTE205_SOUTH
+@width 32
+@height 96
+@style petalburg
+@allow_singles 1
+@primary gTileset_General
+@secondary gTileset_Petalburg
+@connection left MAP_FLOAROMA_TOWN 32
+@connection right MAP_VALLEY_WINDWORKS_EXTERIOR 64
+@stamp A OLDALE_HOUSE MAP_ROUTE205_SOUTH_HOUSE 0
+@warp MAP_ETERNA_FOREST 0
+@warp MAP_ETERNA_FOREST 1
+@order MAP_ROUTE205_SOUTH_HOUSE MAP_ETERNA_FOREST MAP_ETERNA_FOREST
+@sign Route205_South_EventScript_ForestSign
+@sign Route205_South_EventScript_TipsSign
+@sign Route205_South_EventScript_FloaromaSign
+@grid
+TTTTTTTTTTTTTTTTTTTTTTTTRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTTTTRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTTTTRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTTTTRRRRRRRR
+TTTTTTTTTTTTTT##TTTTTTTTRRRRRRRR
+TTTTTTTTTTTTTTWWTTTTTTTTRRRRRRRR
+TTTTTTTTTTTTTT..TTTT....RRRRRRRR
+TTTTTTTTTTTTTT==TTTT....RRRRRRRR
+RRRRRRRRRRRRTT==........RRRRRRRR
+RRRRRRRRRRRRTT==........RRRRRRRR
+RRRRRRRRRRRRRR..........RRRRRRRR
+R.......RRRRRR...S......RRRRRRRR
+R.......RRRRRR..........RRRRRRRR
+RR..FF..RRRRRR.......FF.RRRRRRRR
+RR..FF...RRRRR.......FF.RRRRRRRR
+RR.......RRRRR...FF..RRRRRRRRRRR
+R..RRRLLLRRRRR...FF..RRRRRRRRRRR
+RRRRRR...RRRRR.......RRRRRRRRRRR
+RRRRRRLLLRRRRR.......RARRRRRRRRR
+RRRRRR....RRRR...........RRRRRRR
+RRRRRR......................RRRR
+RRRRRR......................RRRR
+RRRRRRRRRRR.................RRRR
+RRRRRRRRRRR.....RRRRRRRR...RRRRR
+RRRRRRRRRRR.....RRRRR........RRR
+RRRRRRRRRRR.........R........RRR
+RRRRRRRRRRR........,R........RRR
+RRRRRRRRRRR.......,,RRRR...RRRRR
+~~~~RRRRRRRRRRRR,,,,RR..===.RRRR
+~~~~RRRRRRRRRRRR,,,,RR..===.RRRR
+TT~~RRRRRRRRRRRR,,,,RR..===.RRRR
+TT~~RRRRRRRRRRRR,,,,RR##....RRRR
+TT~~RRRRRRRRRRRR,,,,#RTT....RRRR
+TT~~RRRRRRRRRR,,,,.##RTT....RRRR
+TT~~~~RRRRRRRR,,...#RRTT....RRRR
+TT~~~~RRRRRRRR,....#RTT.....RRRR
+TTTT~~RRRRRRRR...###RTT.....RRRR
+TTTT~~RRRRRRRR...#RRRTT.....RRRR
+TTTT~~RRRRRRRR...RR..TTLLLLLRRRR
+TTTT~~RRRRRRRR...RR.........RRRR
+TTTT~~~~~~~............====.RRRR
+TTTT~~~~~~~............====.RRRR
+TTTT~~~~~~~............====.RRRR
+TTTT~~~~~~~............==...RRRR
+TTTT~~~~~~~............==..fRRRR
+TTTT~~RRRRR###...###...==..fRRRR
+TT~~~~RRRR####...###...==..RRRRR
+TT~~~~RRRRRRRR...S##...==..RRRRR
+TT~~~RRRRRRRRR....##.......RRRRR
+TT~~~RRRRRRRRR....#####..,,RRRRR
+TT~~RRRRRRRRRR....#...#..,,RRRRR
+TT~~RRRRRRRRRR....#...#LL,,RRRRR
+TT~~RRRRRRRRRR....#...#..,,RRRRR
+TT~~RRRRRRRRRR....##..#..,,RRRRR
+TT~~RRRRRRRRRR....##.......RRRRR
+TT~~~RRRRRRRRR...###.......RRRRR
+TT~~~RRRRRRRRR.....#.......RRRRR
+TT~~~RRRRRRRRR.....#.......RRRRR
+TT~~~~RRRRRRRR.............RRRRR
+TT~~~~RRRRRRRR............fRRRRR
+TTTT~~RRRRRRRR............fRRRRR
+TTTT~~RRRRRRRR.....####....fRRRR
+TTTT~~RRRRRRRR........#.===.RRRR
+TTTT~~RRRRRRRR........#.===.RRRR
+TTTT~~RRRRRRRR........RLLLLLRRRR
+TTTT~~RRRRRRRR...RRRRRR.===.RRRR
+TT~~~~RRRRRRRR,,,,,,,,,.===.RRRR
+TT~~~~RRRRRRRR,,,,,,,,,.===.RRRR
+TT~~~~RRRRRRRR,,,,,,,,,.===.RRRR
+TT~~~~RRRRRRRR,,,,,,,,,.===.RRRR
+TT~~~~RRRRRRRR,,,,,,,,,.===.RRRR
+TT~~~~RRRRRRRR,,,,,,,,,.===.RRRR
+TT~~~~RRRRRRRR,,,,,,,,,.===.RRRR
+TT~~~~RRRRRRRR,,,,,,,,,.===.RRRR
+TT~~~~RRRRRRRR,,,,,,,,,.===.RRRR
+TT~~~~RRRRRRRR,,,,,,##..===.RRRR
+TT~~~~~~~~~~~~,,,,..##..===.RRRR
+TT~~~~~~~~~~~~..........===.RRRR
+TT~~~~~~~~~~~~~~~~~~~~~~===~~~~~
+TTFFFFFFFF~~~~~~~~~~~~~~===~~~~~
+TTF......F~~~~~~~~~~~~~~===~~~~~
+TTF......FFFF~~~~~~~~~~~===~~~~~
+FFF......F..FFFFFFFFFFFF===...TT
+.......................S===...TT
+.=============================..
+.=============================..
+.=============================..
+FFF.............................
+TTF.............TTTTTTTTTTRRRRRR
+TTF......FFFFFFFTTTTTTTTTTRRRRRR
+TTF......FTTTTTTTTTTTTTTRRRRRRRR
+TTFFFFFFFFTTTTTTTTTTTTTTRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTRRRRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTRRRRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTRRRRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTRRRRRRRRRRRR

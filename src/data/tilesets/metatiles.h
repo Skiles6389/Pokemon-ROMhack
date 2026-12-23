@@ -12,6 +12,11 @@ const u16 gMetatileAttributes_General[] = INCBIN_U16("data/tilesets/primary/gene
 const u16 gMetatiles_Petalburg[] = INCBIN_U16("data/tilesets/secondary/petalburg/metatiles.bin");
 const u16 gMetatileAttributes_Petalburg[] = INCBIN_U16("data/tilesets/secondary/petalburg/metatile_attributes.bin");
 
+const u16 gMetatiles_SinnohCliffs[] = INCBIN_U16("data/tilesets/secondary/sinnoh_cliffs/metatiles.bin");
+const u16 gMetatileAttributes_SinnohCliffs[] = INCBIN_U16("data/tilesets/secondary/sinnoh_cliffs/metatile_attributes.bin");
+const u16 gMetatiles_SinnohBattleTerrain[] = INCBIN_U16("data/tilesets/secondary/sinnoh_battle_terrain/metatiles.bin");
+const u16 gMetatileAttributes_SinnohBattleTerrain[] = INCBIN_U16("data/tilesets/secondary/sinnoh_battle_terrain/metatile_attributes.bin");
+
 const u16 gMetatiles_Rustboro[] = INCBIN_U16("data/tilesets/secondary/rustboro/metatiles.bin");
 const u16 gMetatileAttributes_Rustboro[] = INCBIN_U16("data/tilesets/secondary/rustboro/metatile_attributes.bin");
 
@@ -35,6 +40,8 @@ const u16 gMetatileAttributes_Fortree[] = INCBIN_U16("data/tilesets/secondary/fo
 
 const u16 gMetatiles_Lilycove[] = INCBIN_U16("data/tilesets/secondary/lilycove/metatiles.bin");
 const u16 gMetatileAttributes_Lilycove[] = INCBIN_U16("data/tilesets/secondary/lilycove/metatile_attributes.bin");
+const u16 gMetatiles_Sunyshore[] = INCBIN_U16("data/tilesets/secondary/sunyshore/metatiles.bin");
+const u16 gMetatileAttributes_Sunyshore[] = INCBIN_U16("data/tilesets/secondary/sunyshore/metatile_attributes.bin");
 
 const u16 gMetatiles_Mossdeep[] = INCBIN_U16("data/tilesets/secondary/mossdeep/metatiles.bin");
 const u16 gMetatileAttributes_Mossdeep[] = INCBIN_U16("data/tilesets/secondary/mossdeep/metatile_attributes.bin");
@@ -44,6 +51,10 @@ const u16 gMetatileAttributes_EverGrande[] = INCBIN_U16("data/tilesets/secondary
 
 const u16 gMetatiles_Pacifidlog[] = INCBIN_U16("data/tilesets/secondary/pacifidlog/metatiles.bin");
 const u16 gMetatileAttributes_Pacifidlog[] = INCBIN_U16("data/tilesets/secondary/pacifidlog/metatile_attributes.bin");
+const u16 gMetatiles_SpearPillar[] = INCBIN_U16("data/tilesets/secondary/spear_pillar/metatiles.bin");
+const u16 gMetatileAttributes_SpearPillar[] = INCBIN_U16("data/tilesets/secondary/spear_pillar/metatile_attributes.bin");
+const u16 gMetatiles_SpearPillarRuins[] = INCBIN_U16("data/tilesets/secondary/spear_pillar_ruins/metatiles.bin");
+const u16 gMetatileAttributes_SpearPillarRuins[] = INCBIN_U16("data/tilesets/secondary/spear_pillar_ruins/metatile_attributes.bin");
 
 const u16 gMetatiles_Sootopolis[] = INCBIN_U16("data/tilesets/secondary/sootopolis/metatiles.bin");
 const u16 gMetatileAttributes_Sootopolis[] = INCBIN_U16("data/tilesets/secondary/sootopolis/metatile_attributes.bin");
@@ -65,6 +76,8 @@ const u16 gMetatileAttributes_PokemonCenter[] = INCBIN_U16("data/tilesets/second
 
 const u16 gMetatiles_Cave[] = INCBIN_U16("data/tilesets/secondary/cave/metatiles.bin");
 const u16 gMetatileAttributes_Cave[] = INCBIN_U16("data/tilesets/secondary/cave/metatile_attributes.bin");
+const u16 gMetatiles_DistortionWorld[] = INCBIN_U16("data/tilesets/secondary/distortion_world/metatiles.bin");
+const u16 gMetatileAttributes_DistortionWorld[] = INCBIN_U16("data/tilesets/secondary/distortion_world/metatile_attributes.bin");
 
 const u16 gMetatiles_PokemonSchool[] = INCBIN_U16("data/tilesets/secondary/pokemon_school/metatiles.bin");
 const u16 gMetatileAttributes_PokemonSchool[] = INCBIN_U16("data/tilesets/secondary/pokemon_school/metatile_attributes.bin");

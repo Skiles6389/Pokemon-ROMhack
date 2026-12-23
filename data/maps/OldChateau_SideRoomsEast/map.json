@@ -1,0 +1,38 @@
+{
+  "id": "MAP_OLD_CHATEAU_SIDE_ROOMS_EAST",
+  "name": "OldChateau_SideRoomsEast",
+  "layout": "LAYOUT_OLD_CHATEAU_SIDE_ROOMS_EAST",
+  "music": "MUS_PL_OLD_CHATEAU",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_OLD_CHATEAU",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 1,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_OLD_CHATEAU_STUB",
+      "dest_warp_id": "3"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 7,
+      "y": 8,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_EAST",
+      "script": "OldChateau_SideRoomsEast_EventScript_Notebook"
+    }
+  ]
+}

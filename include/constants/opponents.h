@@ -44,17 +44,25 @@
 #define TRAINER_ROSE_1                       37
 #define TRAINER_FELIX                        38
 #define TRAINER_VIOLET                       39
-#define TRAINER_ROSE_2                       40
-#define TRAINER_ROSE_3                       41
-#define TRAINER_ROSE_4                       42
-#define TRAINER_ROSE_5                       43
+#define TRAINER_LEADER_GARDENIA                       40 // Sinnoh M15: was TRAINER_ROSE_2
+#define TRAINER_ROSE_2 TRAINER_LEADER_GARDENIA
+#define TRAINER_COMMANDER_JUPITER                       41 // Sinnoh M15: was TRAINER_ROSE_3
+#define TRAINER_ROSE_3 TRAINER_COMMANDER_JUPITER
+#define TRAINER_BUG_CATCHER_JACK                       42 // Sinnoh M15: was TRAINER_ROSE_4
+#define TRAINER_ROSE_4 TRAINER_BUG_CATCHER_JACK
+#define TRAINER_BUG_CATCHER_PHILLIP                       43 // Sinnoh M15: was TRAINER_ROSE_5
+#define TRAINER_ROSE_5 TRAINER_BUG_CATCHER_PHILLIP
 #define TRAINER_DUSTY_1                      44
 #define TRAINER_CHIP                         45
 #define TRAINER_FOSTER                       46
-#define TRAINER_DUSTY_2                      47
-#define TRAINER_DUSTY_3                      48
-#define TRAINER_DUSTY_4                      49
-#define TRAINER_DUSTY_5                      50
+#define TRAINER_BUG_CATCHER_DONALD                      47 // Sinnoh M15: was TRAINER_DUSTY_2
+#define TRAINER_DUSTY_2 TRAINER_BUG_CATCHER_DONALD
+#define TRAINER_PSYCHIC_KODY                      48 // Sinnoh M15: was TRAINER_DUSTY_3
+#define TRAINER_DUSTY_3 TRAINER_PSYCHIC_KODY
+#define TRAINER_PSYCHIC_LINDSEY                      49 // Sinnoh M15: was TRAINER_DUSTY_4
+#define TRAINER_DUSTY_4 TRAINER_PSYCHIC_LINDSEY
+#define TRAINER_PSYCHIC_ELIJAH                      50 // Sinnoh M15: was TRAINER_DUSTY_5
+#define TRAINER_DUSTY_5 TRAINER_PSYCHIC_ELIJAH
 #define TRAINER_GABBY_AND_TY_1               51
 #define TRAINER_GABBY_AND_TY_2               52
 #define TRAINER_GABBY_AND_TY_3               53
@@ -64,17 +72,25 @@
 #define TRAINER_LOLA_1                       57
 #define TRAINER_AUSTINA                      58
 #define TRAINER_GWEN                         59
-#define TRAINER_LOLA_2                       60
-#define TRAINER_LOLA_3                       61
-#define TRAINER_LOLA_4                       62
-#define TRAINER_LOLA_5                       63
+#define TRAINER_PSYCHIC_RACHAEL                       60 // Sinnoh M15: was TRAINER_LOLA_2
+#define TRAINER_LOLA_2 TRAINER_PSYCHIC_RACHAEL
+#define TRAINER_LASS_BRIANA                       61 // Sinnoh M15: was TRAINER_LOLA_3
+#define TRAINER_LOLA_3 TRAINER_LASS_BRIANA
+#define TRAINER_LASS_CAROLINE                       62 // Sinnoh M15: was TRAINER_LOLA_4
+#define TRAINER_LOLA_4 TRAINER_LASS_CAROLINE
+#define TRAINER_AROMA_LADY_JENNA                       63 // Sinnoh M15: was TRAINER_LOLA_5
+#define TRAINER_LOLA_5 TRAINER_AROMA_LADY_JENNA
 #define TRAINER_RICKY_1                      64
 #define TRAINER_SIMON                        65
 #define TRAINER_CHARLIE                      66
-#define TRAINER_RICKY_2                      67
-#define TRAINER_RICKY_3                      68
-#define TRAINER_RICKY_4                      69
-#define TRAINER_RICKY_5                      70
+#define TRAINER_AROMA_LADY_ANGELA                      67 // Sinnoh M15: was TRAINER_RICKY_2
+#define TRAINER_RICKY_2 TRAINER_AROMA_LADY_ANGELA
+#define TRAINER_FISHER_ANDREW_R205N                      68 // Sinnoh M15: was TRAINER_RICKY_3
+#define TRAINER_RICKY_3 TRAINER_FISHER_ANDREW_R205N
+#define TRAINER_FISHERMAN_JOSEPH                      69 // Sinnoh M15: was TRAINER_RICKY_4
+#define TRAINER_RICKY_4 TRAINER_FISHERMAN_JOSEPH
+#define TRAINER_FISHERMAN_ZACHARY                      70 // Sinnoh M15: was TRAINER_RICKY_5
+#define TRAINER_RICKY_5 TRAINER_FISHERMAN_ZACHARY
 #define TRAINER_RANDALL                      71
 #define TRAINER_PARKER                       72
 #define TRAINER_GEORGE                       73
@@ -88,10 +104,14 @@
 #define TRAINER_SAMUEL                       81
 #define TRAINER_VITO                         82
 #define TRAINER_OWEN                         83
-#define TRAINER_WILTON_2                     84
-#define TRAINER_WILTON_3                     85
-#define TRAINER_WILTON_4                     86
-#define TRAINER_WILTON_5                     87
+#define TRAINER_SCIENTIST_TRAVON                     84 // Sinnoh M15: was TRAINER_WILTON_2
+#define TRAINER_WILTON_2 TRAINER_SCIENTIST_TRAVON
+#define TRAINER_GALACTIC_GRUNT_ETERNA_1F_1                     85 // Sinnoh M15: was TRAINER_WILTON_3
+#define TRAINER_WILTON_3 TRAINER_GALACTIC_GRUNT_ETERNA_1F_1
+#define TRAINER_GALACTIC_GRUNT_ETERNA_1F_2                     86 // Sinnoh M15: was TRAINER_WILTON_4
+#define TRAINER_WILTON_4 TRAINER_GALACTIC_GRUNT_ETERNA_1F_2
+#define TRAINER_GALACTIC_GRUNT_ETERNA_2F_1                     87 // Sinnoh M15: was TRAINER_WILTON_5
+#define TRAINER_WILTON_5 TRAINER_GALACTIC_GRUNT_ETERNA_2F_1
 #define TRAINER_WARREN                       88
 #define TRAINER_MARY                         89
 #define TRAINER_ALEXIA                       90
@@ -105,29 +125,38 @@
 #define TRAINER_MICHELLE                     98
 #define TRAINER_CAROLINE                     99
 #define TRAINER_JULIE                       100
-#define TRAINER_BROOKE_2                    101
-#define TRAINER_BROOKE_3                    102
-#define TRAINER_BROOKE_4                    103
-#define TRAINER_BROOKE_5                    104
+#define TRAINER_GALACTIC_GRUNT_ETERNA_2F_2                    101 // Sinnoh M15: was TRAINER_BROOKE_2
+#define TRAINER_BROOKE_2 TRAINER_GALACTIC_GRUNT_ETERNA_2F_2
+#define TRAINER_GALACTIC_GRUNT_ETERNA_3F                    102 // Sinnoh M15: was TRAINER_BROOKE_3
+#define TRAINER_BROOKE_3 TRAINER_GALACTIC_GRUNT_ETERNA_3F
+#define TRAINER_CYCLIST_AXEL_R206                    103 // Sinnoh M16: was TRAINER_BROOKE_4
+#define TRAINER_BROOKE_4 TRAINER_CYCLIST_AXEL_R206
+#define TRAINER_CYCLIST_MEGAN_R206                    104 // Sinnoh M16: was TRAINER_BROOKE_5
+#define TRAINER_BROOKE_5 TRAINER_CYCLIST_MEGAN_R206
 #define TRAINER_PATRICIA                    105
 #define TRAINER_KINDRA                      106
 #define TRAINER_TAMMY                       107
 #define TRAINER_VALERIE_1                   108
 #define TRAINER_TASHA                       109
-#define TRAINER_VALERIE_2                   110
-#define TRAINER_VALERIE_3                   111
-#define TRAINER_VALERIE_4                   112
-#define TRAINER_VALERIE_5                   113
+#define TRAINER_CYCLIST_JAMES_R206                    110 // Sinnoh M16: was TRAINER_VALERIE_2
+#define TRAINER_VALERIE_2 TRAINER_CYCLIST_JAMES_R206
+#define TRAINER_CYCLIST_NICOLE_R206                    111 // Sinnoh M16: was TRAINER_VALERIE_3
+#define TRAINER_VALERIE_3 TRAINER_CYCLIST_NICOLE_R206
+#define TRAINER_CYCLIST_JOHN_R206                    112 // Sinnoh M16: was TRAINER_VALERIE_4
+#define TRAINER_VALERIE_4 TRAINER_CYCLIST_JOHN_R206
+#define TRAINER_CYCLIST_KAYLA_R206                    113 // Sinnoh M16: was TRAINER_VALERIE_5
+#define TRAINER_VALERIE_5 TRAINER_CYCLIST_KAYLA_R206
 #define TRAINER_CINDY_1                     114
 #define TRAINER_DAPHNE                      115
 #define TRAINER_GRUNT_SPACE_CENTER_2        116
-#define TRAINER_CINDY_2                     117
+#define TRAINER_BARRY_2_CHIMCHAR            117 // Sinnoh: reuses unused Hoenn slot TRAINER_CINDY_2
 #define TRAINER_BRIANNA                     118
 #define TRAINER_NAOMI                       119
-#define TRAINER_CINDY_3                     120
-#define TRAINER_CINDY_4                     121
-#define TRAINER_CINDY_5                     122
-#define TRAINER_CINDY_6                     123
+#define TRAINER_LASS_SARAH                  120 // Sinnoh: reuses unused Hoenn slot TRAINER_CINDY_3
+#define TRAINER_LASS_SAMANTHA               121 // Sinnoh: reuses unused Hoenn slot TRAINER_CINDY_4
+#define TRAINER_YOUNGSTER_TYLER_R204         122 // Sinnoh: reuses unused Hoenn slot TRAINER_CINDY_5
+#define TRAINER_CYCLIST_RYAN_R206                    123 // Sinnoh M16: was TRAINER_CINDY_6
+#define TRAINER_CINDY_6 TRAINER_CYCLIST_RYAN_R206
 #define TRAINER_MELISSA                     124
 #define TRAINER_SHEILA                      125
 #define TRAINER_SHIRLEY                     126
@@ -136,25 +165,33 @@
 #define TRAINER_BRIDGET                     129
 #define TRAINER_OLIVIA                      130
 #define TRAINER_TIFFANY                     131
-#define TRAINER_JESSICA_2                   132
-#define TRAINER_JESSICA_3                   133
-#define TRAINER_JESSICA_4                   134
-#define TRAINER_JESSICA_5                   135
+#define TRAINER_PICNICKER_SIENA             132 // Sinnoh: reuses unused Hoenn slot TRAINER_JESSICA_2
+#define TRAINER_HIKER_NICHOLAS              133 // Sinnoh: reuses unused Hoenn slot TRAINER_JESSICA_3
+#define TRAINER_BATTLE_GIRL_KELSEY          134 // Sinnoh: reuses unused Hoenn slot TRAINER_JESSICA_4
+#define TRAINER_PICNICKER_KARINA            135 // Sinnoh: reuses unused Hoenn slot TRAINER_JESSICA_5
 #define TRAINER_WINSTON_1                   136
 #define TRAINER_MOLLIE                      137
 #define TRAINER_GARRET                      138
-#define TRAINER_WINSTON_2                   139
-#define TRAINER_WINSTON_3                   140
-#define TRAINER_WINSTON_4                   141
-#define TRAINER_WINSTON_5                   142
+#define TRAINER_CYCLIST_RACHEL_R206                    139 // Sinnoh M16: was TRAINER_WINSTON_2
+#define TRAINER_WINSTON_2 TRAINER_CYCLIST_RACHEL_R206
+#define TRAINER_HIKER_THEODORE_R206                    140 // Sinnoh M16: was TRAINER_WINSTON_3
+#define TRAINER_WINSTON_3 TRAINER_HIKER_THEODORE_R206
+#define TRAINER_CAMPER_ANTHONY_R207                    141 // Sinnoh M16: was TRAINER_WINSTON_4
+#define TRAINER_WINSTON_4 TRAINER_CAMPER_ANTHONY_R207
+#define TRAINER_PICNICKER_LAUREN_R207                    142 // Sinnoh M16: was TRAINER_WINSTON_5
+#define TRAINER_WINSTON_5 TRAINER_PICNICKER_LAUREN_R207
 #define TRAINER_STEVE_1                     143
 #define TRAINER_THALIA_1                    144
 #define TRAINER_MARK                        145
 #define TRAINER_GRUNT_MT_CHIMNEY_1          146
-#define TRAINER_STEVE_2                     147
-#define TRAINER_STEVE_3                     148
-#define TRAINER_STEVE_4                     149
-#define TRAINER_STEVE_5                     150
+#define TRAINER_YOUNGSTER_AUSTIN_R207                    147 // Sinnoh M16: was TRAINER_STEVE_2
+#define TRAINER_STEVE_2 TRAINER_YOUNGSTER_AUSTIN_R207
+#define TRAINER_HIKER_JUSTIN_R207                    148 // Sinnoh M16: was TRAINER_STEVE_3
+#define TRAINER_STEVE_3 TRAINER_HIKER_JUSTIN_R207
+#define TRAINER_HIKER_KEVIN_R207                    149 // Sinnoh M16: was TRAINER_STEVE_4
+#define TRAINER_STEVE_4 TRAINER_HIKER_KEVIN_R207
+#define TRAINER_BATTLE_GIRL_HELEN_R207                    150 // Sinnoh M16: was TRAINER_STEVE_5
+#define TRAINER_STEVE_5 TRAINER_BATTLE_GIRL_HELEN_R207
 #define TRAINER_LUIS                        151
 #define TRAINER_DOMINIK                     152
 #define TRAINER_DOUGLAS                     153
@@ -177,21 +214,29 @@
 #define TRAINER_FRANKLIN                    170
 #define TRAINER_KEVIN                       171
 #define TRAINER_JACK                        172
-#define TRAINER_DUDLEY                      173
+#define TRAINER_WORKER_COLIN                173 // Sinnoh: reuses unused Hoenn slot DUDLEY
 #define TRAINER_CHAD                        174
-#define TRAINER_TONY_2                      175
-#define TRAINER_TONY_3                      176
-#define TRAINER_TONY_4                      177
-#define TRAINER_TONY_5                      178
+#define TRAINER_HIKER_ROBERT_R208                    175 // Sinnoh M16: was TRAINER_TONY_2
+#define TRAINER_TONY_2 TRAINER_HIKER_ROBERT_R208
+#define TRAINER_HIKER_JONATHAN_R208                    176 // Sinnoh M16: was TRAINER_TONY_3
+#define TRAINER_TONY_3 TRAINER_HIKER_JONATHAN_R208
+#define TRAINER_BLACK_BELT_KYLE_R208                    177 // Sinnoh M16: was TRAINER_TONY_4
+#define TRAINER_TONY_4 TRAINER_BLACK_BELT_KYLE_R208
+#define TRAINER_FISHERMAN_CODY_R208                    178 // Sinnoh M16: was TRAINER_TONY_5
+#define TRAINER_TONY_5 TRAINER_FISHERMAN_CODY_R208
 #define TRAINER_TAKAO                       179
 #define TRAINER_HITOSHI                     180
 #define TRAINER_KIYO                        181
 #define TRAINER_KOICHI                      182
 #define TRAINER_NOB_1                       183
-#define TRAINER_NOB_2                       184
-#define TRAINER_NOB_3                       185
-#define TRAINER_NOB_4                       186
-#define TRAINER_NOB_5                       187
+#define TRAINER_AROMA_LADY_HANNAH_R208                    184 // Sinnoh M16: was TRAINER_NOB_2
+#define TRAINER_NOB_2 TRAINER_AROMA_LADY_HANNAH_R208
+#define TRAINER_ARTIST_WILLIAM_R208                    185 // Sinnoh M16: was TRAINER_NOB_3
+#define TRAINER_NOB_3 TRAINER_ARTIST_WILLIAM_R208
+#define TRAINER_LEADER_FANTINA                       186 // Sinnoh M17: was TRAINER_NOB_4
+#define TRAINER_NOB_4 TRAINER_LEADER_FANTINA
+#define TRAINER_LASS_MOLLY_HEARTHOME                       187 // Sinnoh M17: was TRAINER_NOB_5
+#define TRAINER_NOB_5 TRAINER_LASS_MOLLY_HEARTHOME
 #define TRAINER_YUJI                        188
 #define TRAINER_DAISUKE                     189
 #define TRAINER_ATSUSHI                     190
@@ -201,20 +246,28 @@
 #define TRAINER_SHAWN                       194
 #define TRAINER_FERNANDO_1                  195
 #define TRAINER_DALTON_1                    196
-#define TRAINER_DALTON_2                    197
-#define TRAINER_DALTON_3                    198
-#define TRAINER_DALTON_4                    199
-#define TRAINER_DALTON_5                    200
+#define TRAINER_JOGGER_RICHARD_R209                    197 // Sinnoh M18: was TRAINER_DALTON_2
+#define TRAINER_DALTON_2 TRAINER_JOGGER_RICHARD_R209
+#define TRAINER_TWINS_EMMA_LIL_R209                    198 // Sinnoh M18: was TRAINER_DALTON_3
+#define TRAINER_DALTON_3 TRAINER_TWINS_EMMA_LIL_R209
+#define TRAINER_YOUNG_COUPLE_R209                    199 // Sinnoh M18: was TRAINER_DALTON_4
+#define TRAINER_DALTON_4 TRAINER_YOUNG_COUPLE_R209
+#define TRAINER_TWINS_TERI_TIA_R210                    200 // Sinnoh M18: was TRAINER_DALTON_5
+#define TRAINER_DALTON_5 TRAINER_TWINS_TERI_TIA_R210
 #define TRAINER_COLE                        201
 #define TRAINER_JEFF                        202
 #define TRAINER_AXLE                        203
 #define TRAINER_JACE                        204
 #define TRAINER_KEEGAN                      205
 #define TRAINER_BERNIE_1                    206
-#define TRAINER_BERNIE_2                    207
-#define TRAINER_BERNIE_3                    208
-#define TRAINER_BERNIE_4                    209
-#define TRAINER_BERNIE_5                    210
+#define TRAINER_BREEDER_KAHLIL_R210                    207 // Sinnoh M18: was TRAINER_BERNIE_2
+#define TRAINER_BERNIE_2 TRAINER_BREEDER_KAHLIL_R210
+#define TRAINER_BREEDER_AMBER_R210                    208 // Sinnoh M18: was TRAINER_BERNIE_3
+#define TRAINER_BERNIE_3 TRAINER_BREEDER_AMBER_R210
+#define TRAINER_BELLE_AND_PA_R210                    209 // Sinnoh M18: was TRAINER_BERNIE_4
+#define TRAINER_BERNIE_4 TRAINER_BELLE_AND_PA_R210
+#define TRAINER_RANCHER_MARCO_R210                    210 // Sinnoh M18: was TRAINER_BERNIE_5
+#define TRAINER_BERNIE_5 TRAINER_RANCHER_MARCO_R210
 #define TRAINER_DREW                        211
 #define TRAINER_BEAU                        212
 #define TRAINER_LARRY                       213
@@ -223,30 +276,48 @@
 #define TRAINER_ETHAN_1                     216
 #define TRAINER_AUTUMN                      217
 #define TRAINER_TRAVIS                      218
-#define TRAINER_ETHAN_2                     219
-#define TRAINER_ETHAN_3                     220
-#define TRAINER_ETHAN_4                     221
-#define TRAINER_ETHAN_5                     222
-#define TRAINER_BRENT                       223
-#define TRAINER_DONALD                      224
-#define TRAINER_TAYLOR                      225
+#define TRAINER_SCHOOL_KID_KARINA_HEARTHOME                     219 // Sinnoh M17: was TRAINER_ETHAN_2
+#define TRAINER_ETHAN_2 TRAINER_SCHOOL_KID_KARINA_HEARTHOME
+#define TRAINER_ACE_TRAINER_BRYCE_HEARTHOME                     220 // Sinnoh M17: was TRAINER_ETHAN_3
+#define TRAINER_ETHAN_3 TRAINER_ACE_TRAINER_BRYCE_HEARTHOME
+#define TRAINER_BARRY_3_CHIMCHAR                     221 // Sinnoh M17: was TRAINER_ETHAN_4
+#define TRAINER_ETHAN_4 TRAINER_BARRY_3_CHIMCHAR
+#define TRAINER_BARRY_3_PIPLUP                     222 // Sinnoh M17: was TRAINER_ETHAN_5
+#define TRAINER_ETHAN_5 TRAINER_BARRY_3_PIPLUP
+#define TRAINER_PSYCHIC_VALERIUS_LT                       223 // Sinnoh M18: was TRAINER_BRENT
+#define TRAINER_BRENT TRAINER_PSYCHIC_VALERIUS_LT
+#define TRAINER_CHANNELER_MOLLY_LT                      224 // Sinnoh M18: was TRAINER_DONALD
+#define TRAINER_DONALD TRAINER_CHANNELER_MOLLY_LT
+#define TRAINER_LASS_CATHERINE_LT                      225 // Sinnoh M18: was TRAINER_TAYLOR
+#define TRAINER_TAYLOR TRAINER_LASS_CATHERINE_LT
 #define TRAINER_JEFFREY_1                   226
-#define TRAINER_DEREK                       227
-#define TRAINER_JEFFREY_2                   228
-#define TRAINER_JEFFREY_3                   229
-#define TRAINER_JEFFREY_4                   230
-#define TRAINER_JEFFREY_5                   231
-#define TRAINER_EDWARD                      232
-#define TRAINER_PRESTON                     233
+#define TRAINER_CHANNELER_REINA_LT                       227 // Sinnoh M18: was TRAINER_DEREK
+#define TRAINER_DEREK TRAINER_CHANNELER_REINA_LT
+#define TRAINER_BARRY_3_TURTWIG                   228 // Sinnoh M17: was TRAINER_JEFFREY_2
+#define TRAINER_JEFFREY_2 TRAINER_BARRY_3_TURTWIG
+#define TRAINER_BREEDER_ALBERT_R209                   229 // Sinnoh M18: was TRAINER_JEFFREY_3
+#define TRAINER_JEFFREY_3 TRAINER_BREEDER_ALBERT_R209
+#define TRAINER_BREEDER_JENNIFER_R209                   230 // Sinnoh M18: was TRAINER_JEFFREY_4
+#define TRAINER_JEFFREY_4 TRAINER_BREEDER_JENNIFER_R209
+#define TRAINER_COWGIRL_SHELLEY_R209                   231 // Sinnoh M18: was TRAINER_JEFFREY_5
+#define TRAINER_JEFFREY_5 TRAINER_COWGIRL_SHELLEY_R209
+#define TRAINER_PSYCHIC_LINDSAY_LT                      232 // Sinnoh M18: was TRAINER_EDWARD
+#define TRAINER_EDWARD TRAINER_PSYCHIC_LINDSAY_LT
+#define TRAINER_CAFE_COLLECTOR_R210                     233 // Sinnoh M18: was TRAINER_PRESTON
+#define TRAINER_PRESTON TRAINER_CAFE_COLLECTOR_R210
 #define TRAINER_VIRGIL                      234
 #define TRAINER_BLAKE                       235
 #define TRAINER_WILLIAM                     236
 #define TRAINER_JOSHUA                      237
 #define TRAINER_CAMERON_1                   238
-#define TRAINER_CAMERON_2                   239
-#define TRAINER_CAMERON_3                   240
-#define TRAINER_CAMERON_4                   241
-#define TRAINER_CAMERON_5                   242
+#define TRAINER_JOGGER_WYATT_R210                   239 // Sinnoh M18: was TRAINER_CAMERON_2
+#define TRAINER_CAMERON_2 TRAINER_JOGGER_WYATT_R210
+#define TRAINER_BOY_GRASS_R210                   240 // Sinnoh M18: was TRAINER_CAMERON_3
+#define TRAINER_CAMERON_3 TRAINER_BOY_GRASS_R210
+#define TRAINER_BLACK_BELT_DEREK_R215                   241 // Sinnoh M18: was TRAINER_CAMERON_4
+#define TRAINER_CAMERON_4 TRAINER_BLACK_BELT_DEREK_R215
+#define TRAINER_BLACK_BELT_GREGORY_R215                   242 // Sinnoh M18: was TRAINER_CAMERON_5
+#define TRAINER_CAMERON_5 TRAINER_BLACK_BELT_GREGORY_R215
 #define TRAINER_JACLYN                      243
 #define TRAINER_HANNAH                      244
 #define TRAINER_SAMANTHA                    245
@@ -254,17 +325,25 @@
 #define TRAINER_KAYLA                       247
 #define TRAINER_ALEXIS                      248
 #define TRAINER_JACKI_1                     249
-#define TRAINER_JACKI_2                     250
-#define TRAINER_JACKI_3                     251
-#define TRAINER_JACKI_4                     252
-#define TRAINER_JACKI_5                     253
+#define TRAINER_BLACK_BELT_NATHANIEL_R215                     250 // Sinnoh M18: was TRAINER_JACKI_2
+#define TRAINER_JACKI_2 TRAINER_BLACK_BELT_NATHANIEL_R215
+#define TRAINER_RUIN_MANIAC_CALVIN_R215                     251 // Sinnoh M18: was TRAINER_JACKI_3
+#define TRAINER_JACKI_3 TRAINER_RUIN_MANIAC_CALVIN_R215
+#define TRAINER_JOGGER_CRAIG_R215                     252 // Sinnoh M18: was TRAINER_JACKI_4
+#define TRAINER_JACKI_4 TRAINER_JOGGER_CRAIG_R215
+#define TRAINER_JOGGER_SCOTT_R215                     253 // Sinnoh M18: was TRAINER_JACKI_5
+#define TRAINER_JACKI_5 TRAINER_JOGGER_SCOTT_R215
 #define TRAINER_WALTER_1                    254
 #define TRAINER_MICAH                       255
 #define TRAINER_THOMAS                      256
-#define TRAINER_WALTER_2                    257
-#define TRAINER_WALTER_3                    258
-#define TRAINER_WALTER_4                    259
-#define TRAINER_WALTER_5                    260
+#define TRAINER_ACE_TRAINER_DENNIS_R215                    257 // Sinnoh M18: was TRAINER_WALTER_2
+#define TRAINER_WALTER_2 TRAINER_ACE_TRAINER_DENNIS_R215
+#define TRAINER_ACE_TRAINER_ALEXIA_R215                    258 // Sinnoh M18: was TRAINER_WALTER_3
+#define TRAINER_WALTER_3 TRAINER_ACE_TRAINER_ALEXIA_R215
+#define TRAINER_ACE_TRAINER_ERNEST_R215                    259 // Sinnoh M18: was TRAINER_WALTER_4
+#define TRAINER_WALTER_4 TRAINER_ACE_TRAINER_ERNEST_R215
+#define TRAINER_CHANNELER_KARINA_LT                    260 // Sinnoh M18: was TRAINER_WALTER_5
+#define TRAINER_WALTER_5 TRAINER_CHANNELER_KARINA_LT
 #define TRAINER_SIDNEY                      261
 #define TRAINER_PHOEBE                      262
 #define TRAINER_GLACIA                      263
@@ -280,62 +359,90 @@
 #define TRAINER_JERRY_1                     273
 #define TRAINER_TED                         274
 #define TRAINER_PAUL                        275
-#define TRAINER_JERRY_2                     276
-#define TRAINER_JERRY_3                     277
-#define TRAINER_JERRY_4                     278
-#define TRAINER_JERRY_5                     279
+#define TRAINER_LEADER_MAYLENE                       276 // Sinnoh M19: was TRAINER_JERRY_2
+#define TRAINER_JERRY_2 TRAINER_LEADER_MAYLENE
+#define TRAINER_BLACK_BELT_COLBY_VEILSTONE                       277 // Sinnoh M19: was TRAINER_JERRY_3
+#define TRAINER_JERRY_3 TRAINER_BLACK_BELT_COLBY_VEILSTONE
+#define TRAINER_BLACK_BELT_DARREN_VEILSTONE                       278 // Sinnoh M19: was TRAINER_JERRY_4
+#define TRAINER_JERRY_4 TRAINER_BLACK_BELT_DARREN_VEILSTONE
+#define TRAINER_BLACK_BELT_JEFFERY_VEILSTONE                       279 // Sinnoh M19: was TRAINER_JERRY_5
+#define TRAINER_JERRY_5 TRAINER_BLACK_BELT_JEFFERY_VEILSTONE
 #define TRAINER_KAREN_1                     280
 #define TRAINER_GEORGIA                     281
-#define TRAINER_KAREN_2                     282
-#define TRAINER_KAREN_3                     283
-#define TRAINER_KAREN_4                     284
-#define TRAINER_KAREN_5                     285
+#define TRAINER_BLACK_BELT_RAFAEL_VEILSTONE                       282 // Sinnoh M19: was TRAINER_KAREN_2
+#define TRAINER_KAREN_2 TRAINER_BLACK_BELT_RAFAEL_VEILSTONE
+#define TRAINER_GALACTIC_GRUNT_VEILSTONE_1                       283 // Sinnoh M19: was TRAINER_KAREN_3
+#define TRAINER_KAREN_3 TRAINER_GALACTIC_GRUNT_VEILSTONE_1
+#define TRAINER_GALACTIC_GRUNT_VEILSTONE_2                       284 // Sinnoh M19: was TRAINER_KAREN_4
+#define TRAINER_KAREN_4 TRAINER_GALACTIC_GRUNT_VEILSTONE_2
+#define TRAINER_LEADER_CRASHER_WAKE                       285 // Sinnoh M20: was TRAINER_KAREN_5
+#define TRAINER_KAREN_5 TRAINER_LEADER_CRASHER_WAKE
 #define TRAINER_KATE_AND_JOY                286
 #define TRAINER_ANNA_AND_MEG_1              287
-#define TRAINER_ANNA_AND_MEG_2              288
-#define TRAINER_ANNA_AND_MEG_3              289
-#define TRAINER_ANNA_AND_MEG_4              290
-#define TRAINER_ANNA_AND_MEG_5              291
+#define TRAINER_BARRY_4_CHIMCHAR                       288 // Sinnoh M20: was TRAINER_ANNA_AND_MEG_2
+#define TRAINER_ANNA_AND_MEG_2 TRAINER_BARRY_4_CHIMCHAR
+#define TRAINER_BARRY_4_PIPLUP                       289 // Sinnoh M20: was TRAINER_ANNA_AND_MEG_3
+#define TRAINER_ANNA_AND_MEG_3 TRAINER_BARRY_4_PIPLUP
+#define TRAINER_BARRY_4_TURTWIG                       290 // Sinnoh M20: was TRAINER_ANNA_AND_MEG_4
+#define TRAINER_ANNA_AND_MEG_4 TRAINER_BARRY_4_TURTWIG
+#define TRAINER_PSYCHIC_MITCHELL_R214                       291 // Sinnoh M20: was TRAINER_ANNA_AND_MEG_5
+#define TRAINER_ANNA_AND_MEG_5 TRAINER_PSYCHIC_MITCHELL_R214
 #define TRAINER_VICTOR                      292
 #define TRAINER_MIGUEL_1                    293
 #define TRAINER_COLTON                      294
-#define TRAINER_MIGUEL_2                    295
-#define TRAINER_MIGUEL_3                    296
-#define TRAINER_MIGUEL_4                    297
-#define TRAINER_MIGUEL_5                    298
+#define TRAINER_PSYCHIC_ABIGAIL_R214                       295 // Sinnoh M20: was TRAINER_MIGUEL_2
+#define TRAINER_MIGUEL_2 TRAINER_PSYCHIC_ABIGAIL_R214
+#define TRAINER_COLLECTOR_DOUGLAS_R214                       296 // Sinnoh M20: was TRAINER_MIGUEL_3
+#define TRAINER_MIGUEL_3 TRAINER_COLLECTOR_DOUGLAS_R214
+#define TRAINER_COLLECTOR_BRADY_R214                       297 // Sinnoh M20: was TRAINER_MIGUEL_4
+#define TRAINER_MIGUEL_4 TRAINER_COLLECTOR_BRADY_R214
+#define TRAINER_COLLECTOR_JAMAL_R214                       298 // Sinnoh M20: was TRAINER_MIGUEL_5
+#define TRAINER_MIGUEL_5 TRAINER_COLLECTOR_JAMAL_R214
 #define TRAINER_VICTORIA                    299
 #define TRAINER_VANESSA                     300
 #define TRAINER_BETHANY                     301
 #define TRAINER_ISABEL_1                    302
-#define TRAINER_ISABEL_2                    303
-#define TRAINER_ISABEL_3                    304
-#define TRAINER_ISABEL_4                    305
-#define TRAINER_ISABEL_5                    306
+#define TRAINER_RUIN_MANIAC_BRYAN_R214                       303 // Sinnoh M20: was TRAINER_ISABEL_2
+#define TRAINER_ISABEL_2 TRAINER_RUIN_MANIAC_BRYAN_R214
+#define TRAINER_RUIN_MANIAC_RONALD_R214                       304 // Sinnoh M20: was TRAINER_ISABEL_3
+#define TRAINER_ISABEL_3 TRAINER_RUIN_MANIAC_RONALD_R214
+#define TRAINER_BEAUTY_DEVON_R214                       305 // Sinnoh M20: was TRAINER_ISABEL_4
+#define TRAINER_ISABEL_4 TRAINER_BEAUTY_DEVON_R214
+#define TRAINER_GENTLEMAN_CARLOS_R214                       306 // Sinnoh M20: was TRAINER_ISABEL_5
+#define TRAINER_ISABEL_5 TRAINER_GENTLEMAN_CARLOS_R214
 #define TRAINER_TIMOTHY_1                   307
-#define TRAINER_TIMOTHY_2                   308
-#define TRAINER_TIMOTHY_3                   309
-#define TRAINER_TIMOTHY_4                   310
-#define TRAINER_TIMOTHY_5                   311
+#define TRAINER_CAMPER_ZACKARY              308 // Sinnoh: reuses unused Hoenn slot TRAINER_TIMOTHY_2
+#define TRAINER_GALACTIC_GRUNT_WINDWORKS_DOOR 309 // Sinnoh: reuses unused Hoenn slot TRAINER_TIMOTHY_3
+#define TRAINER_GALACTIC_GRUNT_WINDWORKS_1  310 // Sinnoh: reuses unused Hoenn slot TRAINER_TIMOTHY_4
+#define TRAINER_GALACTIC_GRUNT_WINDWORKS_2  311 // Sinnoh: reuses unused Hoenn slot TRAINER_TIMOTHY_5
 #define TRAINER_VICKY                       312
 #define TRAINER_SHELBY_1                    313
-#define TRAINER_SHELBY_2                    314
-#define TRAINER_SHELBY_3                    315
-#define TRAINER_SHELBY_4                    316
-#define TRAINER_SHELBY_5                    317
+#define TRAINER_COMMANDER_MARS              314 // Sinnoh: reuses unused Hoenn slot TRAINER_SHELBY_2
+#define TRAINER_TUBER_JARED_R213                       315 // Sinnoh M20: was TRAINER_SHELBY_3
+#define TRAINER_SHELBY_3 TRAINER_TUBER_JARED_R213
+#define TRAINER_TUBER_CHELSEA_R213                       316 // Sinnoh M20: was TRAINER_SHELBY_4
+#define TRAINER_SHELBY_4 TRAINER_TUBER_CHELSEA_R213
+#define TRAINER_SWIMMER_SHELTON_R213                       317 // Sinnoh M20: was TRAINER_SHELBY_5
+#define TRAINER_SHELBY_5 TRAINER_SWIMMER_SHELTON_R213
 #define TRAINER_CALVIN_1                    318
 #define TRAINER_BILLY                       319
 #define TRAINER_JOSH                        320
-#define TRAINER_TOMMY                       321
+#define TRAINER_YOUNGSTER_DARIUS            321 // Sinnoh: takes over Rustboro Gym TOMMY (no unused slots left)
+#define TRAINER_TOMMY                       TRAINER_YOUNGSTER_DARIUS
 #define TRAINER_JOEY                        322
 #define TRAINER_BEN                         323
 #define TRAINER_QUINCY                      324
 #define TRAINER_KATELYNN                    325
 #define TRAINER_JAYLEN                      326
 #define TRAINER_DILLON                      327
-#define TRAINER_CALVIN_2                    328
-#define TRAINER_CALVIN_3                    329
-#define TRAINER_CALVIN_4                    330
-#define TRAINER_CALVIN_5                    331
+#define TRAINER_SWIMMER_EVAN_R213                       328 // Sinnoh M20: was TRAINER_CALVIN_2
+#define TRAINER_CALVIN_2 TRAINER_SWIMMER_EVAN_R213
+#define TRAINER_SWIMMER_MARY_R213                       329 // Sinnoh M20: was TRAINER_CALVIN_3
+#define TRAINER_CALVIN_3 TRAINER_SWIMMER_MARY_R213
+#define TRAINER_SWIMMER_HALEY_R213                       330 // Sinnoh M20: was TRAINER_CALVIN_4
+#define TRAINER_CALVIN_4 TRAINER_SWIMMER_HALEY_R213
+#define TRAINER_BEAUTY_CYNDY_R213                       331 // Sinnoh M20: was TRAINER_CALVIN_5
+#define TRAINER_CALVIN_5 TRAINER_BEAUTY_CYNDY_R213
 #define TRAINER_EDDIE                       332
 #define TRAINER_ALLEN                       333
 #define TRAINER_TIMMY                       334
@@ -350,15 +457,20 @@
 #define TRAINER_BARNY                       343
 #define TRAINER_WADE                        344
 #define TRAINER_CARTER                      345
-#define TRAINER_ELLIOT_2                    346
-#define TRAINER_ELLIOT_3                    347
-#define TRAINER_ELLIOT_4                    348
-#define TRAINER_ELLIOT_5                    349
+#define TRAINER_FISHERMAN_KENNETH_R213                       346 // Sinnoh M20: was TRAINER_ELLIOT_2
+#define TRAINER_ELLIOT_2 TRAINER_FISHERMAN_KENNETH_R213
+#define TRAINER_SAILOR_PAUL_R213                       347 // Sinnoh M20: was TRAINER_ELLIOT_3
+#define TRAINER_ELLIOT_3 TRAINER_SAILOR_PAUL_R213
+#define TRAINER_TUBER_JACKY_PASTORIA                       348 // Sinnoh M20: was TRAINER_ELLIOT_4
+#define TRAINER_ELLIOT_4 TRAINER_TUBER_JACKY_PASTORIA
+#define TRAINER_TUBER_CAITLYN_PASTORIA                       349 // Sinnoh M20: was TRAINER_ELLIOT_5
+#define TRAINER_ELLIOT_5 TRAINER_TUBER_CAITLYN_PASTORIA
 #define TRAINER_RONALD                      350
 #define TRAINER_JACOB                       351
 #define TRAINER_ANTHONY                     352
 #define TRAINER_BENJAMIN_1                  353
-#define TRAINER_BENJAMIN_2                  354
+#define TRAINER_LASS_CAROLINE_FOREST        354 // Sinnoh: was TRAINER_BENJAMIN_2 (shared ID with gym Caroline)
+#define TRAINER_BENJAMIN_2 TRAINER_LASS_CAROLINE_FOREST
 #define TRAINER_BENJAMIN_3                  355
 #define TRAINER_BENJAMIN_4                  356
 #define TRAINER_BENJAMIN_5                  357
@@ -383,9 +495,12 @@
 #define TRAINER_ISAIAH_1                    376
 #define TRAINER_PABLO_1                     377
 #define TRAINER_CHASE                       378
-#define TRAINER_ISAIAH_2                    379
-#define TRAINER_ISAIAH_3                    380
-#define TRAINER_ISAIAH_4                    381
+#define TRAINER_BIRD_KEEPER_ALEXANDRA_R211W                    379 // m56: was TRAINER_ISAIAH_2
+#define TRAINER_ISAIAH_2 TRAINER_BIRD_KEEPER_ALEXANDRA_R211W
+#define TRAINER_HIKER_LOUIS_R211W                    380 // m56: was TRAINER_ISAIAH_3
+#define TRAINER_ISAIAH_3 TRAINER_HIKER_LOUIS_R211W
+#define TRAINER_NINJA_BOY_ZACH_R211W                    381 // m56: was TRAINER_ISAIAH_4
+#define TRAINER_ISAIAH_4 TRAINER_NINJA_BOY_ZACH_R211W
 #define TRAINER_ISAIAH_5                    382
 #define TRAINER_ISOBEL                      383
 #define TRAINER_DONNY                       384
@@ -466,7 +581,7 @@
 #define TRAINER_SIENNA                      459
 #define TRAINER_DEBRA                       460
 #define TRAINER_LINDA                       461
-#define TRAINER_KAYLEE                      462
+#define TRAINER_BARRY_2_PIPLUP              462 // Sinnoh: reuses unused Hoenn slot TRAINER_KAYLEE
 #define TRAINER_LAUREL                      463
 #define TRAINER_CARLEE                      464
 #define TRAINER_JENNY_2                     465
@@ -481,18 +596,22 @@
 #define TRAINER_DIANA_1                     474
 #define TRAINER_CEDRIC                      475
 #define TRAINER_IRENE                       476
-#define TRAINER_DIANA_2                     477
-#define TRAINER_DIANA_3                     478
-#define TRAINER_DIANA_4                     479
-#define TRAINER_DIANA_5                     480
+#define TRAINER_SAILOR_DAMIAN_PASTORIA                       477 // Sinnoh M20: was TRAINER_DIANA_2
+#define TRAINER_DIANA_2 TRAINER_SAILOR_DAMIAN_PASTORIA
+#define TRAINER_SAILOR_SAMSON_PASTORIA                       478 // Sinnoh M20: was TRAINER_DIANA_3
+#define TRAINER_DIANA_3 TRAINER_SAILOR_SAMSON_PASTORIA
+#define TRAINER_FISHERMAN_ERICK_PASTORIA                       479 // Sinnoh M20: was TRAINER_DIANA_4
+#define TRAINER_DIANA_4 TRAINER_FISHERMAN_ERICK_PASTORIA
+#define TRAINER_FISHERMAN_WALTER_PASTORIA                       480 // Sinnoh M20: was TRAINER_DIANA_5
+#define TRAINER_DIANA_5 TRAINER_FISHERMAN_WALTER_PASTORIA
 #define TRAINER_AMY_AND_LIV_1               481
-#define TRAINER_AMY_AND_LIV_2               482
+#define TRAINER_BUG_CATCHER_BRANDON         482 // Sinnoh: reuses unused Hoenn slot TRAINER_AMY_AND_LIV_2
 #define TRAINER_GINA_AND_MIA_1              483
 #define TRAINER_MIU_AND_YUKI                484
-#define TRAINER_AMY_AND_LIV_3               485
-#define TRAINER_GINA_AND_MIA_2              486
-#define TRAINER_AMY_AND_LIV_4               487
-#define TRAINER_AMY_AND_LIV_5               488
+#define TRAINER_BARRY_2_TURTWIG             485 // Sinnoh: reuses unused Hoenn slot TRAINER_AMY_AND_LIV_3
+#define TRAINER_YOUNGSTER_MICHAEL           486 // Sinnoh: reuses unused Hoenn slot TRAINER_GINA_AND_MIA_2
+#define TRAINER_AROMA_LADY_TAYLOR           487 // Sinnoh: reuses unused Hoenn slot TRAINER_AMY_AND_LIV_4
+#define TRAINER_TWINS_LIV_AND_LIZ           488 // Sinnoh: reuses unused Hoenn slot TRAINER_AMY_AND_LIV_5
 #define TRAINER_AMY_AND_LIV_6               489
 #define TRAINER_HUEY                        490
 #define TRAINER_EDMOND                      491
@@ -572,7 +691,7 @@
 #define TRAINER_CATHERINE_5                 565
 #define TRAINER_JULIO                       566
 #define TRAINER_GRUNT_SEAFLOOR_CAVERN_5     567
-#define TRAINER_GRUNT_UNUSED                568
+#define TRAINER_YOUNGSTER_DALLAS            568 // Sinnoh: reuses unused Hoenn slot TRAINER_GRUNT_UNUSED
 #define TRAINER_GRUNT_MT_PYRE_4             569
 #define TRAINER_GRUNT_JAGGED_PASS           570
 #define TRAINER_MARC                        571
@@ -585,7 +704,7 @@
 #define TRAINER_HARRISON                    578
 #define TRAINER_GRUNT_MT_CHIMNEY_2          579
 #define TRAINER_CLARENCE                    580
-#define TRAINER_TERRY                       581
+#define TRAINER_WORKER_MASON                581 // Sinnoh: reuses unused Hoenn slot TERRY
 #define TRAINER_NATE                        582
 #define TRAINER_KATHLEEN                    583
 #define TRAINER_CLIFFORD                    584
@@ -637,9 +756,9 @@
 #define TRAINER_ALAN                        630
 #define TRAINER_CLARK                       631
 #define TRAINER_ERIC                        632
-#define TRAINER_LUCAS_2                     633
-#define TRAINER_MIKE_1                      634
-#define TRAINER_MIKE_2                      635
+#define TRAINER_YOUNGSTER_SEBASTIAN         633 // Sinnoh: reuses unused Hoenn slot TRAINER_LUCAS_2
+#define TRAINER_LASS_KAITLIN                634 // Sinnoh: reuses unused Hoenn slot TRAINER_MIKE_1
+#define TRAINER_GALACTIC_GRUNT_FLOAROMA_1   635 // Sinnoh: reuses unused Hoenn slot TRAINER_MIKE_2
 #define TRAINER_TRENT_2                     636
 #define TRAINER_TRENT_3                     637
 #define TRAINER_TRENT_4                     638
@@ -848,24 +967,574 @@
 #define TRAINER_GABRIELLE_3                 841
 #define TRAINER_GABRIELLE_4                 842
 #define TRAINER_GABRIELLE_5                 843
-#define TRAINER_THALIA_2                    844
-#define TRAINER_THALIA_3                    845
-#define TRAINER_THALIA_4                    846
-#define TRAINER_THALIA_5                    847
+#define TRAINER_GALACTIC_GRUNT_FLOAROMA_2   844 // Sinnoh: reuses unused Hoenn slot TRAINER_THALIA_2
+#define TRAINER_HIKER_DANIEL                845 // Sinnoh: reuses unused Hoenn slot TRAINER_THALIA_3
+#define TRAINER_AROMA_ELIZABETH             846 // Sinnoh: reuses unused Hoenn slot TRAINER_THALIA_4
+#define TRAINER_CAMPER_JACOB                847 // Sinnoh: reuses unused Hoenn slot TRAINER_THALIA_5
 #define TRAINER_MARIELA                     848
 #define TRAINER_ALVARO                      849
 #define TRAINER_EVERETT                     850
-#define TRAINER_RED                         851
-#define TRAINER_LEAF                        852
-#define TRAINER_BRENDAN_PLACEHOLDER         853
-#define TRAINER_MAY_PLACEHOLDER             854
+#define TRAINER_LEADER_ROARK                851 // Sinnoh: reuses unused Hoenn slot RED
+#define TRAINER_YOUNGSTER_JONATHON          852 // Sinnoh: reuses unused Hoenn slot LEAF
+#define TRAINER_LASS_MADELINE               853 // Sinnoh: reuses unused Hoenn slot TRAINER_BRENDAN_PLACEHOLDER
+#define TRAINER_CAMPER_CURTIS               854 // Sinnoh: reuses unused Hoenn slot TRAINER_MAY_PLACEHOLDER
+#define TRAINER_BARRY_1_CHIMCHAR            855
+#define TRAINER_BARRY_1_PIPLUP              856
+#define TRAINER_BARRY_1_TURTWIG             857
+#define TRAINER_YOUNGSTER_TRISTAN           858
+#define TRAINER_LASS_NATALIE                859
+#define TRAINER_YOUNGSTER_LOGAN             860
+#define TRAINER_GALACTIC_GRUNT_JUBILIFE     861
+#define TRAINER_SCHOOL_KID_CARTER           862
+#define TRAINER_PICNICKER_DIANA_GATE        863
 
-// NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 9 additional trainers before trainer flag space overflows
-//       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
-//       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
+// Trainer flag / save-block notes (v0.7):
+ // Each trainer ID consumes one bit in SaveBlock1.flags via
+ //   TRAINER_FLAGS_START (0x500) .. TRAINER_FLAGS_END
+ //   SYSTEM_FLAGS = TRAINER_FLAGS_END + 1  (all later flags shift with the cap)
+ // SaveBlock1 must fit in 4 * SECTOR_DATA_SIZE (15872) bytes.
+ // At MAX=864: sizeof(SaveBlock1)=15568, free=304 bytes.
+ // Raising MAX by N grows NUM_FLAG_BYTES by ~N/8.
+ // MAX=1024 uses +20 flag bytes (free remains ~284) — well under the static assert.
+ // TRAINERS_COUNT is the live party/table length (max defined ID + 1).
+ // MAX_TRAINERS_COUNT is the flag allocation ceiling (may be > TRAINERS_COUNT).
+ // Rematch / Vs. Seeker / Trainer Hill tables are separate enums and unaffected.
+ // Partner IDs use TRAINER_PARTNER(p) = MAX_TRAINERS_COUNT + p (still u16-safe).
 
-#define TRAINERS_COUNT_EMERALD     855
-#define MAX_TRAINERS_COUNT_EMERALD 864
+#define TRAINER_VETERAN_GRANT                    864 // Sinnoh v0.7
+
+#define TRAINER_HIKER_ALEXANDER                    865 // Sinnoh v0.7
+
+#define TRAINER_JOGGER_RAUL                    866 // Sinnoh v0.7
+
+#define TRAINER_POKE_KID_DANIELLE                    867 // Sinnoh v0.7
+
+
+
+#define TRAINER_NINJA_BOY_FABIAN                    870 // Sinnoh v0.7
+
+#define TRAINER_NINJA_BOY_BRENNAN                    871 // Sinnoh v0.7
+
+
+#define TRAINER_NINJA_BOY_BRUCE                    873 // Sinnoh v0.7
+
+
+#define TRAINER_ACE_TRAINER_MAYA                    875 // Sinnoh v0.7
+
+#define TRAINER_PI_CARLOS                    876 // Sinnoh v0.7
+
+
+#define TRAINER_GALACTIC_GRUNT_LAKE_VERITY_1                    878 // Sinnoh v0.7
+
+#define TRAINER_GALACTIC_GRUNT_LAKE_VERITY_3                    879 // Sinnoh v0.7
+
+#define TRAINER_GALACTIC_GRUNT_LAKE_VERITY_2                    880 // Sinnoh v0.7
+
+#define TRAINER_GALACTIC_GRUNT_LAKE_VERITY_4                    881 // Sinnoh v0.7
+
+#define TRAINER_RICH_BOY_JASON                    882 // Sinnoh M21
+
+#define TRAINER_LADY_MELISSA                    883 // Sinnoh M21
+
+#define TRAINER_GENTLEMAN_JEREMY                    884 // Sinnoh M21
+
+#define TRAINER_SOCIALITE_REINA                    885 // Sinnoh M21
+
+#define TRAINER_POLICEMAN_BOBBY                    886 // Sinnoh M21
+
+#define TRAINER_POLICEMAN_ALEX                    887 // Sinnoh M21
+
+#define TRAINER_POLICEMAN_DYLAN                    888 // Sinnoh M21
+
+#define TRAINER_POLICEMAN_CALEB                    889 // Sinnoh M21
+
+#define TRAINER_FISHERMAN_JUAN                    890 // Sinnoh M21
+
+#define TRAINER_FISHERMAN_JOSH                    891 // Sinnoh M21
+
+#define TRAINER_FISHERMAN_TRAVIS                    892 // Sinnoh M21
+
+#define TRAINER_RANGER_TAYLOR                    893 // Sinnoh M21
+
+#define TRAINER_RANGER_ALLISON                    894 // Sinnoh M21
+
+#define TRAINER_RANGER_JEFFREY                    895 // Sinnoh M21
+
+#define TRAINER_POLICEMAN_DANNY                    896 // Sinnoh M21
+
+#define TRAINER_SCIENTIST_STEFANO                    897 // Sinnoh M21
+
+#define TRAINER_COLLECTOR_DEAN                    898 // Sinnoh M21
+
+#define TRAINER_SCIENTIST_SHAUN                    899 // Sinnoh M21
+
+#define TRAINER_PARASOL_LADY_ALEXA                    900 // Sinnoh M21
+
+#define TRAINER_PARASOL_LADY_SABRINA                    901 // Sinnoh M21
+
+#define TRAINER_ACE_TRAINER_ERNEST                    902 // Sinnoh M22
+
+#define TRAINER_ACE_TRAINER_ALYSSA                    903 // Sinnoh M22
+
+#define TRAINER_NINJA_BOY_JOEL                    904 // Sinnoh M22
+
+#define TRAINER_NINJA_BOY_NATHAN                    905 // Sinnoh M22
+
+#define TRAINER_NINJA_BOY_DAVIDO                    906 // Sinnoh M22
+
+#define TRAINER_DRAGON_TAMER_PATRICK                    907 // Sinnoh M22
+
+#define TRAINER_BIRD_KEEPER_BRIANNA                    908 // Sinnoh M22
+
+#define TRAINER_DOUBLE_TEAM_ZAC_AND_JEN                    909 // Sinnoh M22
+
+#define TRAINER_VETERAN_BRIAN                    910 // Sinnoh M22
+
+#define TRAINER_BLACK_BELT_ADAM                    911 // Sinnoh M22
+
+#define TRAINER_GUITARIST_TONY                    912 // Sinnoh M23
+
+#define TRAINER_SAILOR_SKYLER                    913 // Sinnoh M23
+
+#define TRAINER_FISHERMAN_MIGUEL                    914 // Sinnoh M23
+
+#define TRAINER_FISHERMAN_LUC                    915 // Sinnoh M23
+
+#define TRAINER_LEADER_BYRON                    916 // Sinnoh M23
+
+#define TRAINER_WORKER_ALAN_CANALAVE                    917 // Sinnoh M23
+
+#define TRAINER_SAILOR_JONAH_CANALAVE                    918 // Sinnoh M23
+
+#define TRAINER_BIRD_KEEPER_KATHERINE                    919 // Sinnoh M24
+
+#define TRAINER_NINJA_BOY_NICK                    920 // Sinnoh M24
+
+#define TRAINER_BLACK_BELT_SEAN                    921 // Sinnoh M24
+
+#define TRAINER_RUIN_MANIAC_HARRY                    922 // Sinnoh M24
+
+#define TRAINER_ACE_TRAINER_BLAKE                    923 // Sinnoh M24
+
+#define TRAINER_ACE_TRAINER_LAURA                    924 // Sinnoh M24
+
+#define TRAINER_BLACK_BELT_PHILIP                    925 // Sinnoh M24
+
+#define TRAINER_SKIER_BRADLEY                    926 // Sinnoh M24
+
+#define TRAINER_ACE_TRAINER_GARRETT                    927 // Sinnoh M24
+
+#define TRAINER_ACE_TRAINER_MARIA                    928 // Sinnoh M24
+
+#define TRAINER_SKIER_KAITLYN                    929 // Sinnoh M24
+
+#define TRAINER_SKIER_EDWARD                    930 // Sinnoh M24
+
+#define TRAINER_SKIER_ANDREA                    931 // Sinnoh M24
+
+#define TRAINER_SKIER_SHAWN                    932 // Sinnoh M24
+
+#define TRAINER_SKIER_LEXIE                    933 // Sinnoh M24
+
+#define TRAINER_SKIER_BJORN                    934 // Sinnoh M24
+
+#define TRAINER_SKIER_MADISON                    935 // Sinnoh M24
+
+#define TRAINER_NINJA_BOY_MATTHEW                    936 // Sinnoh M24
+
+#define TRAINER_NINJA_BOY_ETHAN                    937 // Sinnoh M24
+
+#define TRAINER_BLACK_BELT_LUKE                    938 // Sinnoh M24
+
+#define TRAINER_ACE_TRAINER_DALTON                    939 // Sinnoh M24
+
+#define TRAINER_ACE_TRAINER_OLIVIA                    940 // Sinnoh M24
+
+#define TRAINER_GALACTIC_GRUNT_LAKE_VALOR_1                    941 // Sinnoh M24
+
+#define TRAINER_GALACTIC_GRUNT_LAKE_VALOR_3                    942 // Sinnoh M24
+
+#define TRAINER_GALACTIC_GRUNT_LAKE_VALOR_2                    943 // Sinnoh M24
+
+#define TRAINER_COMMANDER_SATURN_VALOR                    944 // Sinnoh M24
+
+#define TRAINER_COMMANDER_JUPITER_ACUITY                    945 // Sinnoh M25
+
+#define TRAINER_LEADER_CANDICE                    946 // Sinnoh M25
+
+#define TRAINER_SKIER_SNOWPOINT_A                    947 // Sinnoh M25
+
+#define TRAINER_ACE_SNOWPOINT_B                    948 // Sinnoh M25
+
+#define TRAINER_GALACTIC_WAREHOUSE_GRUNT_1           949 // Sinnoh M79 warehouse B1F
+
+#define TRAINER_GALACTIC_WAREHOUSE_GRUNT_2           950 // Sinnoh M79 warehouse B1F
+
+#define TRAINER_COMMANDER_SATURN_HQ                  951 // Sinnoh M79 HQ lab
+
+#define TRAINER_GALACTIC_HQ_1F_GRUNT_1               952 // Sinnoh M79 HQ 1F
+
+#define TRAINER_LEADER_CYRUS_HQ                      953 // Sinnoh M79 HQ office
+
+#define TRAINER_LEADER_CYRUS_SPEAR                    954 // Sinnoh M26
+
+#define TRAINER_LEADER_CYRUS_DISTORTED                    955 // Sinnoh M27
+
+#define TRAINER_FISHERMAN_BRETT                    956 // Sinnoh Sunyshore
+
+#define TRAINER_FISHERMAN_ALEC                    957 // Sinnoh Sunyshore
+
+#define TRAINER_FISHERMAN_GEORGE                    958 // Sinnoh Sunyshore
+
+#define TRAINER_FISHERMAN_COLE                    959 // Sinnoh Sunyshore
+
+#define TRAINER_BEAUTY_NICOLA                    960 // Sinnoh Sunyshore
+
+#define TRAINER_TUBER_CONNER                    961 // Sinnoh Sunyshore
+
+#define TRAINER_RICH_BOY_TREY                    962 // Sinnoh Sunyshore
+
+#define TRAINER_SAILOR_LUTHER                    963 // Sinnoh Sunyshore
+
+#define TRAINER_POLICEMAN_THOMAS                    964 // Sinnoh Sunyshore
+
+#define TRAINER_TUBER_HOLLY                    965 // Sinnoh Sunyshore
+
+#define TRAINER_SAILOR_MARC                    966 // Sinnoh Sunyshore
+
+#define TRAINER_LEADER_VOLKNER                    967 // Sinnoh Sunyshore
+
+#define TRAINER_GUITARIST_SUNY_A                    968 // Sinnoh Sunyshore
+
+#define TRAINER_GUITARIST_SUNY_B                    969 // Sinnoh Sunyshore
+
+#define TRAINER_SWIMMER_WESLEY                    970 // Sinnoh VR
+
+#define TRAINER_SWIMMER_RICARDO                    971 // Sinnoh VR
+
+#define TRAINER_SWIMMER_FRANCISCO                    972 // Sinnoh VR
+
+#define TRAINER_SWIMMER_COLTON                    973 // Sinnoh VR
+
+#define TRAINER_SWIMMER_TROY                    974 // Sinnoh VR
+
+#define TRAINER_SWIMMER_OSCAR                    975 // Sinnoh VR
+
+#define TRAINER_SWIMMER_MIRANDA                    976 // Sinnoh VR
+
+#define TRAINER_SWIMMER_AUBREE                    977 // Sinnoh VR
+
+#define TRAINER_SWIMMER_PAIGE                    978 // Sinnoh VR
+
+#define TRAINER_SWIMMER_CRYSTAL                    979 // Sinnoh VR
+
+#define TRAINER_SWIMMER_CASSANDRA                    980 // Sinnoh VR
+
+#define TRAINER_SWIMMER_GABRIELLE                    981 // Sinnoh VR
+
+#define TRAINER_SAILOR_ZACHARIAH                    982 // Sinnoh VR
+
+#define TRAINER_PSYCHIC_BRYCE                    983 // Sinnoh VR
+
+#define TRAINER_BLACK_BELT_MILES                    984 // Sinnoh VR
+
+#define TRAINER_BIRD_KEEPER_HANA                    985 // Sinnoh VR
+
+#define TRAINER_ACE_TRAINER_MARIAH                    986 // Sinnoh VR
+
+#define TRAINER_VETERAN_EDGAR                    987 // Sinnoh VR
+
+#define TRAINER_DRAGON_TAMER_CLINTON                    988 // Sinnoh VR
+
+#define TRAINER_ACE_TRAINER_OMAR                    989 // Sinnoh VR
+
+#define TRAINER_ACE_TRAINER_SYDNEY                    990 // Sinnoh VR
+
+#define TRAINER_VETERAN_CLAYTON                    991 // Sinnoh VR
+
+#define TRAINER_DOUBLE_TEAM_AL_AND_KAY                    992 // Sinnoh VR
+
+#define TRAINER_DOUBLE_TEAM_JO_AND_PAT                    993 // Sinnoh VR
+
+#define TRAINER_DRAGON_TAMER_ONDREJ                    994 // Sinnoh VR
+
+#define TRAINER_PSYCHIC_VALENCIA                    995 // Sinnoh VR
+
+#define TRAINER_ACE_TRAINER_HENRY                    996 // Sinnoh VR
+
+#define TRAINER_ELITE_FOUR_AARON                    997 // Sinnoh E4
+
+#define TRAINER_ELITE_FOUR_BERTHA                    998 // Sinnoh E4
+
+#define TRAINER_ELITE_FOUR_FLINT                    999 // Sinnoh E4
+
+#define TRAINER_ELITE_FOUR_LUCIAN                    1000 // Sinnoh E4
+
+#define TRAINER_CHAMPION_CYNTHIA                    1001 // Sinnoh Champion
+
+#define TRAINER_ACE_TRAINER_MICAH                    1002 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_BRANDI                    1003 // Sinnoh Postgame
+
+#define TRAINER_PSYCHIC_DESIREE                    1004 // Sinnoh Postgame
+
+#define TRAINER_PSYCHIC_LANDON                    1005 // Sinnoh Postgame
+
+#define TRAINER_BLACK_BELT_EDDIE                    1006 // Sinnoh Postgame
+
+#define TRAINER_VETERAN_TERRELL                    1007 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_ARTHUR                    1008 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_CLARICE                    1009 // Sinnoh Postgame
+
+#define TRAINER_PSYCHIC_DEANDRE                    1010 // Sinnoh Postgame
+
+#define TRAINER_PSYCHIC_KENDRA                    1011 // Sinnoh Postgame
+
+#define TRAINER_BIRD_KEEPER_AUTUMN                    1012 // Sinnoh Postgame
+
+#define TRAINER_DRAGON_TAMER_JOE                    1013 // Sinnoh Postgame
+
+#define TRAINER_BLACK_BELT_WILLIE                    1014 // Sinnoh Postgame
+
+#define TRAINER_VETERAN_BRENDEN                    1015 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_RUBEN                    1016 // Sinnoh Postgame
+
+#define TRAINER_PSYCHIC_MAXWELL                    1017 // Sinnoh Postgame
+
+#define TRAINER_BLACK_BELT_CARL                    1018 // Sinnoh Postgame
+
+#define TRAINER_VETERAN_ARMANDO                    1019 // Sinnoh Postgame
+
+#define TRAINER_PSYCHIC_BRITTNEY                    1020 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_JAMIE                    1021 // Sinnoh Postgame
+
+#define TRAINER_RUIN_MANIAC_LARRY_R224                    1022 // Sinnoh Postgame
+
+#define TRAINER_DRAGON_TAMER_HAYDEN                    1023 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_RODOLFO                    1024 // Sinnoh Postgame
+
+#define TRAINER_RANGER_ASHLEE                    1025 // Sinnoh Postgame
+
+#define TRAINER_BIRD_KEEPER_AUDREY                    1026 // Sinnoh Postgame
+
+#define TRAINER_PSYCHIC_DAISY                    1027 // Sinnoh Postgame
+
+#define TRAINER_DRAGON_TAMER_GEOFFREY                    1028 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_DEANNA                    1029 // Sinnoh Postgame
+
+#define TRAINER_RANGER_DWAYNE                    1030 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_QUINN                    1031 // Sinnoh Postgame
+
+#define TRAINER_SWIMMER_LYDIA_PG                    1032 // Sinnoh Postgame
+
+#define TRAINER_BIRD_KEEPER_GENEVA_PG                    1033 // Sinnoh Postgame
+
+#define TRAINER_DRAGON_TAMER_STANLEY_PG                    1034 // Sinnoh Postgame
+
+#define TRAINER_SWIMMER_WADE_PG                    1035 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_SAUL_PG                    1036 // Sinnoh Postgame
+
+#define TRAINER_RANGER_FELICIA_PG                    1037 // Sinnoh Postgame
+
+#define TRAINER_BLACK_BELT_GRIFFIN_PG                    1038 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_MIKAYLA_PG                    1039 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_JOSE_PG                    1040 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_MOIRA_PG                    1041 // Sinnoh Postgame
+
+#define TRAINER_RANGER_KYLER_PG                    1042 // Sinnoh Postgame
+
+#define TRAINER_RANGER_KRISTA_PG                    1043 // Sinnoh Postgame
+
+#define TRAINER_DRAGON_TAMER_KEEGAN_PG                    1044 // Sinnoh Postgame
+
+#define TRAINER_PSYCHIC_CORBIN_PG                    1045 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_MEAGAN_PG                    1046 // Sinnoh Postgame
+
+#define TRAINER_BLACK_BELT_DAVON_PG                    1047 // Sinnoh Postgame
+
+#define TRAINER_RANGER_DESHAWN_PG                    1048 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_FELIX_PG                    1049 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_DANA_PG                    1050 // Sinnoh Postgame
+
+#define TRAINER_ACE_TRAINER_SANDRA_PG                    1051 // Sinnoh Postgame
+
+#define TRAINER_SWIMMER_GLENN_PG                    1052 // Sinnoh Postgame
+
+#define TRAINER_SWIMMER_JOANNA_PG                    1053 // Sinnoh Postgame
+
+#define TRAINER_SWIMMER_KURT_PG                    1054 // Sinnoh Postgame
+
+#define TRAINER_SWIMMER_SOPHIA_PG                    1055 // Sinnoh Postgame
+
+#define TRAINER_SWIMMER_SAM_PG                    1056 // Sinnoh Postgame
+
+#define TRAINER_SWIMMER_MALLORY_PG                    1057 // Sinnoh Postgame
+
+#define TRAINER_DRAGON_TAMER_DARIEN_PG                    1058 // Sinnoh Stark
+
+#define TRAINER_ACE_TRAINER_KEENAN_PG                    1059 // Sinnoh Stark
+
+#define TRAINER_ACE_TRAINER_KASSANDRA_PG                    1060 // Sinnoh Stark
+
+#define TRAINER_ACE_TRAINER_SKYLAR_PG                    1061 // Sinnoh Stark
+
+#define TRAINER_ACE_TRAINER_NATASHA_PG                    1062 // Sinnoh Stark
+
+#define TRAINER_PSYCHIC_CHELSEY_PG                    1063 // Sinnoh Stark
+
+#define TRAINER_PSYCHIC_STERLING_PG                    1064 // Sinnoh Stark
+
+#define TRAINER_BIRD_KEEPER_KRYSTAL_PG                    1065 // Sinnoh Stark
+
+#define TRAINER_BLACK_BELT_RAY_PG                    1066 // Sinnoh Stark
+
+#define TRAINER_ACE_TRAINER_STEFAN_PG                    1067 // Sinnoh Stark
+
+#define TRAINER_ACE_TRAINER_JASMIN_PG                    1068 // Sinnoh Stark
+
+#define TRAINER_DRAGON_TAMER_DRAKE_PG                    1069 // Sinnoh Stark
+
+#define TRAINER_BLACK_BELT_JARRETT_PG                    1070 // Sinnoh Stark
+
+#define TRAINER_ACE_TRAINER_ABEL_PG                    1071 // Sinnoh Stark
+
+#define TRAINER_ACE_TRAINER_MONIQUE_PG                    1072 // Sinnoh Stark
+
+#define TRAINER_VETERAN_HARLAN_PG                    1073 // Sinnoh Stark
+
+#define TRAINER_DRAGON_TAMER_KENNY_PG                    1074 // Sinnoh Stark
+
+#define TRAINER_CAMPER_LAWRENCE_II                    1075 // Sinnoh Iron Island
+
+#define TRAINER_PICNICKER_SUMMER_II                    1076 // Sinnoh Iron Island
+
+#define TRAINER_WORKER_NOEL_II                    1077 // Sinnoh Iron Island
+
+#define TRAINER_WORKER_BRADEN_II                    1078 // Sinnoh Iron Island
+
+#define TRAINER_HIKER_DAMON_II                    1079 // Sinnoh Iron Island
+
+#define TRAINER_HIKER_MAURICE_II                    1080 // Sinnoh Iron Island
+
+#define TRAINER_BLACK_BELT_KENDAL_II                    1081 // Sinnoh Iron Island
+
+#define TRAINER_BATTLE_GIRL_TYLER_II                    1082 // Sinnoh Iron Island
+
+#define TRAINER_WORKER_BRENDON_II                    1083 // Sinnoh Iron Island
+
+#define TRAINER_WORKER_QUENTIN_II                    1084 // Sinnoh Iron Island
+
+#define TRAINER_ACE_TRAINER_JONAH_II                    1085 // Sinnoh Iron Island
+
+#define TRAINER_ACE_TRAINER_BRENDA_II                    1086 // Sinnoh Iron Island
+
+#define TRAINER_GALACTIC_GRUNT_CORONET_A              1087 // m69 Mt. Coronet 1F North
+#define TRAINER_GALACTIC_GRUNT_CORONET_B              1088 // m69 Mt. Coronet 1F North
+#define TRAINER_GALACTIC_GRUNT_CORONET_C              1089 // m69 Mt. Coronet Tunnel
+#define TRAINER_GALACTIC_GRUNT_CORONET_D              1090 // m69 Mt. Coronet Tunnel
+#define TRAINER_GALACTIC_GRUNT_CORONET_E              1091 // m69 Mt. Coronet Peak
+#define TRAINER_GALACTIC_GRUNT_CORONET_F              1092 // m69 Mt. Coronet Peak
+
+
+#define TRAINER_TUBER_TRENTON                     1093 // m72 Route 219
+#define TRAINER_TUBER_MARIEL                      1094 // m72 Route 219
+#define TRAINER_SWIMMER_ERIK                      1095 // m72 Route 220
+#define TRAINER_SWIMMER_VINCENT                   1096 // m72 Route 220
+#define TRAINER_SWIMMER_JESSICA                   1097 // m72 Route 220
+#define TRAINER_SWIMMER_ERICA                     1098 // m72 Route 220
+#define TRAINER_SWIMMER_ADRIAN                    1099 // m72 Route 220
+#define TRAINER_SWIMMER_KATELYN                   1100 // m72 Route 220
+#define TRAINER_SWIMMER_CLAIRE                    1101 // m72 Route 220
+#define TRAINER_SWIMMER_DILLON                    1102 // m72 Route 221
+#define TRAINER_SWIMMER_VANESSA                   1103 // m72 Route 221
+#define TRAINER_FISHERMAN_CORY                    1104 // m72 Route 221
+#define TRAINER_COLLECTOR_IVAN                    1105 // m72 Route 221
+#define TRAINER_ACE_TRAINER_JAKE                  1106 // m72 Route 221
+#define TRAINER_ACE_TRAINER_SHANNON               1107 // m72 Route 221
+
+#define TRAINER_WORKER_DILLAN      1108
+#define TRAINER_WORKER_HOLDEN      1109
+#define TRAINER_WORKER_CONRAD      1110
+#define TRAINER_CAMPER_DIEGO_WAYWARD       1111
+#define TRAINER_PICNICKER_TORI_WAYWARD     1112
+#define TRAINER_LASS_CASSIDY_WAYWARD       1113
+#define TRAINER_YOUNGSTER_WAYNE_WAYWARD    1114
+#define TRAINER_HIKER_REGINALD_WAYWARD     1115
+#define TRAINER_COLLECTOR_TERRY_WAYWARD    1116
+#define TRAINER_PICNICKER_ANA_WAYWARD      1117
+#define TRAINER_CAMPER_PARKER_WAYWARD      1118
+#define TRAINER_RUIN_MANIAC_GERALD_WAYWARD 1119
+#define TRAINER_HIKER_LORENZO_WAYWARD      1120
+#define TRAINER_GALACTIC_GRUNT_CORONET_3F_1 1121 // m76 Mt. Coronet 3F
+#define TRAINER_GALACTIC_GRUNT_CORONET_3F_2 1122 // m76 Mt. Coronet 3F
+#define TRAINER_GALACTIC_GRUNT_CORONET_4F_1 1123 // m77 Mt. Coronet 4F Rooms 1&2
+#define TRAINER_GALACTIC_GRUNT_CORONET_4F_2 1124 // m77 Mt. Coronet 4F Rooms 1&2
+#define TRAINER_SCIENTIST_FREDRICK_HQ                1125 // Sinnoh M79 HQ 1F
+#define TRAINER_GALACTIC_HQ_2F_GRUNT_1               1126 // Sinnoh M79 HQ 2F
+#define TRAINER_GALACTIC_HQ_2F_GRUNT_2               1127 // Sinnoh M79 HQ 2F
+#define TRAINER_SCIENTIST_DARRIUS_HQ                 1128 // Sinnoh M79 HQ 2F
+#define TRAINER_GALACTIC_HQ_3F_GRUNT_1               1129 // Sinnoh M79 HQ 3F
+#define TRAINER_GALACTIC_HQ_3F_GRUNT_2               1130 // Sinnoh M79 HQ 3F
+#define TRAINER_GALACTIC_HQ_3F_GRUNT_3               1131 // Sinnoh M79 HQ 3F
+#define TRAINER_LEADER_VOLKNER_FIGHT_AREA            1132 // Sinnoh Fight Area
+#define TRAINER_ELITE_FOUR_FLINT_FIGHT_AREA          1133 // Sinnoh Fight Area
+#define TRAINER_ROUTE_225_RODOLFO                    1134 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_ASHLEE                     1135 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_AUDREY                     1136 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_DAISY                      1137 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_GEOFFREY                   1138 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_DEANNA                     1139 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_DWAYNE                     1140 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_225_QUINN                      1141 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_226_GRAHAM                     1142 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_226_GENEVA                     1143 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_226_STANLEY                    1144 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_226_LYDIA                      1145 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_226_WADE                       1146 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_227_SAUL                       1147 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_227_FELICIA                    1148 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_227_GRIFFIN                    1149 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_227_MIKAYLA                    1150 // Sinnoh Battle Zone
+#define TRAINER_STARK_MOUNTAIN_OUTSIDE_DARIEN        1151 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_JOSE                       1152 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_MOIRA                      1153 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_KYLER                      1154 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_KRISTA                     1155 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_KEEGAN                     1156 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_CORBIN                     1157 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_MEAGAN                     1158 // Sinnoh Battle Zone
+#define TRAINER_ROUTE_228_DAVON                      1159 // Sinnoh Battle Zone
+#define TRAINER_BF_ARCADE_AUTUMN                     1160 // Sinnoh Battle Frontier
+#define TRAINER_BF_ARCADE_DEANDRE                    1161 // Sinnoh Battle Frontier
+#define TRAINER_BF_ARCADE_CLARICE                    1162 // Sinnoh Battle Frontier
+#define TRAINER_BF_CASTLE_BRENDEN                    1163 // Sinnoh Battle Frontier
+#define TRAINER_BF_CASTLE_JOE                        1164 // Sinnoh Battle Frontier
+#define TRAINER_BF_CASTLE_ARMANDO                    1165 // Sinnoh Battle Frontier
+#define TRAINER_BF_FACTORY_DESIREE                   1166 // Sinnoh Battle Frontier
+#define TRAINER_BF_FACTORY_WILLIE                    1167 // Sinnoh Battle Frontier
+#define TRAINER_BF_FACTORY_MAXWELL                   1168 // Sinnoh Battle Frontier
+#define TRAINER_BF_HALL_ARTHUR                       1169 // Sinnoh Battle Frontier
+#define TRAINER_BF_HALL_KENDRA                       1170 // Sinnoh Battle Frontier
+#define TRAINER_BF_HALL_CARL                         1171 // Sinnoh Battle Frontier
+#define TRAINER_BF_TOWER_MICAH                       1172 // Sinnoh Battle Frontier
+#define TRAINER_BF_TOWER_TERRELL                     1173 // Sinnoh Battle Frontier
+#define TRAINER_BF_TOWER_RUBEN                       1174 // Sinnoh Battle Frontier
+#define TRAINERS_COUNT_EMERALD     1175
+#define MAX_TRAINERS_COUNT_EMERALD 1280 // m87: raised from 1024 so trainers 1024..1159 do not alias SYSTEM_FLAGS
 
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

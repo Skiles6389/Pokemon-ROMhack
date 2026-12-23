@@ -27,3 +27,12 @@ void ToggleSecretBaseEntranceMetatile(void);
 void ReceiveSecretBasesData(void *secretBases, size_t recordSize, u8 linkIdx);
 
 #endif //GUARD_SECRET_BASE_H
+
+// m83: when FREE_SECRET_BASE is set, secret base records live in an EWRAM buffer
+// instead of SaveBlock1 (Hoenn secret bases are unreachable from Sinnoh).
+#if FREE_SECRET_BASE == TRUE
+extern struct SecretBase gSecretBaseRecords[SECRET_BASES_COUNT];
+#define SECRET_BASE_RECORDS gSecretBaseRecords
+#else
+#define SECRET_BASE_RECORDS gSaveBlock1Ptr->secretBases
+#endif

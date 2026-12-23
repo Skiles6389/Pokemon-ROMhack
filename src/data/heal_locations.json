@@ -349,6 +349,96 @@
       "y": 12,
       "respawn_map": "MAP_SIX_ISLAND_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_SIX_ISLAND_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_TWINLEAF_TOWN_PLAYERSHOUSE_2F",
+      "map": "MAP_TWINLEAF_TOWN_PLAYERSHOUSE_2F",
+      "x": 4,
+      "y": 6,
+      "respawn_map": "MAP_TWINLEAF_TOWN_PLAYERSHOUSE_1F",
+      "respawn_npc": "LOCALID_TWINLEAF_MOM",
+      "respawn_x": 2,
+      "respawn_y": 7
+    },
+    {
+      "id": "HEAL_LOCATION_SANDGEM_TOWN",
+      "map": "MAP_SANDGEM_TOWN",
+      "x": 17,
+      "y": 11,
+      "respawn_map": "MAP_SANDGEM_TOWN_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_SANDGEM_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_JUBILIFE_CITY",
+      "map": "MAP_JUBILIFE_CITY",
+      "x": 52,
+      "y": 41,
+      "respawn_map": "MAP_JUBILIFE_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_JUBILIFE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_OREBURGH_CITY",
+      "map": "MAP_OREBURGH_CITY",
+      "x": 47,
+      "y": 21,
+      "respawn_map": "MAP_OREBURGH_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_OREBURGH_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FLOAROMA_TOWN",
+      "map": "MAP_FLOAROMA_TOWN",
+      "x": 16,
+      "y": 59,
+      "respawn_map": "MAP_FLOAROMA_TOWN_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FLOAROMA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_ETERNA_CITY",
+      "map": "MAP_ETERNA_CITY",
+      "x": 17,
+      "y": 19,
+      "respawn_map": "MAP_ETERNA_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_ETERNA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HEARTHOME_CITY",
+      "map": "MAP_HEARTHOME_CITY",
+      "x": 17,
+      "y": 26,
+      "respawn_map": "MAP_HEARTHOME_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HEARTHOME_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SOLACEON_TOWN",
+      "map": "MAP_SOLACEON_TOWN",
+      "x": 22,
+      "y": 17,
+      "respawn_map": "MAP_SOLACEON_TOWN_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_SOLACEON_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_VEILSTONE_CITY",
+      "map": "MAP_VEILSTONE_CITY",
+      "x": 45,
+      "y": 36,
+      "respawn_map": "MAP_VEILSTONE_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_VEILSTONE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PASTORIA_CITY",
+      "map": "MAP_PASTORIA_CITY",
+      "x": 24,
+      "y": 16,
+      "respawn_map": "MAP_PASTORIA_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_PASTORIA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_SNOWPOINT_CITY",
+      "map": "MAP_SNOWPOINT_CITY",
+      "x": 25,
+      "y": 33,
+      "respawn_map": "MAP_SNOWPOINT_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_SNOWPOINT_NURSE"
     }
   ]
 }

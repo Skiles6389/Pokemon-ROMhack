@@ -287,6 +287,13 @@
 #define METATILE_General_RoughDeepWater        0x14F
 #define METATILE_General_RoughWater            0x14E
 #define METATILE_General_SandPit_Center        0x121
+#define METATILE_General_LakeValor_Mud           0x1E3
+#define METATILE_General_LakeValor_MudWater_E    0x05C
+#define METATILE_General_LakeValor_MudWater_N    0x02A
+#define METATILE_General_LakeValor_MudWater_NE   0x1A2
+#define METATILE_General_LakeValor_MudWater_NW   0x1B6
+#define METATILE_General_LakeValor_MudWater_S    0x135
+#define METATILE_General_LakeValor_MudWater_W    0x13F
 #define METATILE_General_SecretBase_TreeLeft   0x026
 #define METATILE_General_SecretBase_TreeRight  0x027
 #define METATILE_General_SecretBase_VineLeft   0x036
@@ -364,6 +371,8 @@
 // gTileset_Mauville
 #define METATILE_Mauville_DeepSand_BottomMid  0x259
 #define METATILE_Mauville_DeepSand_Center     0x251
+#define METATILE_Mauville_LakeValor_MudWater_SE  0x3FE
+#define METATILE_Mauville_LakeValor_MudWater_SW  0x3FF
 #define METATILE_Mauville_Door                0x2AC
 #define METATILE_Mauville_Door_BattleTent     0x3D4
 #define METATILE_Mauville_Door_CyclingRoad    0x289
@@ -582,7 +591,42 @@
 
 // gTileset_Rustboro
 #define METATILE_Rustboro_Door_Gray  0x21F
+#define METATILE_Rustboro_Door_Gray  0x21F
 #define METATILE_Rustboro_Door_Tan   0x22F
+#define METATILE_Rustboro_Snow_Ground  0x372
+#define METATILE_Rustboro_Snow_Path    0x373
+#define METATILE_Rustboro_Snow_Deep    0x374
+#define METATILE_Rustboro_Snow_TreeTL  0x375
+#define METATILE_Rustboro_Snow_TreeTR  0x376
+#define METATILE_Rustboro_Snow_TreeBL  0x377
+#define METATILE_Rustboro_Snow_TreeBR  0x378
+#define METATILE_Rustboro_Snow_Shrub   0x379
+#define METATILE_Rustboro_Snow_LipL    0x37A
+#define METATILE_Rustboro_Snow_LipC    0x37B
+#define METATILE_Rustboro_Snow_LipR    0x37C
+#define METATILE_Rustboro_Snow_Boulder 0x37D
+#define METATILE_Rustboro_Snow_FaceL   0x37E
+#define METATILE_Rustboro_Snow_FaceR   0x37F
+#define METATILE_Rustboro_Ice_RidgeL  0x380
+#define METATILE_Rustboro_Ice_RidgeC  0x381
+#define METATILE_Rustboro_Ice_RidgeCL 0x382
+#define METATILE_Rustboro_Ice_RidgeR  0x383
+#define METATILE_Rustboro_Ice_RoofL   0x384
+#define METATILE_Rustboro_Ice_RoofC   0x385
+#define METATILE_Rustboro_Ice_RoofCR  0x386
+#define METATILE_Rustboro_Ice_RoofR   0x387
+#define METATILE_Rustboro_Ice_EaveL   0x388
+#define METATILE_Rustboro_Ice_EaveC   0x389
+#define METATILE_Rustboro_Ice_EaveR   0x38A
+#define METATILE_Rustboro_Ice_WallL   0x38B
+#define METATILE_Rustboro_Ice_Wall    0x38C
+#define METATILE_Rustboro_Ice_Window  0x38D
+#define METATILE_Rustboro_Ice_WallR   0x38E
+#define METATILE_Rustboro_Ice_BaseL   0x38F
+#define METATILE_Rustboro_Ice_Base    0x390
+#define METATILE_Rustboro_Ice_BaseR   0x391
+#define METATILE_Rustboro_Ice_TopWin  0x392
+#define METATILE_Rustboro_Ice_RoofR2  0x393
 
 // gTileset_SSAnne
 #define METATILE_SSAnne_Door  0x281

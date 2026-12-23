@@ -1,0 +1,93 @@
+
+# FloaromaTown — Platinum-exact layout, flowery Petalburg restyle (Oldale wood houses).
+# Meadow warps keep 0x0A7 cave-mouth tiles (MB_NON_ANIMATED_DOOR).
+# Berry soils sit beside the flower shop. North tree mass is the Fuego Ironworks approach.
+@compiler platinum
+@name FloaromaTown
+@layout LAYOUT_FLOAROMA_TOWN
+@width 32
+@height 64
+@style petalburg
+@allow_singles 1
+@primary gTileset_General
+@secondary gTileset_Petalburg
+@connection down MAP_ROUTE204_NORTH 0
+@connection right MAP_ROUTE205_SOUTH -32
+@stamp B PC_OLDALE MAP_FLOAROMA_TOWN_POKEMON_CENTER_1F 0
+@stamp A MART_OLDALE MAP_FLOAROMA_TOWN_MART 0
+@stamp E PETALBURG_HOUSE_B MAP_FLOAROMA_TOWN_FLOWER_SHOP 0
+@stamp C OLDALE_HOUSE MAP_FLOAROMA_TOWN_HOUSE1 0
+@stamp D OLDALE_HOUSE MAP_FLOAROMA_TOWN_HOUSE2 0
+@warp MAP_FLOAROMA_MEADOW 0
+@warp MAP_FLOAROMA_MEADOW 1
+@warp MAP_FLOAROMA_MEADOW 3
+@warp MAP_FLOAROMA_MEADOW 4
+@order MAP_FLOAROMA_TOWN_POKEMON_CENTER_1F MAP_FLOAROMA_TOWN_MART MAP_FLOAROMA_TOWN_FLOWER_SHOP MAP_FLOAROMA_TOWN_HOUSE1 MAP_FLOAROMA_TOWN_HOUSE2 MAP_FLOAROMA_MEADOW MAP_FLOAROMA_MEADOW MAP_FLOAROMA_MEADOW MAP_FLOAROMA_MEADOW
+@sign FloaromaTown_EventScript_FlowerShopSign
+@sign FloaromaTown_EventScript_MeadowSign
+@sign FloaromaTown_EventScript_TownSign
+@grid
+TTTTTTTTTTTTTTTTTT......TTTTTTTT
+TTTTTTTTTTTTTTTTTT......TTTTTTTT
+TTTTTTTTTTTTTTTTTTTT..TTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTT..TTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTWWTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTT##TTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
+TT##TTf.f....f.f....f.f....f.fTT
+TTWWTTf....f.f....f.f....f.f..TT
+..f.f....f.ff...f.f....f.f....TT
+f.f....f.f....f.f....f.f....f.TT
+f....f.f....f.f....f.ff...f.f.TT
+...f.f......f....f.f....f.f...TT
+.f.f....f......f.f....f.f....fTT
+.f....f.f....f.f..#####....f.fTT
+....f.f....f.f....#####..f.f..TT
+..f.f....f.f....f.#####f.f....TT
+f.f....f.f....f.f.#####f....f.TT
+f....f.f..####f..S.#E#....f.f.TT
+...f.f....####ff.f.f....f.ff..TT
+.f.f....f.####ff.f....f.f....fTT
+.f....f.f.#D##.f....f.f....f.fTT
+....f.f....=.f....f.fff####f.STT
+..f.f....f===.....f..ff####...TT
+f.f....f.f===.f......f.#A##.f.TT
+f....f.f..===.f....f.f..=.f.f.F#
+...f.f....===S.=============...f
+.f.f....ff===..=============.f.f
+.f....f.ff===f.=============.f..
+....f.ff..===f....f.f....f.f....
+..f.f....f===.#####....####...F#
+f.f....f.f===.#####..f.####.f.TT
+f....f.f..===.#####f.f.####.f.TT
+...f.f....===.##B##f...#C##...TT
+.f.f....f.===..f.f....f.f....fTT
+.ff...f.f.===f.f....f.f....f.fTT
+....f.f....f.f....f.f....f.f..TT
+TTTTTTTT.f.f..TTTTTTTTTTTTTTTTTT
+TTTTTTTT.#...#TTTTTTTTTTTTTTTTTT

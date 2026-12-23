@@ -52,6 +52,29 @@ const struct Tileset gTileset_Petalburg =
     .callback = InitTilesetAnim_Petalburg,
 };
 
+
+const struct Tileset gTileset_SinnohCliffs =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SinnohCliffs,
+    .palettes = gTilesetPalettes_SinnohCliffs,
+    .metatiles = gMetatiles_SinnohCliffs,
+    .metatileAttributes = gMetatileAttributes_SinnohCliffs,
+    .callback = InitTilesetAnim_Petalburg,
+};
+
+const struct Tileset gTileset_SinnohBattleTerrain =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SinnohBattleTerrain,
+    .palettes = gTilesetPalettes_SinnohBattleTerrain,
+    .metatiles = gMetatiles_SinnohBattleTerrain,
+    .metatileAttributes = gMetatileAttributes_SinnohBattleTerrain,
+    .callback = InitTilesetAnim_Petalburg,
+};
+
 const struct Tileset gTileset_Rustboro =
 {
     .isCompressed = TRUE,
@@ -140,6 +163,17 @@ const struct Tileset gTileset_Lilycove =
     .callback = InitTilesetAnim_Lilycove,
 };
 
+const struct Tileset gTileset_Sunyshore =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Sunyshore,
+    .palettes = gTilesetPalettes_Sunyshore,
+    .metatiles = gMetatiles_Sunyshore,
+    .metatileAttributes = gMetatileAttributes_Sunyshore,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_Mossdeep =
 {
     .isCompressed = TRUE,
@@ -171,6 +205,28 @@ const struct Tileset gTileset_Pacifidlog =
     .metatiles = gMetatiles_Pacifidlog,
     .metatileAttributes = gMetatileAttributes_Pacifidlog,
     .callback = InitTilesetAnim_Pacifidlog,
+};
+
+const struct Tileset gTileset_SpearPillar =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SpearPillar,
+    .palettes = gTilesetPalettes_SpearPillar,
+    .metatiles = gMetatiles_SpearPillar,
+    .metatileAttributes = gMetatileAttributes_SpearPillar,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_SpearPillarRuins =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SpearPillarRuins,
+    .palettes = gTilesetPalettes_SpearPillarRuins,
+    .metatiles = gMetatiles_SpearPillarRuins,
+    .metatileAttributes = gMetatileAttributes_SpearPillarRuins,
+    .callback = NULL,
 };
 
 const struct Tileset gTileset_Sootopolis =
@@ -248,6 +304,17 @@ const struct Tileset gTileset_Cave =
     .metatiles = gMetatiles_Cave,
     .metatileAttributes = gMetatileAttributes_Cave,
     .callback = InitTilesetAnim_Cave,
+};
+
+const struct Tileset gTileset_DistortionWorld =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_DistortionWorld,
+    .palettes = gTilesetPalettes_DistortionWorld,
+    .metatiles = gMetatiles_DistortionWorld,
+    .metatileAttributes = gMetatileAttributes_DistortionWorld,
+    .callback = NULL,
 };
 
 const struct Tileset gTileset_PokemonSchool =

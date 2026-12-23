@@ -928,6 +928,30 @@ static const struct SpriteFrameImage sPicTable_Maxie[] = {
     overworld_ascending_frames(gObjectEventPic_Maxie, 2, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_Cyrus[] = {
+    overworld_ascending_frames(gObjectEventPic_Cyrus, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_GalacticGruntM[] = {
+    overworld_ascending_frames(gObjectEventPic_GalacticGruntM, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_GalacticGruntF[] = {
+    overworld_ascending_frames(gObjectEventPic_GalacticGruntF, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_CommanderMars[] = {
+    overworld_ascending_frames(gObjectEventPic_CommanderMars, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_CommanderJupiter[] = {
+    overworld_ascending_frames(gObjectEventPic_CommanderJupiter, 2, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_CommanderSaturn[] = {
+    overworld_ascending_frames(gObjectEventPic_CommanderSaturn, 2, 4),
+};
+
 static const struct SpriteFrameImage sPicTable_KyogreFront[] = {
     overworld_frame(gObjectEventPic_KyogreOld, 4, 4, 0),
     overworld_frame(gObjectEventPic_KyogreOld, 4, 4, 0),

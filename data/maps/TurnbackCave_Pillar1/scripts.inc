@@ -1,0 +1,3 @@
+TurnbackCave_Pillar1_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, TurnbackCave_Common_OnTransitionPillar
+	.byte 0

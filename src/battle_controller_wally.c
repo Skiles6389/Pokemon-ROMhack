@@ -127,6 +127,15 @@ static void WallyBufferRunCommand(enum BattlerId battler)
 
 static void WallyHandleActions(enum BattlerId battler)
 {
+    // Dawn/Lucas Route 202 catch demo (and FRLG Old Man): throw a ball immediately.
+    // Wally still attacks twice first with a weak Zigzagoon; Dawn was using the player's
+    // starter and KOing Bidoof before the ball throw.
+    if (IsRoute202CatchTutorial() && gBattleStruct->wallyBattleState < 3)
+    {
+        gBattleStruct->wallyBattleState = 3;
+        gBattleStruct->wallyWaitFrames = B_WAIT_TIME_LONG;
+    }
+
     switch (gBattleStruct->wallyBattleState)
     {
     case 0:
@@ -282,14 +291,16 @@ void WallyBufferExecCompleted(enum BattlerId battler)
 
 static void WallyHandleDrawTrainerPic(enum BattlerId battler)
 {
-    BtlController_HandleDrawTrainerPic(battler, TRAINER_PIC_WALLY, FALSE,
-                                       80, 80 + 4 * (8 - GetTrainerBackPicCoords(TRAINER_PIC_WALLY)->size),
+    u16 picId = GetCatchTutorialTrainerPic();
+
+    BtlController_HandleDrawTrainerPic(battler, picId, FALSE,
+                                       80, 80 + 4 * (8 - GetTrainerBackPicCoords(picId)->size),
                                        30);
 }
 
 static void WallyHandleTrainerSlide(enum BattlerId battler)
 {
-    BtlController_HandleTrainerSlide(battler, TRAINER_PIC_WALLY);
+    BtlController_HandleTrainerSlide(battler, GetCatchTutorialTrainerPic());
 }
 
 #undef sSpeedX
@@ -315,7 +326,7 @@ static void WallyHandleChooseAction(enum BattlerId battler)
         ActionSelectionDestroyCursorAt(i);
 
     ActionSelectionCreateCursorAt(gActionSelectionCursor[battler], 0);
-    BattleStringExpandPlaceholdersToDisplayedString(gText_WhatWillWallyDo);
+    BattleStringExpandPlaceholdersToDisplayedString(GetCatchTutorialActionPrompt());
     BattlePutTextOnWindow(gDisplayedStringBattle, B_WIN_ACTION_PROMPT);
 }
 

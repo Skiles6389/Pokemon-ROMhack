@@ -1,0 +1,53 @@
+# Route203 — Platinum-exact layout (Jubilife seam rows 22-23)
+# Shapes derived from the Platinum layout; tiles are Emerald General + secondary metatiles.
+# Legend: T tree . grass , tall grass = path/road ~ water L ledge F fence f flowers : sand P pave
+#         S sign K shrub l lamp W walk-in exit; letters = building doors (@stamp); @bldg = stretched facade
+@compiler platinum
+@name Route203
+@layout LAYOUT_ROUTE203
+@width 64
+@height 32
+@style route_rustboro
+@allow_singles 1
+@primary gTileset_General
+# General-only terrain; Rustboro secondary so the Jubilife strip seen from the route is drawn correctly
+@secondary gTileset_Rustboro
+@connection left MAP_JUBILIFE_CITY 0
+@warp MAP_OREBURGH_GATE_1F 3
+@sign Route203_EventScript_GateSign
+@sign Route203_EventScript_TipsWest
+@sign Route203_EventScript_TipsEast
+@sign Route203_EventScript_JubilifeSign
+@grid
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTRRRRRRRRRRRRRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTRRRRRRRRRRRRRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTRRRRRRRRRRRRRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTRRRRRRRRRRRRRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTRRRRRRRRRRRRRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTRRRRRRRRRRRRRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTRRRRRRRRRRRRRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTRRRRRRRRRRRRRRRRRRRRR
+TTTTff..........ffTTTT#TTTTTT..,,,,RRTTTTTTRRRRRRRRRRRRRRRRRRRRR
+TTTTf.............TTTT#TTTTTT...,,,..,,,,,,,,,,,,,,RRRRRRRRRRRRR
+TTTT...............fff#TTTTTT........,,,,,,,,,,,,,.....RRRRRRRRR
+TTTT................ff#TTTTTT~~~~~~RR,,,,,,,,,,,....S..RRRRRRRRR
+TTTT,,,,TT...TTTT....f#..f.ff~~~~~~RR,,,,,,,,,,,..====.#RRRRRRRR
+TTTT,,,,TT...TTTT.....#......~~~~~~RR,,,,,,,,,,,..====W#RRRRRRRR
+TTTT,,,,TT...TTTT.....#..S..f~~~~~~RR,,,,,,,,,,,..====.#RRRRRRRR
+TTTT,,,,TT...TTTT.....#......~~~~~~RR,,,,,,,,,,,..===..RRRRRRRRR
+TTTT,,,,TT...TTTT.....#....,,,,,,,,RR,,,,,,,,,S...,,,..RRRRRRRRR
+TTTT,,,,TT...TTTTLLLLL#...,,...,.,,RR,,,,,,,,,....,,,..RRRRRRRRR
+TTTT,,................#....TTTTT#,,RR.....,,....TT,,,..RRRRRRRRR
+TTTT..................#....TTTTT#,,RRLLLLLLLLLLLTT,,,..RRRRRRRRR
+FFFF....S.............#....,,,..,,,...==========,,,,,..RRRRRRRRR
+KK........................,,,,...,,...==========,,,,,..RRRRRRRRR
+..........................,,.....,,...==========,,,,,..RRRRRRRRR
+.........................,,,,.....,RR..........,,,,,,..RRRRRRRRR
+KK.......................,,,,,.,,,,RRTTTTTTTTTTTTTTTTTTRRRRRRRRR
+FFFFFFFFFFFFFFFFFFFFFF#TTTTTTTTT#TTRRTTTTTTTTTTTTTTTTTTRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTTTTTTTTTTTTTRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTTTTTTTTTTTTTRRRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTTTTTTTTTTTTTTTRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTTTTTTTTTTTTTTTRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTTTTTTTTTTTTTTTRRRRRRR
+TTTTTTTTTTTTTTTTTTTTTT#TTTTTTTTT#TTRRTTTTTTTTTTTTTTTTTTTTRRRRRRR

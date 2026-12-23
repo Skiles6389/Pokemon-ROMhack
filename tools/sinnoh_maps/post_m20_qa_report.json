@@ -1,0 +1,1062 @@
+{
+  "fail": 0,
+  "warn": 0,
+  "findings": [],
+  "land": {
+    "TwinleafTown": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 118,
+      "walkable_blocked": 31,
+      "notes": [],
+      "samples": [
+        [
+          8,
+          1,
+          476
+        ],
+        [
+          9,
+          1,
+          477
+        ],
+        [
+          22,
+          1,
+          476
+        ],
+        [
+          23,
+          1,
+          477
+        ],
+        [
+          8,
+          2,
+          468
+        ],
+        [
+          9,
+          2,
+          469
+        ],
+        [
+          22,
+          2,
+          468
+        ],
+        [
+          23,
+          2,
+          469
+        ]
+      ]
+    },
+    "Route201": {
+      "status": "PASS",
+      "size": "64x32",
+      "plat_size": "64x32",
+      "mismatch": 51,
+      "walkable_blocked": 19,
+      "notes": [],
+      "samples": [
+        [
+          50,
+          14,
+          468
+        ],
+        [
+          53,
+          14,
+          469
+        ],
+        [
+          50,
+          15,
+          476
+        ],
+        [
+          53,
+          15,
+          477
+        ],
+        [
+          50,
+          16,
+          468
+        ],
+        [
+          50,
+          17,
+          476
+        ],
+        [
+          53,
+          17,
+          477
+        ],
+        [
+          4,
+          18,
+          468
+        ]
+      ]
+    },
+    "SandgemTown": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 71,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route202": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 85,
+      "walkable_blocked": 64,
+      "notes": [],
+      "samples": [
+        [
+          12,
+          8,
+          468
+        ],
+        [
+          13,
+          8,
+          469
+        ],
+        [
+          14,
+          8,
+          468
+        ],
+        [
+          15,
+          8,
+          469
+        ],
+        [
+          16,
+          8,
+          468
+        ],
+        [
+          17,
+          8,
+          469
+        ],
+        [
+          18,
+          8,
+          468
+        ],
+        [
+          19,
+          8,
+          469
+        ]
+      ]
+    },
+    "JubilifeCity": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 516,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route203": {
+      "status": "PASS",
+      "size": "64x32",
+      "plat_size": "64x32",
+      "mismatch": 124,
+      "walkable_blocked": 107,
+      "notes": [],
+      "samples": [
+        [
+          29,
+          8,
+          469
+        ],
+        [
+          34,
+          8,
+          468
+        ],
+        [
+          29,
+          9,
+          477
+        ],
+        [
+          34,
+          9,
+          476
+        ],
+        [
+          35,
+          9,
+          477
+        ],
+        [
+          36,
+          9,
+          476
+        ],
+        [
+          37,
+          9,
+          477
+        ],
+        [
+          38,
+          9,
+          476
+        ]
+      ]
+    },
+    "OreburghCity": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 1037,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "OreburghGate_1F": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "OreburghGate_B1F": {
+      "status": "PASS",
+      "size": "64x32",
+      "plat_size": "64x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "OreburghMine_B1F": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "OreburghMine_B2F": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route204_South": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route204_North": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 3,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "RavagedPath": {
+      "status": "PASS",
+      "size": "32x64",
+      "plat_size": "32x64",
+      "mismatch": 688,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "FloaromaTown": {
+      "status": "PASS",
+      "size": "32x64",
+      "plat_size": "32x64",
+      "mismatch": 37,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "FloaromaMeadow": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 54,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route205_South": {
+      "status": "PASS",
+      "size": "32x96",
+      "plat_size": "32x96",
+      "mismatch": 29,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "ValleyWindworks_Exterior": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 26,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "EternaForest": {
+      "status": "PASS",
+      "size": "96x96",
+      "plat_size": "96x96",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route205_North": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "EternaCity": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 1139,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route206": {
+      "status": "PASS",
+      "size": "32x128",
+      "plat_size": "32x128",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route207": {
+      "status": "PASS",
+      "size": "64x32",
+      "plat_size": "64x32",
+      "mismatch": 16,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "MtCoronet_1F_South": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route208": {
+      "status": "PASS",
+      "size": "64x32",
+      "plat_size": "64x32",
+      "mismatch": 16,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "HearthomeCity": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 170,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route209": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 1037,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "SolaceonTown": {
+      "status": "PASS",
+      "size": "64x32",
+      "plat_size": "64x32",
+      "mismatch": 104,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route210_South": {
+      "status": "PASS",
+      "size": "32x96",
+      "plat_size": "32x96",
+      "mismatch": 11,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route215": {
+      "status": "PASS",
+      "size": "96x32",
+      "plat_size": "96x32",
+      "mismatch": 34,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "VeilstoneCity": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 199,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route214": {
+      "status": "PASS",
+      "size": "32x96",
+      "plat_size": "32x96",
+      "mismatch": 9,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "ValorLakefront": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 72,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route213": {
+      "status": "PASS",
+      "size": "96x64",
+      "plat_size": "96x64",
+      "mismatch": 87,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PastoriaCity": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 123,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route212_North": {
+      "status": "PASS",
+      "size": "32x96",
+      "plat_size": "32x96",
+      "mismatch": 10,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route212_South": {
+      "status": "PASS",
+      "size": "128x32",
+      "plat_size": "128x32",
+      "mismatch": 13,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "GreatMarsh": {
+      "status": "PASS",
+      "size": "64x96",
+      "plat_size": "64x96",
+      "mismatch": 91,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route210_North": {
+      "status": "PASS",
+      "size": "96x32",
+      "plat_size": "96x32",
+      "mismatch": 24,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "CelesticTown": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 44,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route218": {
+      "status": "PASS",
+      "size": "64x32",
+      "plat_size": "64x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "CanalaveCity": {
+      "status": "PASS",
+      "size": "32x64",
+      "plat_size": "32x64",
+      "mismatch": 54,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "IronIsland": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 23,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route211_East": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 3,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route216": {
+      "status": "PASS",
+      "size": "96x32",
+      "plat_size": "96x32",
+      "mismatch": 10,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route217": {
+      "status": "PASS",
+      "size": "32x128",
+      "plat_size": "32x128",
+      "mismatch": 8,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "LakeValor_Drained": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "SnowpointCity": {
+      "status": "PASS",
+      "size": "32x64",
+      "plat_size": "32x64",
+      "mismatch": 44,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "AcuityLakefront": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "LakeAcuity": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "SpearPillar": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route222": {
+      "status": "PASS",
+      "size": "96x32",
+      "plat_size": "96x32",
+      "mismatch": 45,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "SunyshoreCity": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 71,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "SpearPillar_Distorted": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "DistortionWorld_1F": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "DistortionWorld_B1F": {
+      "status": "PASS",
+      "size": "64x32",
+      "plat_size": "64x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "DistortionWorld_B2F": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "DistortionWorld_B3F": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "DistortionWorld_B4F": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "DistortionWorld_B5F": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 2,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "DistortionWorld_B6F": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "DistortionWorld_B7F": {
+      "status": "PASS",
+      "size": "32x64",
+      "plat_size": "32x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "DistortionWorld_GiratinaRoom": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "DistortionWorld_TurnbackCaveRoom": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route223": {
+      "status": "PASS",
+      "size": "32x128",
+      "plat_size": "32x128",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_Exterior": {
+      "status": "PASS",
+      "size": "32x64",
+      "plat_size": "32x64",
+      "mismatch": 27,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "VictoryRoad_Sinnoh_1F": {
+      "status": "PASS",
+      "size": "64x96",
+      "plat_size": "64x96",
+      "mismatch": 36,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "VictoryRoad_Sinnoh_2F": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 12,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "VictoryRoad_Sinnoh_B1F": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 13,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_AaronsRoom": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_BerthasRoom": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_FlintsRoom": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_LuciansRoom": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_Elevator_ToAaron": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_Elevator_ToBertha": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_Elevator_ToFlint": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_Elevator_ToLucian": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_Elevator_ToCynthia": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "CanalaveCity_Gym": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_Sinnoh_CynthiasRoom": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_Sinnoh_HallOfFame": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "PokemonLeague_Sinnoh_HallwayToHoF": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route224": {
+      "status": "PASS",
+      "size": "64x96",
+      "plat_size": "64x96",
+      "mismatch": 2048,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route225": {
+      "status": "PASS",
+      "size": "64x96",
+      "plat_size": "64x96",
+      "mismatch": 2060,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "FightArea": {
+      "status": "PASS",
+      "size": "64x32",
+      "plat_size": "64x32",
+      "mismatch": 2,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "VictoryRoad_Sinnoh_Room1": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "VictoryRoad_Sinnoh_Room2": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "VictoryRoad_Sinnoh_Room3": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "SurvivalArea": {
+      "status": "PASS",
+      "size": "64x32",
+      "plat_size": "64x32",
+      "mismatch": 12,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route226": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 1052,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route227": {
+      "status": "PASS",
+      "size": "32x96",
+      "plat_size": "32x96",
+      "mismatch": 62,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route228": {
+      "status": "PASS",
+      "size": "32x96",
+      "plat_size": "32x96",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route229": {
+      "status": "PASS",
+      "size": "64x64",
+      "plat_size": "64x64",
+      "mismatch": 1024,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "Route230": {
+      "status": "PASS",
+      "size": "96x32",
+      "plat_size": "96x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "ResortArea": {
+      "status": "PASS",
+      "size": "32x64",
+      "plat_size": "32x64",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "StarkMountain_Outside": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "StarkMountain_Room1": {
+      "status": "PASS",
+      "size": "64x32",
+      "plat_size": "64x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "StarkMountain_Room2": {
+      "status": "PASS",
+      "size": "96x96",
+      "plat_size": "96x96",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    },
+    "StarkMountain_HeatranRoom": {
+      "status": "PASS",
+      "size": "32x32",
+      "plat_size": "32x32",
+      "mismatch": 0,
+      "walkable_blocked": 0,
+      "notes": [],
+      "samples": []
+    }
+  }
+}

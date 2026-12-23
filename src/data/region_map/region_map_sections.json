@@ -514,7 +514,7 @@
     },
     {
       "id": "MAPSEC_METEOR_FALLS2",
-      "name": "METEOR FALLS",
+      "name": "FULLMOON ISLAND",
       "x": 1,
       "y": 2,
       "width": 1,
@@ -570,11 +570,11 @@
     },
     {
       "id": "MAPSEC_MIRAGE_ISLAND",
-      "name": "MIRAGE ISLAND",
-      "x": 17,
-      "y": 10,
+      "name": "SNOWPOINT CITY",
+      "x": 3,
+      "y": 6,
       "width": 1,
-      "height": 1
+      "height": 2
     },
     {
       "id": "MAPSEC_CAVE_OF_ORIGIN",
@@ -586,7 +586,7 @@
     },
     {
       "id": "MAPSEC_SOUTHERN_ISLAND",
-      "name": "SOUTHERN ISLAND",
+      "name": "FUEGO IRONWORKS",
       "x": 12,
       "y": 14,
       "width": 1,
@@ -602,7 +602,7 @@
     },
     {
       "id": "MAPSEC_FIERY_PATH2",
-      "name": "FIERY PATH",
+      "name": "NEWMOON ISLAND",
       "x": 7,
       "y": 3,
       "width": 1,
@@ -618,7 +618,7 @@
     },
     {
       "id": "MAPSEC_JAGGED_PASS2",
-      "name": "JAGGED PASS",
+      "name": "SEABREAK PATH",
       "x": 7,
       "y": 2,
       "width": 1,
@@ -626,7 +626,7 @@
     },
     {
       "id": "MAPSEC_SEALED_CHAMBER",
-      "name": "SEALED CHAMBER",
+      "name": "TURNBACK CAVE",
       "x": 11,
       "y": 10,
       "width": 1,
@@ -1224,7 +1224,7 @@
     },
     {
       "id": "MAPSEC_THREE_ISLE_PORT",
-      "name": "THREE ISLE PORT",
+      "name": "SUNYSHORE CITY",
       "x": 18,
       "y": 13,
       "width": 2,
@@ -1248,7 +1248,7 @@
     },
     {
       "id": "MAPSEC_FIVE_ISLE_MEADOW",
-      "name": "FIVE ISLE MEADOW",
+      "name": "ROUTE 222",
       "x": 17,
       "y": 10,
       "width": 1,
@@ -1264,7 +1264,7 @@
     },
     {
       "id": "MAPSEC_OUTCAST_ISLAND",
-      "name": "OUTCAST ISLAND",
+      "name": "ROUTE 230",
       "x": 15,
       "y": 0,
       "width": 1,
@@ -1272,7 +1272,7 @@
     },
     {
       "id": "MAPSEC_GREEN_PATH",
-      "name": "GREEN PATH",
+      "name": "ROUTE 229",
       "x": 15,
       "y": 3,
       "width": 3,
@@ -1280,7 +1280,7 @@
     },
     {
       "id": "MAPSEC_WATER_PATH",
-      "name": "WATER PATH",
+      "name": "ROUTE 228",
       "x": 18,
       "y": 3,
       "width": 1,
@@ -1288,7 +1288,7 @@
     },
     {
       "id": "MAPSEC_RUIN_VALLEY",
-      "name": "RUIN VALLEY",
+      "name": "ROUTE 227",
       "x": 16,
       "y": 7,
       "width": 2,
@@ -1304,7 +1304,7 @@
     },
     {
       "id": "MAPSEC_CANYON_ENTRANCE",
-      "name": "CANYON ENTRANCE",
+      "name": "ROUTE 226",
       "x": 5,
       "y": 9,
       "width": 1,
@@ -1312,7 +1312,7 @@
     },
     {
       "id": "MAPSEC_SEVAULT_CANYON",
-      "name": "SEVAULT CANYON",
+      "name": "ROUTE 225",
       "x": 6,
       "y": 9,
       "width": 1,
@@ -1320,7 +1320,7 @@
     },
     {
       "id": "MAPSEC_TANOBY_RUINS",
-      "name": "TANOBY RUINS",
+      "name": "ROUTE 223",
       "x": 3,
       "y": 12,
       "width": 7,
@@ -1328,7 +1328,7 @@
     },
     {
       "id": "MAPSEC_SEVII_ISLE_22",
-      "name": "SEVII ISLE 22",
+      "name": "ROUTE 216",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1336,7 +1336,7 @@
     },
     {
       "id": "MAPSEC_SEVII_ISLE_23",
-      "name": "SEVII ISLE 23",
+      "name": "ROUTE 217",
       "x": 3,
       "y": 14,
       "width": 6,
@@ -1344,7 +1344,7 @@
     },
     {
       "id": "MAPSEC_SEVII_ISLE_24",
-      "name": "SEVII ISLE 24",
+      "name": "ACUITY LAKEFRONT",
       "x": 2,
       "y": 12,
       "width": 1,
@@ -1360,7 +1360,7 @@
     },
     {
       "id": "MAPSEC_MT_EMBER",
-      "name": "MT. EMBER",
+      "name": "STARK MOUNTAIN",
       "x": 2,
       "y": 3,
       "width": 1,
@@ -1368,7 +1368,7 @@
     },
     {
       "id": "MAPSEC_BERRY_FOREST",
-      "name": "BERRY FOREST",
+      "name": "SPEAR PILLAR",
       "x": 14,
       "y": 12,
       "width": 1,
@@ -1376,7 +1376,7 @@
     },
     {
       "id": "MAPSEC_ICEFALL_CAVE",
-      "name": "ICEFALL CAVE",
+      "name": "DISTORTION WORLD",
       "x": 3,
       "y": 4,
       "width": 1,
@@ -1384,7 +1384,7 @@
     },
     {
       "id": "MAPSEC_ROCKET_WAREHOUSE",
-      "name": "ROCKET WAREHOUSE",
+      "name": "HALL OF ORIGIN",
       "x": 17,
       "y": 11,
       "width": 1,
@@ -1392,7 +1392,7 @@
     },
     {
       "id": "MAPSEC_TRAINER_TOWER_2",
-      "name": "TRAINER TOWER",
+      "name": "OLD CHATEAU",
       "name_clone": true,
       "x": 5,
       "y": 6,
@@ -1401,7 +1401,7 @@
     },
     {
       "id": "MAPSEC_DOTTED_HOLE",
-      "name": "DOTTED HOLE",
+      "name": "SOLACEON RUINS",
       "x": 16,
       "y": 8,
       "width": 1,
@@ -1409,7 +1409,7 @@
     },
     {
       "id": "MAPSEC_LOST_CAVE",
-      "name": "LOST CAVE",
+      "name": "WAYWARD CAVE",
       "x": 18,
       "y": 9,
       "width": 1,
@@ -1417,7 +1417,7 @@
     },
     {
       "id": "MAPSEC_PATTERN_BUSH",
-      "name": "PATTERN BUSH",
+      "name": "AMITY SQUARE",
       "x": 17,
       "y": 3,
       "width": 1,
@@ -1425,7 +1425,7 @@
     },
     {
       "id": "MAPSEC_ALTERING_CAVE_FRLG",
-      "name": "ALTERING CAVE",
+      "name": "GREAT MARSH",
       "x": 15,
       "y": 0,
       "width": 1,
@@ -1433,7 +1433,7 @@
     },
     {
       "id": "MAPSEC_TANOBY_CHAMBERS",
-      "name": "TANOBY CHAMBERS",
+      "name": "LAKE ACUITY",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1449,9 +1449,9 @@
     },
     {
       "id": "MAPSEC_TANOBY_KEY",
-      "name": "TANOBY KEY",
-      "x": 6,
-      "y": 9,
+      "name": "ROUTE 219",
+      "x": 18,
+      "y": 1,
       "width": 1,
       "height": 1
     },
@@ -1465,7 +1465,7 @@
     },
     {
       "id": "MAPSEC_MONEAN_CHAMBER",
-      "name": "MONEAN CHAMBER",
+      "name": "CANALAVE CITY",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1473,7 +1473,7 @@
     },
     {
       "id": "MAPSEC_LIPTOO_CHAMBER",
-      "name": "LIPTOO CHAMBER",
+      "name": "ROUTE 218",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1481,7 +1481,7 @@
     },
     {
       "id": "MAPSEC_WEEPTH_CHAMBER",
-      "name": "WEEPTH CHAMBER",
+      "name": "IRON ISLAND",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1489,7 +1489,7 @@
     },
     {
       "id": "MAPSEC_DILFORD_CHAMBER",
-      "name": "DILFORD CHAMBER",
+      "name": "SNOWPOINT TEMPLE",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1497,7 +1497,7 @@
     },
     {
       "id": "MAPSEC_SCUFIB_CHAMBER",
-      "name": "SCUFIB CHAMBER",
+      "name": "FIGHT AREA",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1505,7 +1505,7 @@
     },
     {
       "id": "MAPSEC_RIXY_CHAMBER",
-      "name": "RIXY CHAMBER",
+      "name": "SURVIVAL AREA",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1513,7 +1513,7 @@
     },
     {
       "id": "MAPSEC_VIAPOIS_CHAMBER",
-      "name": "VIAPOIS CHAMBER",
+      "name": "RESORT AREA",
       "x": 9,
       "y": 12,
       "width": 1,
@@ -1521,7 +1521,7 @@
     },
     {
       "id": "MAPSEC_EMBER_SPA",
-      "name": "EMBER SPA"
+      "name": "ROUTE 224"
     },
     {
       "id": "MAPSEC_SPECIAL_AREA",
@@ -1553,11 +1553,19 @@
     },
     {
       "id": "MAPSEC_BIRTH_ISLAND",
-      "name": "BIRTH ISLAND"
+      "name": "ROUTE 220",
+      "x": 18,
+      "y": 2,
+      "width": 2,
+      "height": 1
     },
     {
       "id": "MAPSEC_FARAWAY_ISLAND",
-      "name": "FARAWAY ISLAND"
+      "name": "ROUTE 221",
+      "x": 20,
+      "y": 2,
+      "width": 3,
+      "height": 1
     },
     {
       "id": "MAPSEC_ARTISAN_CAVE",
@@ -1569,7 +1577,7 @@
     },
     {
       "id": "MAPSEC_MARINE_CAVE",
-      "name": "MARINE CAVE"
+      "name": "SPRING PATH"
     },
     {
       "id": "MAPSEC_UNDERWATER_MARINE_CAVE",
@@ -1577,7 +1585,7 @@
     },
     {
       "id": "MAPSEC_TERRA_CAVE",
-      "name": "TERRA CAVE"
+      "name": "SENDOFF SPRING"
     },
     {
       "id": "MAPSEC_UNDERWATER_105",
@@ -1621,7 +1629,11 @@
     },
     {
       "id": "MAPSEC_NAVEL_ROCK",
-      "name": "NAVEL ROCK"
+      "name": "PAL PARK",
+      "x": 23,
+      "y": 2,
+      "width": 1,
+      "height": 1
     },
     {
       "id": "MAPSEC_TRAINER_HILL",
@@ -1630,6 +1642,234 @@
       "y": 4,
       "width": 1,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_TWINLEAF_TOWN",
+      "name": "TWINLEAF TOWN",
+      "x": 17,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_ROUTE_201",
+      "name": "ROUTE 201"
+    },
+    {
+      "id": "MAPSEC_LAKE_VERITY",
+      "name": "LAKE VERITY"
+    },
+    {
+      "id": "MAPSEC_SANDGEM_TOWN",
+      "name": "SANDGEM TOWN",
+      "x": 18,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_ROUTE_202",
+      "name": "ROUTE 202"
+    },
+    {
+      "id": "MAPSEC_JUBILIFE_CITY",
+      "name": "JUBILIFE CITY",
+      "x": 19,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_ROUTE_203",
+      "name": "ROUTE 203"
+    },
+    {
+      "id": "MAPSEC_OREBURGH_GATE",
+      "name": "OREBURGH GATE"
+    },
+    {
+      "id": "MAPSEC_OREBURGH_CITY",
+      "name": "OREBURGH CITY",
+      "x": 20,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_OREBURGH_MINE",
+      "name": "OREBURGH MINE"
+    },
+    {
+      "id": "MAPSEC_ROUTE_204",
+      "name": "ROUTE 204"
+    },
+    {
+      "id": "MAPSEC_RAVAGED_PATH",
+      "name": "RAVAGED PATH"
+    },
+    {
+      "id": "MAPSEC_FLOAROMA_TOWN",
+      "name": "FLOAROMA TOWN",
+      "x": 21,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FLOAROMA_MEADOW",
+      "name": "FLOAROMA MEADOW"
+    },
+    {
+      "id": "MAPSEC_ROUTE_205",
+      "name": "ROUTE 205"
+    },
+    {
+      "id": "MAPSEC_VALLEY_WINDWORKS",
+      "name": "VALLEY WINDWORKS"
+    },
+    {
+      "id": "MAPSEC_ETERNA_FOREST",
+      "name": "ETERNA FOREST"
+    },
+    {
+      "id": "MAPSEC_ETERNA_CITY",
+      "name": "ETERNA CITY",
+      "x": 22,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_GALACTIC_ETERNA",
+      "name": "BATTLEGROUND"
+    },
+    {
+      "id": "MAPSEC_ROUTE_206",
+      "name": "ROUTE 206"
+    },
+    {
+      "id": "MAPSEC_WAYWARD_CAVE",
+      "name": "FLOWER PARADISE"
+    },
+    {
+      "id": "MAPSEC_ROUTE_207",
+      "name": "ROUTE 207"
+    },
+    {
+      "id": "MAPSEC_MT_CORONET",
+      "name": "MT. CORONET"
+    },
+    {
+      "id": "MAPSEC_ROUTE_211",
+      "name": "ROUTE 211"
+    },
+    {
+      "id": "MAPSEC_ROUTE_208",
+      "name": "ROUTE 208"
+    },
+    {
+      "id": "MAPSEC_HEARTHOME_GATE",
+      "name": "HEARTHOME GATE"
+    },
+    {
+      "id": "MAPSEC_HEARTHOME_CITY",
+      "name": "HEARTHOME CITY",
+      "x": 23,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_ROUTE_209_GATE",
+      "name": "ROUTE 209 GATE"
+    },
+    {
+      "id": "MAPSEC_ROUTE_209",
+      "name": "ROUTE 209"
+    },
+    {
+      "id": "MAPSEC_LOST_TOWER",
+      "name": "LOST TOWER"
+    },
+    {
+      "id": "MAPSEC_SOLACEON_TOWN",
+      "name": "SOLACEON TOWN",
+      "x": 24,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_ROUTE_210",
+      "name": "ROUTE 210"
+    },
+    {
+      "id": "MAPSEC_CELESTIC_TOWN",
+      "name": "CELESTIC TOWN",
+      "x": 0,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_ROUTE_215",
+      "name": "ROUTE 215"
+    },
+    {
+      "id": "MAPSEC_VEILSTONE_GATE",
+      "name": "VEILSTONE GATE"
+    },
+    {
+      "id": "MAPSEC_VEILSTONE_CITY",
+      "name": "VEILSTONE CITY",
+      "x": 25,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_VEILSTONE_GYM",
+      "name": "VEILSTONE GYM"
+    },
+    {
+      "id": "MAPSEC_GALACTIC_WAREHOUSE",
+      "name": "GALACTIC WAREHOUSE"
+    },
+    {
+      "id": "MAPSEC_ROUTE_214",
+      "name": "ROUTE 214"
+    },
+    {
+      "id": "MAPSEC_VALOR_LAKEFRONT",
+      "name": "VALOR LAKEFRONT"
+    },
+    {
+      "id": "MAPSEC_ROUTE_212",
+      "name": "ROUTE 212"
+    },
+    {
+      "id": "MAPSEC_ROUTE_213",
+      "name": "ROUTE 213"
+    },
+    {
+      "id": "MAPSEC_PASTORIA_CITY",
+      "name": "PASTORIA CITY",
+      "x": 26,
+      "y": 0,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_PASTORIA_GYM",
+      "name": "PASTORIA GYM"
+    },
+    {
+      "id": "MAPSEC_GREAT_MARSH_GATE",
+      "name": "GREAT MARSH GATE"
+    },
+    {
+      "id": "MAPSEC_LAKE_VALOR",
+      "name": "LAKE VALOR"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "fail": 0,
+  "pass": 2,
+  "results": [
+    {
+      "name": "SandgemTown",
+      "status": "PASS",
+      "issues": [],
+      "bad_cells": 0,
+      "bad_ids": {},
+      "secondary": "gTileset_Petalburg",
+      "samples": []
+    },
+    {
+      "name": "TwinleafTown",
+      "status": "PASS",
+      "issues": [],
+      "bad_cells": 0,
+      "bad_ids": {},
+      "secondary": "gTileset_Petalburg",
+      "samples": []
+    }
+  ],
+  "threshold": 0.5
+}

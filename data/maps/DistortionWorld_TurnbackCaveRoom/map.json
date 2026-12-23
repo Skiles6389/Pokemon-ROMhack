@@ -1,0 +1,64 @@
+{
+  "id": "MAP_DISTORTION_WORLD_TURNBACK_CAVE_ROOM",
+  "name": "DistortionWorld_TurnbackCaveRoom",
+  "layout": "LAYOUT_DISTORTION_WORLD_TURNBACK_CAVE_ROOM",
+  "music": "MUS_PL_DISTORTION_WORLD",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_DISTORTION_WORLD",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
+      "x": 11,
+      "y": 7,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DistortionWorld_TurnbackCaveRoom_EventScript_Cynthia",
+      "flag": "0",
+      "local_id": "LOCALID_DW_TC_CYNTHIA"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 25,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_GRISEOUS_ORB",
+      "script": "DistortionWorld_TurnbackCaveRoom_EventScript_Orb",
+      "flag": "FLAG_TEMP_1"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 9,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_DISTORTION_WORLD_GIRATINA_ROOM",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 28,
+      "y": 13,
+      "elevation": 0,
+      "dest_map": "MAP_SPEAR_PILLAR",
+      "dest_warp_id": "2"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

@@ -1,0 +1,52 @@
+
+# Route205_North — Platinum-exact layout (Eterna City east seam).
+# Rustboro secondary so the Eterna connection band is drawable; General terrain.
+# The forest gate is a walk-in dark doorway at the top of the path (north-facing so the
+# Emerald door landing walks the player out).
+@compiler platinum
+@name Route205_North
+@layout LAYOUT_ROUTE205_NORTH
+@width 32
+@height 32
+@style route_rustboro
+@allow_singles 1
+@primary gTileset_General
+@secondary gTileset_Rustboro
+@connection right MAP_ETERNA_CITY 0
+@warp MAP_ETERNA_FOREST 2
+@warp MAP_ETERNA_FOREST 3
+@sign Route205_North_EventScript_ForestSign
+@sign Route205_North_EventScript_EternaSign
+@grid
+TTTTTTTTRRRRRRRRRRRRRRRRRRRRRRRR
+TTTTTTTTRRRRRRRRRRRRRRRRRRRRRRRR
+TTTTTTTTRRRRRRRRRRRRRRRRRRRRRRRR
+TTTTTTTTRRRRRRRRRRRRRRRRRRRRRRRR
+TTTTTTTTRRRRRRRRRRRRRRRRRRRRRRRR
+TTTTTTTT,,,,,,,,,RRRRRRRRRRRRRRR
+TTTTTTTT,,,,,,,,,RRRRRRRRRRRRRRR
+TTTTTTTT,,,,,,,,,RRRR,,,,RRRRRRR
+TTTTTT,,,,,,,,,,,,,.......,,,.RR
+TTTTTT,,,,,,,,,,,..........,,,RR
+TTTTTT,,,,,,,,,,,~~~~~~~~...,,RR
+TTTTWWS,,,,,,,,,,~~~~~~~~.##,,RR
+TTTT===,,,,,,,,,,~~~~~~~~.##,,RR
+TTTT===,,,,,,,,,,~~~~~~~~.....RR
+TTTT===.,TTTTTTTT~~~~~~~~,,,..RR
+TTTT===..TTTTTTTT~~~~~~~~,,,,...
+TTTT===f.~~~~~~~~~~~~~~~~,,,....
+TTTT===ff~~~~~~~~~~~~~~~~,,,....
+TTTT=====..........~~~~~~,,.....
+TTTT=====..........~~~~~~,......
+TTT.=====..........~~~~~~S......
+TTT.....f~~~~~~~.........====...
+RRRRRR...~~~~~~~.........====...
+RRRRRR...~~~~~~~.........====...
+RRRRRR...~~~~~~~~~~~~~~~~f......
+RRRRRR...~~~~~~~~~~~~~~~~f....RR
+RRRRRRRR.~~~~~~~~~~~~~~~~.....RR
+RRRRRRRR.~~~~~~~~~~~~~~~~.....RR
+RRRRRRRRRRRRRRRRRR~~~~~~~.....RR
+RRRRRRRRRRRRRRRRRR............RR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR

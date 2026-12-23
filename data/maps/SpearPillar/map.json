@@ -1,0 +1,159 @@
+{
+  "id": "MAP_SPEAR_PILLAR",
+  "name": "SpearPillar",
+  "layout": "LAYOUT_SPEAR_PILLAR",
+  "music": "MUS_PL_SPEAR_PILLAR",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_SPEAR_PILLAR",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": false,
+  "allow_escaping": true,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_CYRUS",
+      "x": 14,
+      "y": 16,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SpearPillar_EventScript_Cyrus",
+      "flag": "FLAG_HIDE_SPEAR_PILLAR_CYRUS",
+      "local_id": "LOCALID_SPEAR_PILLAR_CYRUS"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_COMMANDER_MARS",
+      "x": 16,
+      "y": 18,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SpearPillar_EventScript_Mars",
+      "flag": "FLAG_HIDE_SPEAR_PILLAR_SUPPORT",
+      "local_id": "LOCALID_SPEAR_PILLAR_MARS"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_COMMANDER_JUPITER",
+      "x": 12,
+      "y": 18,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SpearPillar_EventScript_Jupiter",
+      "flag": "FLAG_HIDE_SPEAR_PILLAR_SUPPORT",
+      "local_id": "LOCALID_SPEAR_PILLAR_JUPITER"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BOY_3",
+      "x": 14,
+      "y": 21,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SpearPillar_EventScript_Barry",
+      "flag": "FLAG_HIDE_SPEAR_PILLAR_SUPPORT",
+      "local_id": "LOCALID_SPEAR_PILLAR_BARRY"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_GALACTIC_GRUNT_M",
+      "x": 16,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SpearPillar_EventScript_GruntM",
+      "flag": "FLAG_HIDE_SPEAR_PILLAR_SUPPORT",
+      "local_id": "LOCALID_SPEAR_PILLAR_GRUNT_M"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_GALACTIC_GRUNT_F",
+      "x": 13,
+      "y": 31,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SpearPillar_EventScript_GruntF",
+      "flag": "FLAG_HIDE_SPEAR_PILLAR_SUPPORT",
+      "local_id": "LOCALID_SPEAR_PILLAR_GRUNT_F"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SCIENTIST_1",
+      "x": 14,
+      "y": 24,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SpearPillar_EventScript_LookerIdle",
+      "flag": "FLAG_HIDE_SPEAR_PILLAR_LOOKER",
+      "local_id": "LOCALID_SPEAR_PILLAR_LOOKER"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 14,
+      "y": 35,
+      "elevation": 0,
+      "dest_map": "MAP_MT_CORONET_PEAK",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 15,
+      "y": 35,
+      "elevation": 0,
+      "dest_map": "MAP_MT_CORONET_PEAK",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 14,
+      "y": 13,
+      "elevation": 0,
+      "dest_map": "MAP_DISTORTION_WORLD_1F",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 14,
+      "y": 12,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SpearPillar_EventScript_DistortionClosed"
+    },
+    {
+      "type": "sign",
+      "x": 15,
+      "y": 12,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SpearPillar_EventScript_DistortionClosed"
+    }
+  ]
+}

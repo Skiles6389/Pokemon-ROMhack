@@ -1,0 +1,634 @@
+{
+  "id": "MAP_HEARTHOME_CITY",
+  "name": "HearthomeCity",
+  "layout": "LAYOUT_HEARTHOME_CITY",
+  "music": "MUS_PL_HEARTHOME",
+  "night_music": "MUS_PL_HEARTHOME_NIGHT",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_HEARTHOME_CITY",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_CITY",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_HEARTHOME_BARRY",
+      "graphics_id": "OBJ_EVENT_GFX_WALLY",
+      "x": 8,
+      "y": 54,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_Barry",
+      "flag": "FLAG_HIDE_HEARTHOME_BARRY"
+    },
+    {
+      "local_id": "LOCALID_HEARTHOME_KEIRA",
+      "graphics_id": "OBJ_EVENT_GFX_BEAUTY",
+      "x": 22,
+      "y": 53,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_Keira",
+      "flag": "FLAG_HIDE_HEARTHOME_CITY_KEIRA"
+    },
+    {
+      "local_id": "LOCALID_HEARTHOME_BUNEARY",
+      "graphics_id": "OBJ_EVENT_GFX_SKITTY",
+      "x": 22,
+      "y": 53,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_Buneary",
+      "flag": "FLAG_HIDE_HEARTHOME_CITY_BUNEARY"
+    },
+    {
+      "local_id": "LOCALID_HEARTHOME_GYM_GUIDE",
+      "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT",
+      "x": 51,
+      "y": 26,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_GymGuide",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_FISHERMAN",
+      "x": 39,
+      "y": 42,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_Fisherman",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_POKEFAN_M",
+      "x": 29,
+      "y": 51,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 2,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_PokefanM1",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BEAUTY",
+      "x": 51,
+      "y": 38,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_BreederF1",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_TWIN",
+      "x": 52,
+      "y": 38,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_Baby1",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BOY_1",
+      "x": 43,
+      "y": 22,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 2,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_BreederM1",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_POKEFAN_F",
+      "x": 43,
+      "y": 32,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_PokefanF",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ARTIST",
+      "x": 22,
+      "y": 33,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_MrGoods",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_5",
+      "x": 28,
+      "y": 32,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 2,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_BattleGirl1",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_5",
+      "x": 15,
+      "y": 42,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_BattleGirl2",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_HIKER",
+      "x": 10,
+      "y": 22,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_Hiker1",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ZIGZAGOON_1",
+      "x": 10,
+      "y": 23,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_Pachirisu",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_POKEFAN_M",
+      "x": 57,
+      "y": 54,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_PokefanM2",
+      "flag": "FLAG_HIDE_HEARTHOME_CITY_ROUTE_209_BLOCKADE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_HIKER",
+      "x": 57,
+      "y": 55,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_Hiker2",
+      "flag": "FLAG_HIDE_HEARTHOME_CITY_ROUTE_209_BLOCKADE"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_HIKER",
+      "x": 53,
+      "y": 53,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_Hiker3",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BEAUTY",
+      "x": 15,
+      "y": 29,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_BreederF2",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT",
+      "x": 24,
+      "y": 17,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 2,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_BlackBelt1",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_TWIN",
+      "x": 25,
+      "y": 43,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_Baby2",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BOY_1",
+      "x": 26,
+      "y": 43,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_BreederM2",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ARTIST",
+      "x": 35,
+      "y": 36,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 2,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_Artist",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT",
+      "x": 54,
+      "y": 27,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "HearthomeCity_EventScript_BlackBelt2",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 17,
+      "y": 25,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_POKEMON_CENTER_1F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 22,
+      "y": 25,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_BEBES_HOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 51,
+      "y": 25,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_GYM",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 29,
+      "y": 38,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_MART",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 40,
+      "y": 38,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_POKEMON_FAN_CLUB",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 12,
+      "y": 37,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_FOREIGN_BUILDING",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 31,
+      "y": 19,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_CONTEST_LOBBY",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 10,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_AMITY_SQUARE_WEST_GATE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 11,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_AMITY_SQUARE_WEST_GATE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 52,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_AMITY_SQUARE_EAST_GATE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 53,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_AMITY_SQUARE_EAST_GATE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 6,
+      "y": 54,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE208_HEARTHOME_GATE",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 6,
+      "y": 55,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE208_HEARTHOME_GATE",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 57,
+      "y": 54,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_ROUTE209_GATE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 57,
+      "y": 55,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_ROUTE209_GATE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 10,
+      "y": 57,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_ROUTE212_GATE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 11,
+      "y": 57,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_ROUTE212_GATE",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 24,
+      "y": 38,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_POFFIN_HOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 46,
+      "y": 38,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_SOUTHEAST_HOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 38,
+      "y": 25,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_NORTHEAST_HOUSE",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 54,
+      "elevation": 0,
+      "var": "VAR_HEARTHOME_CITY_STATE",
+      "var_value": "0",
+      "script": "HearthomeCity_EventScript_BarryTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 55,
+      "elevation": 0,
+      "var": "VAR_HEARTHOME_CITY_STATE",
+      "var_value": "0",
+      "script": "HearthomeCity_EventScript_BarryTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 53,
+      "elevation": 0,
+      "var": "VAR_HEARTHOME_CITY_STATE",
+      "var_value": "0",
+      "script": "HearthomeCity_EventScript_BarryTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 53,
+      "elevation": 0,
+      "var": "VAR_HEARTHOME_CITY_STATE",
+      "var_value": "1",
+      "script": "HearthomeCity_EventScript_KeiraTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 54,
+      "elevation": 0,
+      "var": "VAR_HEARTHOME_CITY_STATE",
+      "var_value": "1",
+      "script": "HearthomeCity_EventScript_KeiraTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 55,
+      "elevation": 0,
+      "var": "VAR_HEARTHOME_CITY_STATE",
+      "var_value": "1",
+      "script": "HearthomeCity_EventScript_KeiraTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 56,
+      "elevation": 0,
+      "var": "VAR_HEARTHOME_CITY_STATE",
+      "var_value": "1",
+      "script": "HearthomeCity_EventScript_KeiraTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 57,
+      "elevation": 0,
+      "var": "VAR_HEARTHOME_CITY_STATE",
+      "var_value": "1",
+      "script": "HearthomeCity_EventScript_KeiraTrigger"
+    }
+  ],
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 22,
+      "y": 9,
+      "elevation": 3,
+      "item": "ITEM_BIG_MUSHROOM",
+      "flag": "FLAG_HIDDEN_ITEM_HEARTHOME_BIG_MUSHROOM"
+    },
+    {
+      "type": "sign",
+      "x": 13,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "HearthomeCity_EventScript_SignAmityWest"
+    },
+    {
+      "type": "sign",
+      "x": 50,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "HearthomeCity_EventScript_SignAmityEast"
+    },
+    {
+      "type": "sign",
+      "x": 28,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "HearthomeCity_EventScript_ContestSign"
+    },
+    {
+      "type": "sign",
+      "x": 47,
+      "y": 25,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "HearthomeCity_EventScript_GymSign"
+    },
+    {
+      "type": "sign",
+      "x": 38,
+      "y": 38,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "HearthomeCity_EventScript_FanClubSign"
+    },
+    {
+      "type": "sign",
+      "x": 22,
+      "y": 39,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "HearthomeCity_EventScript_PoffinSign"
+    },
+    {
+      "type": "sign",
+      "x": 33,
+      "y": 51,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "HearthomeCity_EventScript_CitySign"
+    },
+    {
+      "type": "sign",
+      "x": 13,
+      "y": 52,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "HearthomeCity_EventScript_SignWest"
+    },
+    {
+      "type": "sign",
+      "x": 50,
+      "y": 53,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "HearthomeCity_EventScript_SignEast"
+    }
+  ]
+}

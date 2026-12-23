@@ -1,0 +1,52 @@
+{
+  "id": "MAP_SENDOFF_SPRING",
+  "name": "SendoffSpring",
+  "layout": "LAYOUT_SENDOFF_SPRING",
+  "music": "MUS_PL_LAKE",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_SENDOFF_SPRING",
+  "requires_flash": false,
+  "weather": "WEATHER_FOG_HORIZONTAL",
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 12,
+      "y": 56,
+      "elevation": 0,
+      "dest_map": "MAP_SPRING_PATH",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 13,
+      "y": 56,
+      "elevation": 0,
+      "dest_map": "MAP_SPRING_PATH",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 31,
+      "y": 16,
+      "elevation": 0,
+      "dest_map": "MAP_TURNBACK_CAVE_ENTRANCE",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 31,
+      "y": 15,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SendoffSpring_EventScript_CaveSign"
+    }
+  ]
+}

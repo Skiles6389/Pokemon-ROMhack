@@ -1,0 +1,49 @@
+# Route211West — Eterna side to the Mt. Coronet entrance.
+# Shared drawable tilesets with Eterna City (General + Rustboro).
+# Cave door patched to 0x0A7 (MB_NON_ANIMATED_DOOR).
+@compiler platinum
+@name Route211_West
+@layout LAYOUT_ROUTE211_WEST
+@width 32
+@height 32
+@style route_rustboro
+@allow_singles 1
+@primary gTileset_General
+@secondary gTileset_Rustboro
+@connection left MAP_ETERNA_CITY 0
+@warp MAP_MT_CORONET_ROUTE211_WEST 0
+@sign Route211_West_EventScript_EternaSign
+@sign Route211_West_EventScript_CoronetSign
+@grid
+RRRRRRRRRRRRRRRR#~~~RRRRRR#RRRRR
+RRRRRRRRRRRRRRRR#~~~RRRRRR#RRRRR
+RRRRRRRRRRRRRRRR#~~~RRRRRR#RRRRR
+RRRRRRRRRRRRRRRR#~~~RRRRRR#RRRRR
+RRRRRRRRRRRRRRRR#~~~RRRRRR#RRRRR
+RRRRRRRRRRRRRRRR#~~~RRRRRR#RRRRR
+RRRRRRRRRRRRRRRR#~~~RRRRRR#RRRRR
+RR,,RRRRRRR#RRRR#~~~RRRRRR#RRRRR
+RR,,RRRRRRR#RRRR#~~R#RR##R#RRRRR
+RR,.,RRRRRR#RRRR#~~#.R#..R#RRRRR
+RR,,,RRRRRR#RRRR#~~#.R#..R#RRRRR
+RR,,,,,RRRR#RRR.#~~#.R#..R#RRRRR
+RR,,.,,RRRR#RRR.............RRRR
+RR,,,,,,,.,#RRR...f.........RRRR
+RR,,,,,,,,,#RRR.#~~#.R#RRR#.RRRR
+RR,,,,,,,,,#RRR.#~~#.R#RR##.RRRR
+RR,,,,,,,,,#RRR.#~~R#R#R#....RRR
+RR,,,,,,,,,#RRR.#~~~RR#R#....RRR
+RR,,,,,,,,,#RRR.#~~~RR#R#....RRR
+=S,,,,,,,,,#RRR=#R~~RR#R#==S=#RR
+==,,,,,,,,,=================W#RR
+==,,,,,,,,,==================#RR
+==,,,,,,,,,#RRRR=#~~RR#R#====RRR
+....,.,.,,,#RRRR.#~~RR#R#...,RRR
+RRRRRRRRRRR#RRRRR#~~RR#R#..,,RRR
+RRRRRRRRRRRRRRRRR#~~RR#R#RRRRRRR
+RRRRRRRRRRRRRRRRR#~~RR#R#RRRRRRR
+RRRRRRRRRRRRRRRRR#~~RR#R#RRRRRRR
+RRRRRRRRRRRRRRRRR#~~RR#R#RRRRRRR
+RRRRRRRRRRRRRRRRR#~~RR#R#RRRRRRR
+RRRRRRRRRRRRRRRRR#~~RR#R#RRRRRRR
+RRRRRRRRRRRRRRRRR#~~RR#R#RRRRRRR

@@ -1,0 +1,15 @@
+SnowpointCity_PokemonCenter_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SnowpointCity_PokemonCenter_1F_OnTransition
+	.byte 0
+
+SnowpointCity_PokemonCenter_1F_OnTransition::
+	setrespawn HEAL_LOCATION_SNOWPOINT_CITY
+	end
+
+SnowpointCity_PokemonCenter_1F_EventScript_Nurse::
+	setvar VAR_0x800B, LOCALID_SNOWPOINT_NURSE
+	call Common_EventScript_PkmnCenterNurse
+	waitmessage
+	waitbuttonpress
+	release
+	end

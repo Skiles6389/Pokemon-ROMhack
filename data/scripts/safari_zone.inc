@@ -1,4 +1,6 @@
 SafariZone_EventScript_OutOfBallsMidBattle::
+	specialvar VAR_RESULT, IsPlayerInGreatMarsh
+	goto_if_eq VAR_RESULT, TRUE, SafariZone_EventScript_OutOfBallsMidBattleGreatMarsh
 #if IS_FRLG
 	setvar VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 3
 #else
@@ -12,7 +14,15 @@ SafariZone_EventScript_OutOfBallsMidBattle::
 #endif
 	end
 
+SafariZone_EventScript_OutOfBallsMidBattleGreatMarsh::
+	setvar VAR_SAFARI_ZONE_STATE, 1
+	special ExitSafariMode
+	setwarp MAP_PASTORIA_CITY_GREAT_MARSH_GATE, 6, 4
+	end
+
 SafariZone_EventScript_Exit::
+	specialvar VAR_RESULT, IsPlayerInGreatMarsh
+	goto_if_eq VAR_RESULT, TRUE, SafariZone_EventScript_ExitGreatMarsh
 #if IS_FRLG
 	setvar VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 1
 #else
@@ -24,6 +34,13 @@ SafariZone_EventScript_Exit::
 #else
 	warp MAP_ROUTE121_SAFARI_ZONE_ENTRANCE, 2, 5
 #endif
+	waitstate
+	end
+
+SafariZone_EventScript_ExitGreatMarsh::
+	setvar VAR_SAFARI_ZONE_STATE, 1
+	special ExitSafariMode
+	warp MAP_PASTORIA_CITY_GREAT_MARSH_GATE, 6, 4
 	waitstate
 	end
 

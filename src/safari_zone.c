@@ -10,6 +10,7 @@
 #include "string_util.h"
 #include "tv.h"
 #include "constants/game_stat.h"
+#include "constants/region_map_sections.h"
 #include "field_screen_effect.h"
 
 struct PokeblockFeeder
@@ -64,6 +65,11 @@ void EnterSafariMode(void)
         gSafariZoneStepCounter = 500;
     sSafariZoneCaughtMons = 0;
     sSafariZonePkblkUses = 0;
+}
+
+bool32 IsPlayerInGreatMarsh(void)
+{
+    return (gMapHeader.regionMapSectionId == MAPSEC_GREAT_MARSH);
 }
 
 void ExitSafariMode(void)

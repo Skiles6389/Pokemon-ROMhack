@@ -932,6 +932,8 @@ static void PlayerNotOnBikeMoving(enum Direction direction, u16 heldKeys)
     {
         if (ObjectMovingOnRockStairs(&gObjectEvents[gPlayerAvatar.objectEventId], direction))
             PlayerWalkSlowStairs(direction);
+        else if (MetatileBehavior_IsDeepMudOrSnow(gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior))
+            PlayerWalkSlow(direction); // Sinnoh deep mud / deep snow
         else
             PlayerWalkNormal(direction);
     }
