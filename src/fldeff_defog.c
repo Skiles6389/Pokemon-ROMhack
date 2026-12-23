@@ -31,7 +31,9 @@ bool32 SetUpFieldMove_Defog(void)
 
 static void FieldCallback_Defog(void)
 {
-    gFieldEffectArguments[0] = GetCursorSelectionMonId();
+    u8 monId = GetCursorSelectionMonId();
+    gSpecialVar_Result = monId;
+    gFieldEffectArguments[0] = monId;
     ScriptContext_SetupScript(EventScript_UseDefog);
 }
 
