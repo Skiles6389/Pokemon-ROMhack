@@ -1,6 +1,7 @@
-"""Platinum sequences converted for the Twinleaf -> Oreburgh demo.
+"""Platinum sequences converted for the full Sinnoh/Platinum soundtrack.
 (SDAT symbol, mus_pl_<name>, mid2agb master volume)"""
 SONGS = [
+    # --- Original 40 tracks (Twinleaf -> Oreburgh + core battle/jingles) ---
     ('SEQ_TITLE00', 'title', 127),
     ('SEQ_OPENING', 'rowan', 127),
     ('SEQ_TOWN01_D', 'twinleaf', 127),
@@ -41,11 +42,89 @@ SONGS = [
     ('SEQ_FANFA1', 'level_up', 127),
     ('SEQ_SHINKA', 'evolution', 127),
     ('SEQ_FANFA5', 'evolved', 127),
+
+    # --- Priority 1: Boss, Legendary, Victory & Facility themes ---
+    ('SEQ_BA_GINGA3', 'vs_galactic_commander', 127),
+    ('SEQ_BA_AKAGI', 'vs_cyrus', 127),
+    ('SEQ_BA_TENNO', 'vs_elite_four', 127),
+    ('SEQ_BA_CHANP', 'vs_champion', 127),
+    ('SEQ_BA_DPOKE1', 'vs_lake_trio', 127),
+    ('SEQ_BA_DPOKE2', 'vs_dialga_palkia', 127),
+    ('SEQ_PL_BA_GIRA', 'vs_giratina', 127),
+    ('SEQ_BA_SECRET1', 'vs_legend', 127),
+    ('SEQ_BA_SECRET2', 'vs_arceus', 127),
+    ('SEQ_PL_BA_REGI', 'vs_regi', 127),
+    ('SEQ_PL_BA_BRAIN', 'vs_frontier_brain', 127),
+    ('SEQ_WINCHAMP', 'victory_champion', 127),
+    ('SEQ_WINTENNO', 'victory_elite_four', 127),
+    ('SEQ_WINGINGA', 'victory_galactic', 127),
+    ('SEQ_BF_TOWWER', 'battle_tower', 127),
+    ('SEQ_BLD_DENDO', 'hall_of_fame', 127),
+
+    # --- Priority 2: Overworld Towns & Cities (Day / Night) ---
+    ('SEQ_TOWN03_D', 'floaroma', 127),
+    ('SEQ_TOWN03_N', 'floaroma_night', 127),
+    ('SEQ_CITY04_D', 'eterna', 127),
+    ('SEQ_CITY04_N', 'eterna_night', 127),
+    ('SEQ_CITY05_D', 'hearthome', 127),
+    ('SEQ_CITY05_N', 'hearthome_night', 127),
+    ('SEQ_CITY06_D', 'solaceon', 127),
+    ('SEQ_CITY06_N', 'solaceon_night', 127),
+    ('SEQ_CITY07_D', 'veilstone', 127),
+    ('SEQ_CITY07_N', 'veilstone_night', 127),
+    ('SEQ_CITY02_D', 'canalave', 127),
+    ('SEQ_CITY02_N', 'canalave_night', 127),
+    ('SEQ_CITY09_D', 'snowpoint', 127),
+    ('SEQ_CITY09_N', 'snowpoint_night', 127),
+    ('SEQ_CITY08_D', 'sunyshore', 127),
+    ('SEQ_CITY08_N', 'sunyshore_night', 127),
+    ('SEQ_CITY10_D', 'pokemon_league', 127),
+    ('SEQ_CITY10_N', 'pokemon_league_night', 127),
+    ('SEQ_CITY11_D', 'fight_area', 127),
+    ('SEQ_CITY11_N', 'fight_area_night', 127),
+    ('SEQ_TOWN07_D', 'valor_lakefront', 127),
+    ('SEQ_TOWN07_N', 'valor_lakefront_night', 127),
+
+    # --- Priority 2: Overworld Routes (Day / Night) ---
+    ('SEQ_ROAD_C_D', 'route205', 127),
+    ('SEQ_ROAD_C_N', 'route205_night', 127),
+    ('SEQ_ROAD_D_D', 'route206', 127),
+    ('SEQ_ROAD_D_N', 'route206_night', 127),
+    ('SEQ_ROAD_E_D', 'route209', 127),
+    ('SEQ_ROAD_E_N', 'route209_night', 127),
+    ('SEQ_ROAD_F_D', 'route210', 127),
+    ('SEQ_ROAD_F_N', 'route210_night', 127),
+    ('SEQ_ROAD_SNOW_D', 'route216', 127),
+    ('SEQ_ROAD_SNOW_N', 'route216_night', 127),
+    ('SEQ_TOWN06_D', 'route225', 127),
+    ('SEQ_TOWN06_N', 'route225_night', 127),
+    ('SEQ_ROAD_BZA_D', 'route228', 127),
+    ('SEQ_ROAD_BZA_N', 'route228_night', 127),
+
+    # --- Priority 2: Dungeons, Buildings & Travel ---
+    ('SEQ_D_01', 'eterna_forest', 127),
+    ('SEQ_D_02', 'solaceon_ruins', 127),
+    ('SEQ_D_03', 'victory_road', 127),
+    ('SEQ_D_06', 'stark_mountain', 127),
+    ('SEQ_D_MOUNT1', 'mt_coronet', 127),
+    ('SEQ_D_MOUNT2', 'spear_pillar', 127),
+    ('SEQ_PL_D_GIRATINA', 'distortion_world', 127),
+    ('SEQ_D_RYAYHY', 'old_chateau', 127),
+    ('SEQ_D_AGITO', 'galactic_hq', 127),
+    ('SEQ_D_GINLOBBY', 'galactic_building', 127),
+    ('SEQ_D_KOUEN', 'amity_square', 127),
+    ('SEQ_D_SAFARI', 'great_marsh', 127),
+    ('SEQ_D_LEAGUE', 'league_interior', 127),
+    ('SEQ_BLD_GAME', 'game_corner', 127),
+    ('SEQ_BLD_CON', 'contest_hall', 127),
+    ('SEQ_NAMINORI', 'surf', 127),
+    ('SEQ_BICYCLE', 'bicycle', 127),
 ]
 
 # Per-song gain over the DS mix (see convert_platinum_music.SONG_GAIN), measured in mGBA so
 # field music sits near -23 dBFS RMS, encounters near -21 and battles near -20 like Emerald's
 # own BGM. Songs whose loudest track is already at full volume stay quieter (no clipping).
+# Newly added tracks default to SONG_GAIN (2.25) in convert_platinum_music.py.
 SONG_GAINS = {
     'title': 1.001,
     'rowan': 0.861,
@@ -81,5 +160,5 @@ SONG_GAINS = {
     'victory_wild': 1.763,
     'victory_trainer': 1.406,
     'victory_gym_leader': 1.443,
-    'evolution': 2.1
+    'evolution': 2.1,
 }
