@@ -42,12 +42,44 @@ SunyshoreCity_Text_Sailor2:
 	.string "The current on Route 223 is not a rumor.$"
 
 SunyshoreCity_EventScript_Jasmine::
-	msgbox SunyshoreCity_Text_Jasmine, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_HM_WATERFALL, SunyshoreCity_EventScript_JasmineAfter
+	goto_if_unset FLAG_BADGE08_GET, SunyshoreCity_EventScript_JasmineBeforeBadge
+	msgbox SunyshoreCity_Text_JasmineOfferWaterfall, MSGBOX_DEFAULT
+	giveitem ITEM_HM_WATERFALL
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_HM_WATERFALL
+	msgbox SunyshoreCity_Text_JasmineAfter, MSGBOX_DEFAULT
+	release
+	end
+
+SunyshoreCity_EventScript_JasmineBeforeBadge::
+	msgbox SunyshoreCity_Text_Jasmine, MSGBOX_DEFAULT
+	release
+	end
+
+SunyshoreCity_EventScript_JasmineAfter::
+	msgbox SunyshoreCity_Text_JasmineAfter, MSGBOX_DEFAULT
+	release
 	end
 
 SunyshoreCity_Text_Jasmine:
 	.string "The lamp in Vista Lighthouse is older\n"
-	.string "than the panels, but it still does the hard work.$"
+	.string "than the panels, but it still does the hard work.\p"
+	.string "Come back after you earn Sunyshore's\n"
+	.string "badge. I saved a useful HM for you.$"
+
+SunyshoreCity_Text_JasmineOfferWaterfall:
+	.string "That shine on your case... you bested\n"
+	.string "VOLKNER and won the Beacon Badge.\p"
+	.string "North of this beach, steep falls guard\n"
+	.string "the League approach. Please take this.$"
+
+SunyshoreCity_Text_JasmineAfter:
+	.string "HM07 Waterfall lets a steady partner\n"
+	.string "climb straight up roaring cascades.\p"
+	.string "Safe seas on Route 223, challenger.$"
 
 SunyshoreCity_EventScript_Flint::
 	msgbox SunyshoreCity_Text_Flint, MSGBOX_NPC
