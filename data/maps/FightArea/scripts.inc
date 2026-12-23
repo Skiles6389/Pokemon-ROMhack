@@ -119,12 +119,33 @@ FightArea_Text_BattleGirl1:
 	.string "waves look scared of me.$"
 
 FightArea_EventScript_Sailor2::
-	msgbox FightArea_Text_Sailor2, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox FightArea_Text_Sailor2OfferFerry, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FightArea_EventScript_Sailor2Decline
+	msgbox FightArea_Text_Sailor2Depart, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_SNOWPOINT_CITY, 13, 50
+	waitstate
+	release
+	end
+
+FightArea_EventScript_Sailor2Decline::
+	msgbox FightArea_Text_Sailor2, MSGBOX_DEFAULT
+	release
 	end
 
 FightArea_Text_Sailor2:
 	.string "I tie the boats up at the pier. Nobody\n"
 	.string "asks me to battle, which is lovely.$"
+
+FightArea_Text_Sailor2OfferFerry:
+	.string "Heading back to mainland Sinnoh?\n"
+	.string "Want a ride on the Snowpoint ferry?$"
+
+FightArea_Text_Sailor2Depart:
+	.string "All aboard! Next stop, Snowpoint\n"
+	.string "Harbor. Mind the cold spray!$"
 
 FightArea_EventScript_BlackBelt1::
 	msgbox FightArea_Text_BlackBelt1, MSGBOX_NPC

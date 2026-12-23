@@ -3,17 +3,35 @@ SnowpointCity_MapScripts::
 	.byte 0
 
 SnowpointCity_OnTransition::
-	goto_if_set FLAG_BADGE07_GET, SnowpointCity_EventScript_HideTempleGuard
+	goto_if_set FLAG_SYS_NATIONAL_DEX, SnowpointCity_EventScript_HideTempleGuard
+	clearflag FLAG_HIDE_SNOWPOINT_TEMPLE_GUARD
 	end
 
 SnowpointCity_EventScript_HideTempleGuard::
 	setflag FLAG_HIDE_SNOWPOINT_TEMPLE_GUARD
 	end
 
-@ TODO(m67): Platinum opens Snowpoint Temple for Regigigas after the National Dex, not only badge 7. Badge 7 currently hides the gate so the warp stub is reachable.
-
 SnowpointCity_EventScript_HarborSailor::
-	msgbox SnowpointCity_Text_HarborSailor, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, SnowpointCity_EventScript_HarborSailorClosed
+	msgbox SnowpointCity_Text_HarborSailorOfferFerry, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SnowpointCity_EventScript_HarborSailorDecline
+	msgbox SnowpointCity_Text_HarborSailorDepart, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_FIGHT_AREA, 12, 19
+	waitstate
+	release
+	end
+
+SnowpointCity_EventScript_HarborSailorClosed::
+	msgbox SnowpointCity_Text_HarborSailor, MSGBOX_DEFAULT
+	release
+	end
+
+SnowpointCity_EventScript_HarborSailorDecline::
+	msgbox SnowpointCity_Text_HarborSailorDecline, MSGBOX_DEFAULT
+	release
 	end
 
 SnowpointCity_EventScript_SkierTalk::
@@ -65,7 +83,20 @@ SnowpointCity_EventScript_CitySign::
 
 SnowpointCity_Text_HarborSailor:
 	.string "Ships sleep under a crust of frost.\n"
-	.string "We chip the dock clear every morning.$"
+	.string "Only League Champions get passage\l"
+	.string "across the northern strait to Fight Area.$"
+
+SnowpointCity_Text_HarborSailorOfferFerry:
+	.string "The northern ferry is thawed and ready\n"
+	.string "for a Champion. Sail to Fight Area?$"
+
+SnowpointCity_Text_HarborSailorDepart:
+	.string "Cast off! Hold your hat across the\n"
+	.string "strait--Fight Area dead ahead!$"
+
+SnowpointCity_Text_HarborSailorDecline:
+	.string "No rush. My boat stays tied to this\n"
+	.string "pier whenever you're ready to sail.$"
 
 SnowpointCity_Text_SkierTalk:
 	.string "The trails above town stay packed all year.\n"
@@ -80,8 +111,9 @@ SnowpointCity_Text_DockWorker:
 	.string "channel ice breaks. Patience is a job.$"
 
 SnowpointCity_Text_TempleGuard:
-	.string "The temple stair is closed to visitors.\n"
-	.string "Earn Snowpoint's badge, then we'll talk.$"
+	.string "The temple stair is sealed to casual\n"
+	.string "visitors. Only a Champion holding the\l"
+	.string "NATIONAL POKéDEX may descend.$"
 
 SnowpointCity_Text_HouseNeighbor:
 	.string "Both of these houses stay warm all winter.\n"

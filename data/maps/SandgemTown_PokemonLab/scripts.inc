@@ -55,8 +55,27 @@ SandgemTown_PokemonLab_EventScript_Leave::
 SandgemTown_PokemonLab_EventScript_Rowan::
 	lock
 	faceplayer
+	goto_if_set FLAG_SYS_NATIONAL_DEX, SandgemTown_PokemonLab_EventScript_RowanNatDexDone
+	goto_if_set FLAG_SYS_GAME_CLEAR, SandgemTown_PokemonLab_EventScript_RowanGiveNatDex
 	goto_if_set FLAG_SYS_POKEDEX_GET, SandgemTown_PokemonLab_EventScript_RowanAfter
 	msgbox SandgemTown_PokemonLab_Text_RowanWait, MSGBOX_DEFAULT
+	release
+	end
+
+SandgemTown_PokemonLab_EventScript_RowanGiveNatDex::
+	msgbox SandgemTown_PokemonLab_Text_RowanNatDexIntro, MSGBOX_DEFAULT
+	playfanfare MUS_OBTAIN_ITEM
+	message SandgemTown_PokemonLab_Text_UpgradedNatDex
+	waitmessage
+	waitfanfare
+	setflag FLAG_SYS_NATIONAL_DEX
+	special EnableNationalPokedex
+	msgbox SandgemTown_PokemonLab_Text_RowanNatDexDone, MSGBOX_DEFAULT
+	release
+	end
+
+SandgemTown_PokemonLab_EventScript_RowanNatDexDone::
+	msgbox SandgemTown_PokemonLab_Text_RowanNatDexDone, MSGBOX_DEFAULT
 	release
 	end
 
@@ -118,3 +137,18 @@ SandgemTown_PokemonLab_Text_AssistantLater:
 SandgemTown_PokemonLab_Text_Machine:
 	.string "A heavy machine hums. Whatever\n"
 	.string "it measures, it doesn't say.$"
+
+SandgemTown_PokemonLab_Text_RowanNatDexIntro:
+	.string "ROWAN: Hm! A League Champion returns\n"
+	.string "to my lab with a well-worn POKéDEX.\p"
+	.string "Sinnoh is only one corner of the\n"
+	.string "field. Let me expand your catalog.$"
+
+SandgemTown_PokemonLab_Text_UpgradedNatDex:
+	.string "{PLAYER}'s POKéDEX was upgraded\n"
+	.string "to the NATIONAL MODE!$"
+
+SandgemTown_PokemonLab_Text_RowanNatDexDone:
+	.string "ROWAN: With the NATIONAL POKéDEX,\n"
+	.string "Snowpoint Temple and the northern\l"
+	.string "ferry to Fight Area await your study.$"
