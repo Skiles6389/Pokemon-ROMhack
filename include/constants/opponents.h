@@ -1519,7 +1519,7 @@
 #define TRAINER_ROUTE_228_MEAGAN                     1158 // Sinnoh Battle Zone
 #define TRAINER_ROUTE_228_DAVON                      1159 // Sinnoh Battle Zone
 #define TRAINERS_COUNT_EMERALD     1160
-#define MAX_TRAINERS_COUNT_EMERALD 1024
+#define MAX_TRAINERS_COUNT_EMERALD 1280 // m87: raised from 1024 so trainers 1024..1159 do not alias SYSTEM_FLAGS
 
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

@@ -1388,14 +1388,14 @@
 // See constants/opponents.h (MAX_TRAINERS_COUNT). Values there + TRAINER_FLAGS_START
  // are the defeated-flag IDs. Raising MAX_TRAINERS_COUNT widens this range and
  // shifts SYSTEM_FLAGS / DAILY_FLAGS; FLAGS_COUNT / NUM_FLAG_BYTES grow with it.
- // v0.7: MAX=1024 → TRAINER_FLAGS_END=0x8FF, SYSTEM_FLAGS=0x900 (was 0x85F / 0x860).
+ // m87: MAX=1280 → TRAINER_FLAGS_END=0x9FF, SYSTEM_FLAGS=0xA00 (was 0x8FF / 0x900 at MAX=1024).
 
 #define TRAINER_FLAGS_START                                         0x500
-#define TRAINER_FLAGS_END                                           (TRAINER_FLAGS_START + MAX_TRAINERS_COUNT - 1) // 0x8FF when MAX=1024
+#define TRAINER_FLAGS_END                                           (TRAINER_FLAGS_START + MAX_TRAINERS_COUNT - 1) // 0x9FF when MAX=1280
 
 // System Flags
 
-#define SYSTEM_FLAGS                                   (TRAINER_FLAGS_END + 1) // 0x900 when MAX=1024
+#define SYSTEM_FLAGS                                   (TRAINER_FLAGS_END + 1) // 0xA00 when MAX=1280
 
 #define FLAG_SYS_POKEMON_GET                         (SYSTEM_FLAGS + 0x0) // was FLAG_0x860 at MAX=864
 #define FLAG_SYS_POKEDEX_GET                         (SYSTEM_FLAGS + 0x1)
