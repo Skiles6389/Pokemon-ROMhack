@@ -77,7 +77,7 @@ REQUIRED_SCENES: list[tuple[str, str, int, int]] = [
     ("Route201", "Route201_Movement_BarryRunsAhead15", 15, 24),
     ("Route201", "Route201_Movement_BarryRunsAhead16", 16, 24),
     ("Route201", "Route201_Movement_BarryRunsAhead17", 17, 24),
-    ("VerityLakefront", "VerityLakefront_Movement_BarryEnters", 5, 5),
+    ("VerityLakefront", "VerityLakefront_Movement_BarryEnters", 17, 13),
     # m51 Sandgem tour / Barry bump, Route 202 assistant exit, Jubilife scenes
     ("SandgemTown", "SandgemTown_Movement_AssistantToLab", 8, 13),
     ("SandgemTown", "SandgemTown_Movement_ToMart", 7, 11),
