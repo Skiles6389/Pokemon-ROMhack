@@ -9963,6 +9963,17 @@
       "layout_version": "emerald"
     },
     {
+      "id": "LAYOUT_SNOWPOINT_CITY_GYM",
+      "name": "SnowpointCity_Gym_Layout",
+      "width": 24,
+      "height": 40,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_SootopolisGym",
+      "border_filepath": "data/layouts/SnowpointCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/SnowpointCity_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
       "id": "LAYOUT_PASTORIA_CITY_GREAT_MARSH_GATE",
       "name": "PastoriaCity_GreatMarshGate_Layout",
       "width": 14,
@@ -10716,7 +10727,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_MauvilleGym",
       "border_filepath": "data/layouts/SunyshoreCity_Gym_Room1/border.bin",
       "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Room1/map.bin",
       "layout_version": "emerald"
@@ -10727,7 +10738,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_MauvilleGym",
       "border_filepath": "data/layouts/SunyshoreCity_Gym_Room2/border.bin",
       "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_Room2/map.bin",
       "layout_version": "emerald"
@@ -10738,7 +10749,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_MauvilleGym",
       "border_filepath": "data/layouts/SunyshoreCity_Gym_VolknersRoom/border.bin",
       "blockdata_filepath": "data/layouts/SunyshoreCity_Gym_VolknersRoom/map.bin",
       "layout_version": "emerald"
