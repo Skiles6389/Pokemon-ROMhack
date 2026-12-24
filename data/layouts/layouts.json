@@ -10848,7 +10848,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_EliteFour",
       "border_filepath": "data/layouts/PokemonLeague_Elevator_ToAaron/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_Elevator_ToAaron/map.bin",
       "layout_version": "emerald"
@@ -10903,7 +10903,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_EliteFour",
       "border_filepath": "data/layouts/PokemonLeague_Elevator_ToCynthia/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_Elevator_ToCynthia/map.bin",
       "layout_version": "emerald"
@@ -10925,7 +10925,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_EliteFour",
       "border_filepath": "data/layouts/PokemonLeague_Elevator_ToBertha/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_Elevator_ToBertha/map.bin",
       "layout_version": "emerald"
@@ -10936,7 +10936,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_EliteFour",
       "border_filepath": "data/layouts/PokemonLeague_Elevator_ToFlint/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_Elevator_ToFlint/map.bin",
       "layout_version": "emerald"
@@ -10947,7 +10947,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_EliteFour",
       "border_filepath": "data/layouts/PokemonLeague_Elevator_ToLucian/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_Elevator_ToLucian/map.bin",
       "layout_version": "emerald"
@@ -10969,7 +10969,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_EliteFour",
       "border_filepath": "data/layouts/PokemonLeague_Sinnoh_HallwayToHoF/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_Sinnoh_HallwayToHoF/map.bin",
       "layout_version": "emerald"
