@@ -7185,7 +7185,7 @@
       "width": 32,
       "height": 32,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_CableClub",
       "border_filepath": "data/layouts/PokemonLeague_Sinnoh_HallOfFame/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_Sinnoh_HallOfFame/map.bin",
       "layout_version": "emerald"
@@ -10188,7 +10188,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_GenericBuilding",
+      "secondary_tileset": "gTileset_Shop",
       "border_filepath": "data/layouts/CanalaveCity_Mart/border.bin",
       "blockdata_filepath": "data/layouts/CanalaveCity_Mart/map.bin",
       "layout_version": "emerald"
@@ -10353,7 +10353,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_GenericBuilding",
+      "secondary_tileset": "gTileset_Shop",
       "border_filepath": "data/layouts/SnowpointCity_Mart/border.bin",
       "blockdata_filepath": "data/layouts/SnowpointCity_Mart/map.bin",
       "layout_version": "emerald"
@@ -10584,7 +10584,7 @@
       "width": 10,
       "height": 10,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/Route222_Gate_ToSunyshore/border.bin",
       "blockdata_filepath": "data/layouts/Route222_Gate_ToSunyshore/map.bin",
       "layout_version": "emerald"
@@ -10606,7 +10606,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_GenericBuilding",
+      "secondary_tileset": "gTileset_Shop",
       "border_filepath": "data/layouts/SunyshoreCity_Market/border.bin",
       "blockdata_filepath": "data/layouts/SunyshoreCity_Market/map.bin",
       "layout_version": "emerald"
@@ -10650,7 +10650,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_GenericBuilding",
+      "secondary_tileset": "gTileset_Shop",
       "border_filepath": "data/layouts/SunyshoreCity_Mart/border.bin",
       "blockdata_filepath": "data/layouts/SunyshoreCity_Mart/map.bin",
       "layout_version": "emerald"
@@ -10705,7 +10705,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_GenericBuilding",
+      "secondary_tileset": "gTileset_PokemonCenter",
       "border_filepath": "data/layouts/SunyshoreCity_PokemonCenter_1F/border.bin",
       "blockdata_filepath": "data/layouts/SunyshoreCity_PokemonCenter_1F/map.bin",
       "layout_version": "emerald"
@@ -10716,7 +10716,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_GenericBuilding",
+      "secondary_tileset": "gTileset_Shop",
       "border_filepath": "data/layouts/SunyshoreCity_MarketB/border.bin",
       "blockdata_filepath": "data/layouts/SunyshoreCity_MarketB/map.bin",
       "layout_version": "emerald"
@@ -11035,7 +11035,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_PokemonCenter",
       "border_filepath": "data/layouts/FightArea_PokemonCenter_1F/border.bin",
       "blockdata_filepath": "data/layouts/FightArea_PokemonCenter_1F/map.bin",
       "layout_version": "emerald"
@@ -11046,7 +11046,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/Route225_House/border.bin",
       "blockdata_filepath": "data/layouts/Route225_House/map.bin",
       "layout_version": "emerald"
@@ -11057,7 +11057,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/FightArea_MiddleHouse/border.bin",
       "blockdata_filepath": "data/layouts/FightArea_MiddleHouse/map.bin",
       "layout_version": "emerald"
@@ -11068,7 +11068,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/FightArea_SouthHouse/border.bin",
       "blockdata_filepath": "data/layouts/FightArea_SouthHouse/map.bin",
       "layout_version": "emerald"
@@ -11079,7 +11079,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_Shop",
       "border_filepath": "data/layouts/FightArea_Mart/border.bin",
       "blockdata_filepath": "data/layouts/FightArea_Mart/map.bin",
       "layout_version": "emerald"
@@ -11101,7 +11101,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_PokemonCenter",
       "border_filepath": "data/layouts/SurvivalArea_PokemonCenter_1F/border.bin",
       "blockdata_filepath": "data/layouts/SurvivalArea_PokemonCenter_1F/map.bin",
       "layout_version": "emerald"
@@ -11112,7 +11112,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_Shop",
       "border_filepath": "data/layouts/SurvivalArea_Mart/border.bin",
       "blockdata_filepath": "data/layouts/SurvivalArea_Mart/map.bin",
       "layout_version": "emerald"
@@ -11123,7 +11123,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/SurvivalArea_SouthHouse/border.bin",
       "blockdata_filepath": "data/layouts/SurvivalArea_SouthHouse/map.bin",
       "layout_version": "emerald"
@@ -11134,7 +11134,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/SurvivalArea_NorthHouse/border.bin",
       "blockdata_filepath": "data/layouts/SurvivalArea_NorthHouse/map.bin",
       "layout_version": "emerald"
@@ -11156,7 +11156,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/Route226_House/border.bin",
       "blockdata_filepath": "data/layouts/Route226_House/map.bin",
       "layout_version": "emerald"
@@ -11178,7 +11178,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/Route227_House/border.bin",
       "blockdata_filepath": "data/layouts/Route227_House/map.bin",
       "layout_version": "emerald"
@@ -11200,7 +11200,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/Route228_NorthHouse/border.bin",
       "blockdata_filepath": "data/layouts/Route228_NorthHouse/map.bin",
       "layout_version": "emerald"
@@ -11211,7 +11211,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/Route228_SouthHouse/border.bin",
       "blockdata_filepath": "data/layouts/Route228_SouthHouse/map.bin",
       "layout_version": "emerald"
@@ -11255,7 +11255,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_PokemonCenter",
       "border_filepath": "data/layouts/ResortArea_PokemonCenter_1F/border.bin",
       "blockdata_filepath": "data/layouts/ResortArea_PokemonCenter_1F/map.bin",
       "layout_version": "emerald"
@@ -11266,7 +11266,7 @@
       "width": 10,
       "height": 8,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/ResortArea_House/border.bin",
       "blockdata_filepath": "data/layouts/ResortArea_House/map.bin",
       "layout_version": "emerald"
@@ -11299,7 +11299,7 @@
       "width": 12,
       "height": 10,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/Route228_RockPeakRuins/border.bin",
       "blockdata_filepath": "data/layouts/Route228_RockPeakRuins/map.bin",
       "layout_version": "emerald"
@@ -11530,7 +11530,7 @@
       "width": 12,
       "height": 10,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/CanalaveCity_House2/border.bin",
       "blockdata_filepath": "data/layouts/CanalaveCity_House2/map.bin",
       "layout_version": "emerald"
@@ -11541,7 +11541,7 @@
       "width": 12,
       "height": 10,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/CanalaveCity_House3/border.bin",
       "blockdata_filepath": "data/layouts/CanalaveCity_House3/map.bin",
       "layout_version": "emerald"
@@ -11552,7 +11552,7 @@
       "width": 12,
       "height": 10,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/CanalaveCity_House4/border.bin",
       "blockdata_filepath": "data/layouts/CanalaveCity_House4/map.bin",
       "layout_version": "emerald"
@@ -11563,7 +11563,7 @@
       "width": 12,
       "height": 10,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/CanalaveCity_HarborInn/border.bin",
       "blockdata_filepath": "data/layouts/CanalaveCity_HarborInn/map.bin",
       "layout_version": "emerald"
@@ -11574,7 +11574,7 @@
       "width": 12,
       "height": 10,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_Facility",
+      "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/CanalaveCity_EldritchHouse/border.bin",
       "blockdata_filepath": "data/layouts/CanalaveCity_EldritchHouse/map.bin",
       "layout_version": "emerald"
