@@ -6,6 +6,4 @@ Route213_NorthwestHouse_EventScript_Attendant::
 	end
 
 Route213_NorthwestHouse_Text_Attendant:
-	.string "This spot is still settling in.\n"
-	.string "The door you used will take you\l"
-	.string "straight back outside.$"
+	.string "If you hike east past the hotel cliffs,\nyou can spot footprints along the sand.$"

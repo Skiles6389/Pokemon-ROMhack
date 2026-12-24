@@ -6,6 +6,4 @@ OreburghCity_MiddleHouse_EventScript_Attendant::
 	end
 
 OreburghCity_MiddleHouse_Text_Attendant:
-	.string "This spot is still settling in.\n"
-	.string "The door you used will take you\l"
-	.string "straight back outside.$"
+	.string "My brother works the morning shift down\nin the mine and trains Rock types later.$"

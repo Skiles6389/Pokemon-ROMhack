@@ -29,14 +29,14 @@ IronIsland_B2F_West_EventScript_Npc5::
 	end
 
 IronIsland_B2F_West_EventScript_Npc5_Text:
-	.string "Ore carts still rattle below.$"
+	.string "Heavy iron veins run through these lower\nshafts. Bring sturdy boots and a light!$"
 
 IronIsland_B2F_West_EventScript_Npc6::
 	msgbox IronIsland_B2F_West_EventScript_Npc6_Text, MSGBOX_NPC
 	end
 
 IronIsland_B2F_West_EventScript_Npc6_Text:
-	.string "Ore carts still rattle below.$"
+	.string "Steel-type Pokemon love the damp chill\ndown here, so keep your party ready.$"
 
 IronIsland_B2F_West_EventScript_Tr7::
 	trainerbattle_single TRAINER_HIKER_DAMON_II, IronIsland_B2F_West_EventScript_Tr7_Intro, IronIsland_B2F_West_EventScript_Tr7_Defeat

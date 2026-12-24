@@ -1,7 +1,7 @@
 {
   "id": "MAP_ROUTE213_EAST_HOUSE",
   "name": "Route213_EastHouse",
-  "layout": "LAYOUT_HOUSE1",
+  "layout": "LAYOUT_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE",
   "music": "MUS_PL_VALOR_LAKEFRONT",
   "night_music": "MUS_PL_VALOR_LAKEFRONT_NIGHT",
   "region": "REGION_HOENN",
@@ -17,8 +17,8 @@
   "connections": null,
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_MAN_2",
-      "x": 5,
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_5",
+      "x": 6,
       "y": 4,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",

@@ -6,6 +6,4 @@ Route213_EastHouse_EventScript_Attendant::
 	end
 
 Route213_EastHouse_Text_Attendant:
-	.string "This spot is still settling in.\n"
-	.string "The door you used will take you\l"
-	.string "straight back outside.$"
+	.string "Nothing beats falling asleep to the\nsound of waves rolling onto Route 213.$"

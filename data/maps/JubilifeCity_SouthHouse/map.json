@@ -1,7 +1,7 @@
 {
   "id": "MAP_JUBILIFE_CITY_SOUTH_HOUSE",
   "name": "JubilifeCity_SouthHouse",
-  "layout": "LAYOUT_HOUSE1",
+  "layout": "LAYOUT_HOUSE4",
   "music": "MUS_PL_JUBILIFE",
   "night_music": "MUS_PL_JUBILIFE_NIGHT",
   "region": "REGION_HOENN",
@@ -17,7 +17,7 @@
   "connections": null,
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_MAN_2",
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
       "x": 5,
       "y": 4,
       "elevation": 3,

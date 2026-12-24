@@ -413,8 +413,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 20,
-      "y": 90,
+      "x": 21,
+      "y": 93,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route225_EventScript_SignFightArea"

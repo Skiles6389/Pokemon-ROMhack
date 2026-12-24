@@ -6,6 +6,11 @@ Route213_PastoriaGate_EventScript_Attendant::
 	end
 
 Route213_PastoriaGate_Text_Attendant:
-	.string "This spot is still settling in.\n"
-	.string "The door you used will take you\l"
-	.string "straight back outside.$"
+	.string "Pastoria's marshland lies west of here,\nwhile Route 213 opens onto the shore.$"
+
+Route213_PastoriaGate_EventScript_Traveler::
+	msgbox Route213_PastoriaGate_Text_Traveler, MSGBOX_NPC
+	end
+
+Route213_PastoriaGate_Text_Traveler:
+	.string "Pack an umbrella for Pastoria City,\nand sandals once you hit the beach!$"

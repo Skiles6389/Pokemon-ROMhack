@@ -1,7 +1,7 @@
 {
   "id": "MAP_JUBILIFE_TV_1F",
   "name": "JubilifeTV_1F",
-  "layout": "LAYOUT_HOUSE1",
+  "layout": "LAYOUT_RUSTBORO_CITY_DEVON_CORP_1F",
   "music": "MUS_PL_JUBILIFE",
   "night_music": "MUS_PL_JUBILIFE_NIGHT",
   "region": "REGION_HOENN",
@@ -17,9 +17,9 @@
   "connections": null,
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_MAN_2",
-      "x": 5,
-      "y": 4,
+      "graphics_id": "OBJ_EVENT_GFX_REPORTER_F",
+      "x": 6,
+      "y": 3,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -28,18 +28,31 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "JubilifeTV_1F_EventScript_Attendant",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_CAMERAMAN",
+      "x": 11,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "JubilifeTV_1F_EventScript_Cameraman",
+      "flag": "0"
     }
   ],
   "warp_events": [
     {
-      "x": 3,
+      "x": 5,
       "y": 8,
       "elevation": 0,
       "dest_map": "MAP_JUBILIFE_CITY",
       "dest_warp_id": "1"
     },
     {
-      "x": 4,
+      "x": 6,
       "y": 8,
       "elevation": 0,
       "dest_map": "MAP_JUBILIFE_CITY",
