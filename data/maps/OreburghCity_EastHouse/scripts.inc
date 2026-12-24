@@ -6,6 +6,4 @@ OreburghCity_EastHouse_EventScript_Attendant::
 	end
 
 OreburghCity_EastHouse_Text_Attendant:
-	.string "This spot is still settling in.\n"
-	.string "The door you used will take you\l"
-	.string "straight back outside.$"
+	.string "Coal dust gets on every boot in town,\nbut nobody minds when the furnaces hum.$"

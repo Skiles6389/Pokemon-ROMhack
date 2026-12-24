@@ -6,6 +6,4 @@ JubilifeCity_SouthwestHouse_EventScript_Attendant::
 	end
 
 JubilifeCity_SouthwestHouse_Text_Attendant:
-	.string "This spot is still settling in.\n"
-	.string "The door you used will take you\l"
-	.string "straight back outside.$"
+	.string "My Poketch pedometer hit ten thousand\nsteps just walking laps around town!$"

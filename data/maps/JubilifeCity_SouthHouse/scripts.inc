@@ -6,6 +6,4 @@ JubilifeCity_SouthHouse_EventScript_Attendant::
 	end
 
 JubilifeCity_SouthHouse_Text_Attendant:
-	.string "This spot is still settling in.\n"
-	.string "The door you used will take you\l"
-	.string "straight back outside.$"
+	.string "Living near the south avenue means we\nhear folks heading for Sandgem all day.$"

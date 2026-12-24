@@ -6,6 +6,4 @@ Route213_NortheastHouse_EventScript_Attendant::
 	end
 
 Route213_NortheastHouse_Text_Attendant:
-	.string "This spot is still settling in.\n"
-	.string "The door you used will take you\l"
-	.string "straight back outside.$"
+	.string "We booked this lakeside cottage for the\nbreeze, and stayed for the fresh air.$"

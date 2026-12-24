@@ -6,6 +6,11 @@ JubilifeTV_1F_EventScript_Attendant::
 	end
 
 JubilifeTV_1F_Text_Attendant:
-	.string "This spot is still settling in.\n"
-	.string "The door you used will take you\l"
-	.string "straight back outside.$"
+	.string "Welcome to the Jubilife TV lobby!\nOur evening broadcast goes live soon.$"
+
+JubilifeTV_1F_EventScript_Cameraman::
+	msgbox JubilifeTV_1F_Text_Cameraman, MSGBOX_NPC
+	end
+
+JubilifeTV_1F_Text_Cameraman:
+	.string "We film trainer interviews all around\nSinnoh and edit the reels upstairs.$"
