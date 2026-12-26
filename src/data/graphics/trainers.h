@@ -583,6 +583,20 @@ const union AnimCmd *const sBackAnims_OldManPokedude[] = {
         .animation = anim,                                                                   \
     }}
 
+// m102: original Emerald-style Team Galactic battle sprites (edited from Emerald front pics).
+const u32 gTrainerFrontPic_GalacticGruntM[] = INCGFX_U32("graphics/trainers/front_pics/galactic_grunt_m.png", ".4bpp.smol");
+const u16 gTrainerPalette_GalacticGruntM[] = INCGFX_U16("graphics/trainers/front_pics/galactic_grunt_m.png", ".gbapal");
+const u32 gTrainerFrontPic_GalacticGruntF[] = INCGFX_U32("graphics/trainers/front_pics/galactic_grunt_f.png", ".4bpp.smol");
+const u16 gTrainerPalette_GalacticGruntF[] = INCGFX_U16("graphics/trainers/front_pics/galactic_grunt_f.png", ".gbapal");
+const u32 gTrainerFrontPic_GalacticMars[] = INCGFX_U32("graphics/trainers/front_pics/galactic_mars.png", ".4bpp.smol");
+const u16 gTrainerPalette_GalacticMars[] = INCGFX_U16("graphics/trainers/front_pics/galactic_mars.png", ".gbapal");
+const u32 gTrainerFrontPic_GalacticJupiter[] = INCGFX_U32("graphics/trainers/front_pics/galactic_jupiter.png", ".4bpp.smol");
+const u16 gTrainerPalette_GalacticJupiter[] = INCGFX_U16("graphics/trainers/front_pics/galactic_jupiter.png", ".gbapal");
+const u32 gTrainerFrontPic_GalacticSaturn[] = INCGFX_U32("graphics/trainers/front_pics/galactic_saturn.png", ".4bpp.smol");
+const u16 gTrainerPalette_GalacticSaturn[] = INCGFX_U16("graphics/trainers/front_pics/galactic_saturn.png", ".gbapal");
+const u32 gTrainerFrontPic_GalacticCyrus[] = INCGFX_U32("graphics/trainers/front_pics/galactic_cyrus.png", ".4bpp.smol");
+const u16 gTrainerPalette_GalacticCyrus[] = INCGFX_U16("graphics/trainers/front_pics/galactic_cyrus.png", ".gbapal");
+
 const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
 {
     [TRAINER_PIC_NONE] =
@@ -1225,5 +1239,29 @@ const struct TrainerPicInfo gTrainerPicInfo[TRAINER_PIC_COUNT] =
     [TRAINER_PIC_PAINTER_FRLG] =
     {
         .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_PainterFrlg, gTrainerPalette_PainterFrlg),
+    },
+    [TRAINER_PIC_GALACTIC_GRUNT_M] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_GalacticGruntM, gTrainerPalette_GalacticGruntM),
+    },
+    [TRAINER_PIC_GALACTIC_GRUNT_F] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_GalacticGruntF, gTrainerPalette_GalacticGruntF),
+    },
+    [TRAINER_PIC_GALACTIC_MARS] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_GalacticMars, gTrainerPalette_GalacticMars),
+    },
+    [TRAINER_PIC_GALACTIC_JUPITER] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_GalacticJupiter, gTrainerPalette_GalacticJupiter),
+    },
+    [TRAINER_PIC_GALACTIC_SATURN] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_GalacticSaturn, gTrainerPalette_GalacticSaturn),
+    },
+    [TRAINER_PIC_GALACTIC_CYRUS] =
+    {
+        .frontPic = TRAINER_FRONT_PIC(gTrainerFrontPic_GalacticCyrus, gTrainerPalette_GalacticCyrus),
     },
 };

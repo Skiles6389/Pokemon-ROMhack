@@ -61,13 +61,13 @@ STEP_DELTA = {
 # Must-check cutscenes: (map, movement_label, start_x, start_y)
 # Covers the post-Barry “three of them” meetup + leave.
 REQUIRED_SCENES: list[tuple[str, str, int, int]] = [
-    ("Route201", "Route201_Movement_RowanApproach", 47, 12),
-    ("Route201", "Route201_Movement_AssistantApproach", 48, 12),
-    ("Route201", "Route201_Movement_BarryApproachMeetup", 49, 12),
+    ("Route201", "Route201_Movement_RowanApproach", 58, 10),
+    ("Route201", "Route201_Movement_AssistantApproach", 59, 10),
+    ("Route201", "Route201_Movement_BarryApproachMeetup", 60, 10),
     # After 3× walk_left from the approach starts:
-    ("Route201", "Route201_Movement_PartyLeavesEast", 44, 12),
-    ("Route201", "Route201_Movement_PartyLeavesEast", 45, 12),
-    ("Route201", "Route201_Movement_PartyLeavesEast", 46, 12),
+    ("Route201", "Route201_Movement_PartyLeavesEast", 55, 10),
+    ("Route201", "Route201_Movement_PartyLeavesEast", 56, 10),
+    ("Route201", "Route201_Movement_PartyLeavesEast", 57, 10),
     # Sandgem assistant leave (m48 #9)
     ("SandgemTown", "SandgemTown_Movement_AssistantLeave", 26, 11),
     # Lake Verity Barry exit after Cyrus (post-Starly leave)
