@@ -44,6 +44,20 @@
       "elevation": 0,
       "dest_map": "MAP_PAL_PARK_LOBBY",
       "dest_warp_id": "3"
+    },
+    {
+      "x": 24,
+      "y": 51,
+      "elevation": 0,
+      "dest_map": "MAP_PAL_PARK_LOBBY",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 25,
+      "y": 51,
+      "elevation": 0,
+      "dest_map": "MAP_PAL_PARK_LOBBY",
+      "dest_warp_id": "3"
     }
   ],
   "coord_events": [],

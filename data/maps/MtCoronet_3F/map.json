@@ -63,6 +63,13 @@
       "elevation": 5,
       "dest_map": "MAP_MT_CORONET_OUTSIDE_SOUTH",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 3,
+      "y": 28,
+      "elevation": 5,
+      "dest_map": "MAP_MT_CORONET_OUTSIDE_SOUTH",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

@@ -43,14 +43,14 @@
       "y": 11,
       "elevation": 0,
       "dest_map": "MAP_LAKE_VERITY",
-      "dest_warp_id": "1"
+      "dest_warp_id": "3"
     },
     {
       "x": 17,
       "y": 11,
       "elevation": 0,
       "dest_map": "MAP_LAKE_VERITY",
-      "dest_warp_id": "2"
+      "dest_warp_id": "4"
     }
   ],
   "coord_events": [

@@ -49,14 +49,14 @@
       "y": 5,
       "elevation": 0,
       "dest_map": "MAP_AMITY_SQUARE",
-      "dest_warp_id": "2"
+      "dest_warp_id": "15"
     },
     {
       "x": 13,
       "y": 5,
       "elevation": 0,
       "dest_map": "MAP_AMITY_SQUARE",
-      "dest_warp_id": "3"
+      "dest_warp_id": "16"
     }
   ],
   "coord_events": [],

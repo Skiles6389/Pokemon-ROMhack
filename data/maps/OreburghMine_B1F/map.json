@@ -113,7 +113,7 @@
       "y": 1,
       "elevation": 0,
       "dest_map": "MAP_OREBURGH_CITY",
-      "dest_warp_id": "13"
+      "dest_warp_id": "17"
     },
     {
       "x": 12,
@@ -127,14 +127,14 @@
       "y": 1,
       "elevation": 0,
       "dest_map": "MAP_OREBURGH_CITY",
-      "dest_warp_id": "11"
+      "dest_warp_id": "16"
     },
     {
       "x": 13,
       "y": 1,
       "elevation": 0,
       "dest_map": "MAP_OREBURGH_CITY",
-      "dest_warp_id": "15"
+      "dest_warp_id": "18"
     },
     {
       "x": 11,

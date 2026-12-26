@@ -302,6 +302,34 @@
       "elevation": 0,
       "dest_map": "MAP_AMITY_SQUARE",
       "dest_warp_id": "4"
+    },
+    {
+      "x": 10,
+      "y": 50,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_AMITY_SQUARE_WEST_GATE",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 11,
+      "y": 50,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_AMITY_SQUARE_WEST_GATE",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 52,
+      "y": 50,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_AMITY_SQUARE_EAST_GATE",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 53,
+      "y": 50,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_AMITY_SQUARE_EAST_GATE",
+      "dest_warp_id": "3"
     }
   ],
   "bg_events": [],

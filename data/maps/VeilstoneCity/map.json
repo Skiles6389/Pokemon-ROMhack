@@ -446,6 +446,20 @@
       "elevation": 0,
       "dest_map": "MAP_VEILSTONE_CITY_GALACTIC_HQ_1F",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 46,
+      "y": 60,
+      "elevation": 0,
+      "dest_map": "MAP_VEILSTONE_CITY_ROUTE214_GATE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 47,
+      "y": 60,
+      "elevation": 0,
+      "dest_map": "MAP_VEILSTONE_CITY_ROUTE214_GATE",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [

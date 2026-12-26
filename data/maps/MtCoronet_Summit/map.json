@@ -35,14 +35,14 @@
       "y": 5,
       "elevation": 0,
       "dest_map": "MAP_MT_CORONET_PEAK",
-      "dest_warp_id": "2"
+      "dest_warp_id": "4"
     },
     {
       "x": 16,
       "y": 5,
       "elevation": 0,
       "dest_map": "MAP_MT_CORONET_PEAK",
-      "dest_warp_id": "3"
+      "dest_warp_id": "5"
     }
   ],
   "coord_events": [],

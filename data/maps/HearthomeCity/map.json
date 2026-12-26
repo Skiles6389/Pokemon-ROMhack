@@ -473,6 +473,20 @@
       "elevation": 0,
       "dest_map": "MAP_HEARTHOME_CITY_NORTHEAST_HOUSE",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 10,
+      "y": 56,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_ROUTE212_GATE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 11,
+      "y": 56,
+      "elevation": 0,
+      "dest_map": "MAP_HEARTHOME_CITY_ROUTE212_GATE",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [
