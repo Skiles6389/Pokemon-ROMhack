@@ -126,21 +126,21 @@
       "y": 35,
       "elevation": 3,
       "dest_map": "MAP_MT_CORONET_3F",
-      "dest_warp_id": "2"
+      "dest_warp_id": "3"
     },
     {
       "x": 11,
       "y": 17,
       "elevation": 3,
       "dest_map": "MAP_MT_CORONET_4F_ROOMS12",
-      "dest_warp_id": "0"
+      "dest_warp_id": "5"
     },
     {
       "x": 39,
       "y": 18,
       "elevation": 3,
       "dest_map": "MAP_MT_CORONET_4F_ROOMS12",
-      "dest_warp_id": "1"
+      "dest_warp_id": "6"
     }
   ],
   "coord_events": [],

@@ -76,14 +76,14 @@
       "y": 5,
       "elevation": 0,
       "dest_map": "MAP_ROUTE206",
-      "dest_warp_id": "4"
+      "dest_warp_id": "10"
     },
     {
       "x": 13,
       "y": 5,
       "elevation": 0,
       "dest_map": "MAP_ROUTE206",
-      "dest_warp_id": "5"
+      "dest_warp_id": "11"
     }
   ],
   "coord_events": [

@@ -193,6 +193,20 @@
       "elevation": 0,
       "dest_map": "MAP_VERITY_LAKEFRONT",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 38,
+      "y": 39,
+      "elevation": 0,
+      "dest_map": "MAP_VERITY_LAKEFRONT",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 39,
+      "y": 39,
+      "elevation": 0,
+      "dest_map": "MAP_VERITY_LAKEFRONT",
+      "dest_warp_id": "1"
     }
   ],
   "coord_events": [],

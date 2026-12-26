@@ -131,14 +131,14 @@
       "y": 9,
       "elevation": 0,
       "dest_map": "MAP_FLOAROMA_TOWN",
-      "dest_warp_id": "5"
+      "dest_warp_id": "9"
     },
     {
       "x": 51,
       "y": 9,
       "elevation": 0,
       "dest_map": "MAP_FLOAROMA_TOWN",
-      "dest_warp_id": "6"
+      "dest_warp_id": "10"
     },
     {
       "x": 39,
@@ -157,6 +157,20 @@
     {
       "x": 13,
       "y": 54,
+      "elevation": 0,
+      "dest_map": "MAP_FLOAROMA_TOWN",
+      "dest_warp_id": "8"
+    },
+    {
+      "x": 12,
+      "y": 53,
+      "elevation": 0,
+      "dest_map": "MAP_FLOAROMA_TOWN",
+      "dest_warp_id": "7"
+    },
+    {
+      "x": 13,
+      "y": 53,
       "elevation": 0,
       "dest_map": "MAP_FLOAROMA_TOWN",
       "dest_warp_id": "8"

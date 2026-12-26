@@ -70,6 +70,20 @@
       "elevation": 0,
       "dest_map": "MAP_MT_CORONET_SUMMIT",
       "dest_warp_id": "3"
+    },
+    {
+      "x": 8,
+      "y": 59,
+      "elevation": 0,
+      "dest_map": "MAP_MT_CORONET_SUMMIT",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 9,
+      "y": 59,
+      "elevation": 0,
+      "dest_map": "MAP_MT_CORONET_SUMMIT",
+      "dest_warp_id": "3"
     }
   ],
   "coord_events": [],

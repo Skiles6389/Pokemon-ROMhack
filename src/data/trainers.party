@@ -738,7 +738,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_COMMANDER_JUPITER ===
 Name: JUPITER
 Class: Team Galactic
-Pic: Magma Admin
+Pic: Galactic Jupiter
 Gender: Female
 Music: Magma
 Double Battle: No
@@ -1675,7 +1675,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_GALACTIC_GRUNT_ETERNA_1F_1 ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt M
+Pic: Galactic Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
@@ -1701,7 +1701,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_GALACTIC_GRUNT_ETERNA_1F_2 ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt F
+Pic: Galactic Grunt F
 Gender: Female
 Music: Magma
 Double Battle: No
@@ -1726,7 +1726,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_GALACTIC_GRUNT_ETERNA_2F_1 ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt M
+Pic: Galactic Grunt M
 Gender: Male
 Music: Magma
 Double Battle: No
@@ -1989,7 +1989,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 === TRAINER_GALACTIC_GRUNT_ETERNA_2F_2 ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt F
+Pic: Galactic Grunt F
 Gender: Female
 Music: Magma
 Double Battle: No
@@ -2007,7 +2007,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_GALACTIC_GRUNT_ETERNA_3F ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt F
+Pic: Galactic Grunt F
 Gender: Female
 Music: Magma
 Double Battle: No
@@ -5574,7 +5574,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_GALACTIC_GRUNT_VEILSTONE_1 ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt M
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -5600,7 +5600,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_GALACTIC_GRUNT_VEILSTONE_2 ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt M
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -6252,7 +6252,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_GALACTIC_GRUNT_WINDWORKS_DOOR ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt M
+Pic: Galactic Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
@@ -6266,7 +6266,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_GALACTIC_GRUNT_WINDWORKS_1 ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt M
+Pic: Galactic Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
@@ -6280,7 +6280,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_GALACTIC_GRUNT_WINDWORKS_2 ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt M
+Pic: Galactic Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
@@ -6332,7 +6332,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 === TRAINER_COMMANDER_MARS ===
 Name: MARS
 Class: Team Galactic
-Pic: Magma Admin
+Pic: Galactic Mars
 Gender: Female
 Music: Magma
 Double Battle: No
@@ -12264,7 +12264,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_GALACTIC_GRUNT_FLOAROMA_1 ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt M
+Pic: Galactic Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
@@ -17357,7 +17357,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 === TRAINER_GALACTIC_GRUNT_FLOAROMA_2 ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt M
+Pic: Galactic Grunt M
 Gender: Male
 Music: Aqua
 Double Battle: No
@@ -17617,7 +17617,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 === TRAINER_GALACTIC_GRUNT_JUBILIFE ===
 Name: GRUNT
 Class: Team Galactic
-Pic: Magma Grunt M
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17822,8 +17822,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_LAKE_VERITY_1 ===
 Name: 1
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17841,8 +17841,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_LAKE_VERITY_3 ===
 Name: 3
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17860,8 +17860,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_LAKE_VERITY_2 ===
 Name: 2
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -17879,8 +17879,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_LAKE_VERITY_4 ===
 Name: 4
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -18989,8 +18989,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_LAKE_VALOR_1 ===
 Name: 1
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -19008,8 +19008,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_LAKE_VALOR_3 ===
 Name: 3
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -19027,8 +19027,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_LAKE_VALOR_2 ===
 Name: 2
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -19046,8 +19046,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_COMMANDER_SATURN_VALOR ===
 Name: Saturn
-Class: Team Aqua
-Pic: Aqua Admin M
+Class: Team Galactic
+Pic: Galactic Saturn
 Gender: Male
 Music: Male
 Double Battle: No
@@ -19070,8 +19070,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_COMMANDER_JUPITER_ACUITY ===
 Name: Jupiter
-Class: Team Aqua
-Pic: Aqua Admin F
+Class: Team Galactic
+Pic: Galactic Jupiter
 Gender: Male
 Music: Male
 Double Battle: No
@@ -19151,8 +19151,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_WAREHOUSE_GRUNT_1 ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -19164,8 +19164,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_WAREHOUSE_GRUNT_2 ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt F
+Class: Team Galactic
+Pic: Galactic Grunt F
 Gender: Male
 Music: Male
 Double Battle: No
@@ -19185,8 +19185,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_COMMANDER_SATURN_HQ ===
 Name: Saturn
-Class: Team Aqua
-Pic: Aqua Admin M
+Class: Team Galactic
+Pic: Galactic Saturn
 Gender: Male
 Music: Male
 Double Battle: No
@@ -19218,8 +19218,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_HQ_1F_GRUNT_1 ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -19231,8 +19231,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LEADER_CYRUS_HQ ===
 Name: Cyrus
-Class: Team Aqua
-Pic: Aqua Leader Archie
+Class: Team Galactic
+Pic: Galactic Cyrus
 Gender: Male
 Music: Male
 Double Battle: No
@@ -19264,8 +19264,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LEADER_CYRUS_SPEAR ===
 Name: Cyrus
-Class: Team Aqua
-Pic: Aqua Leader Archie
+Class: Team Galactic
+Pic: Galactic Cyrus
 Gender: Male
 Music: Male
 Double Battle: No
@@ -19293,8 +19293,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LEADER_CYRUS_DISTORTED ===
 Name: Cyrus
-Class: Team Aqua
-Pic: Aqua Leader Archie
+Class: Team Galactic
+Pic: Galactic Cyrus
 Gender: Male
 Music: Male
 Double Battle: No
@@ -22007,8 +22007,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_CORONET_A ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -22021,8 +22021,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_CORONET_B ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt F
+Class: Team Galactic
+Pic: Galactic Grunt F
 Gender: Female
 Music: Male
 Double Battle: No
@@ -22035,8 +22035,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_CORONET_C ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -22049,8 +22049,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_CORONET_D ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt F
+Class: Team Galactic
+Pic: Galactic Grunt F
 Gender: Female
 Music: Male
 Double Battle: No
@@ -22063,8 +22063,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_CORONET_E ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -22077,8 +22077,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_CORONET_F ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt F
+Class: Team Galactic
+Pic: Galactic Grunt F
 Gender: Female
 Music: Male
 Double Battle: No
@@ -22589,8 +22589,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_CORONET_3F_1 ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt F
+Class: Team Galactic
+Pic: Galactic Grunt F
 Gender: Female
 Music: Male
 Double Battle: No
@@ -22603,8 +22603,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_CORONET_3F_2 ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -22617,8 +22617,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_CORONET_4F_1 ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt F
+Class: Team Galactic
+Pic: Galactic Grunt F
 Gender: Female
 Music: Male
 Double Battle: No
@@ -22636,8 +22636,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_GRUNT_CORONET_4F_2 ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -22677,8 +22677,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_HQ_2F_GRUNT_1 ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -22694,8 +22694,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_HQ_2F_GRUNT_2 ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt F
+Class: Team Galactic
+Pic: Galactic Grunt F
 Gender: Male
 Music: Male
 Double Battle: No
@@ -22724,8 +22724,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_HQ_3F_GRUNT_1 ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No
@@ -22741,8 +22741,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_HQ_3F_GRUNT_2 ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt F
+Class: Team Galactic
+Pic: Galactic Grunt F
 Gender: Male
 Music: Male
 Double Battle: No
@@ -22762,8 +22762,8 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GALACTIC_HQ_3F_GRUNT_3 ===
 Name: Grunt
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Galactic
+Pic: Galactic Grunt M
 Gender: Male
 Music: Male
 Double Battle: No

@@ -29,7 +29,7 @@ Route201_EventScript_SetDawnGfx::
 Route201_OnFrame:
 	.2byte 0
 
-@ Fired from east-path coord triggers only (var gate = state 2).
+@ Fired from the Sandgem-exit path coord triggers (x=53, y=10..15) only (var gate = state 2).
 Route201_EventScript_RowanArrivesTrigger::
 	goto Route201_EventScript_RowanArrives
 	end
@@ -106,17 +106,19 @@ Route201_EventScript_PlayerStepLeft:
 	return
 
 Route201_EventScript_RowanArrives::
-	@ State 2: east-path meetup. Fixed clear corridor (y=12, x=42+) — never through trees.
+	@ m102: state 2 meetup on the open path just east of the tall-grass patch,
+	@ at the Sandgem Town exit (trigger column x=53, y=10..15). Staged on the
+	@ clear y=10 row (x=53..63 open) — never in the grass, never through trees.
 	lockall
 	fadescreen FADE_TO_BLACK
 	@ Snap the player onto the clear path tile in front of the group.
-	setobjectxy OBJ_EVENT_ID_PLAYER, 42, 12
+	setobjectxy OBJ_EVENT_ID_PLAYER, 54, 10
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
 	waitmovement 0
-	@ Spawn on grass/path east of the player (coll=0 the whole way to the map edge).
-	setobjectxyperm LOCALID_ROUTE201_ROWAN, 47, 12
-	setobjectxyperm LOCALID_ROUTE201_ASSISTANT, 48, 12
-	setobjectxyperm LOCALID_ROUTE201_BARRY, 49, 12
+	@ Spawn on the open path east of the player (coll=0 the whole way to the map edge).
+	setobjectxyperm LOCALID_ROUTE201_ROWAN, 58, 10
+	setobjectxyperm LOCALID_ROUTE201_ASSISTANT, 59, 10
+	setobjectxyperm LOCALID_ROUTE201_BARRY, 60, 10
 	clearflag FLAG_HIDE_ROUTE201_ROWAN
 	clearflag FLAG_HIDE_ROUTE201_ASSISTANT
 	clearflag FLAG_HIDE_ROUTE201_BARRY
